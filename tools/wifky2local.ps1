@@ -1,3 +1,5 @@
+Set-PSDebug -Strict
+
 if ( $args.Length -lt 2 ){
     Write-Host "Usage: pwsh wifky2html.ps1 SRCDIR DSTDIR"
     exit 1
@@ -75,7 +77,8 @@ Get-ChildItem -Path $srcdir | Where-Object {
         $attach = (Sanitize-FileName (unpack $names[1]))
     }
     $files_dir = (Join-Path -Path $dstdir -ChildPath ($page + ".files"))
-    if ( -not $mkdired.ContainsKey($page) ){
+    if ( -not $mkdired.ContainsKey($page) -and
+         -not (Test-Path -Path $files_dir -PathType Container) ){
         $mkdired[$page] = $true
         New-Item -ItemType Directory -Path $files_dir
     }
