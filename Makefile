@@ -1,8 +1,32 @@
-VERSION:=$(shell git describe --tags 2>/dev/null || echo v0.0.0)
+ifeq ($(OS),Windows_NT)
+    SHELL=CMD.EXE
+    SET=set
+    NUL=nul
+else
+    SET=export
+    NUL=/dev/null
+endif
+
+VERSION:=$(shell git describe --tags 2>$(NUL) || echo v0.0.0)
 
 dist:
 	cp wifky.pl wifky_usrbin.pl
 	gawk '{ gsub(/#!\/usr\/bin\/perl/,"#!/usr/local/bin/perl") ; print }' wifky.pl > wifky_local.pl
 	zip -m wifky-$(VERSION).zip wifky_local.pl wifky_usrbin.pl
 
-.PHONY: dist
+ifndef DATDIR
+DATDIR?=../wifky.sakura.ne.jp/index.dat
+endif
+MDDIR=$(CURDIR)/doc
+HTMLDIR=$(CURDIR)/docs
+
+doc:
+	wifky2fs -utc -eucjp $(DATDIR) $(MDDIR)
+	indexpage -utc $(MDDIR) > $(MDDIR)/IndexPage.md
+	indexpage -utc -r $(MDDIR) > $(MDDIR)/RecentPage.md
+
+docs:
+	for %%I in ($(MDDIR)\*.md) do minipage -sidebar $(MDDIR)\Sidebar.md $(MDDIR)\Header.md "%%~I" > "$(HTMLDIR)\%%~nI.html"
+	for /D %%I in ($(MDDIR)\*.files) do robocopy "%%~I" "$(HTMLDIR)\%%~nI.files" /E
+
+.PHONY: dist doc docs
