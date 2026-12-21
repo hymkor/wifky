@@ -3,3 +3,5 @@
 || しか 88x33 | <<{wifkysika88x33.JPG}
 || しか 80x80 | <<{wifkysika80x80.JPG}
 || しか 120x128 | <<{wifkysika120x128.JPG}
+
+<<{wifkyBIG.PNG}
