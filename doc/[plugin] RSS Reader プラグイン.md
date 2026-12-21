@@ -29,7 +29,7 @@
 1.  アーカイブを展開し、rssreader.pl をプラグインをサイトへアップロードする
 1.  「Tools」→「plugin: rssreader 0.x」の「allowed rss-list」へ
   読み込むことを許可する RSS の URL をリストを改行で区切って、記述する。
-  ![rssreader_1.png](%5Bplugin%5D%20RSS%20Reader%20プラグイン.files/rssreader_1.png)<!-- ((clear)) -->
+  ![rssreader_1.png](%5Bplugin%5D%20RSS%20Reader%20プラグイン.files/rssreader_1.png)<br clear />
 1.  表示させたいところに、`` ((rssreader [-o|-u] [RSSのURL] [件数])) ``
   という形式で、インラインプラグインを記述する。
 

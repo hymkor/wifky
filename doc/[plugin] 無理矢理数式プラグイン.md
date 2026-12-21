@@ -18,6 +18,6 @@ HTML のタグだけで、無理矢理、数式を表現しようという無茶
 
 こんな感じの数式が
 
-![teximg.gif](%5Bplugin%5D%20無理矢理数式プラグイン.files/teximg.gif)<!-- ((clear)) -->
+![teximg.gif](%5Bplugin%5D%20無理矢理数式プラグイン.files/teximg.gif)<br clear />
 
 みたいになります。

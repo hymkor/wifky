@@ -19,7 +19,7 @@
 と記述すると、こんな感じに表示されます(以下は画像です)。
 
 ![duppage-image.jpg](%5Bplugin%5D%20ページ複写ボタン.files/duppage-image.jpg)
-<!-- ((clear)) -->
+<br clear />
 
 * 複写先には ((duppage)) というプラグイン呼び出し語句は転記されません。
 * デフォルトでは、[Edit] 相当の編集画面になりますが、

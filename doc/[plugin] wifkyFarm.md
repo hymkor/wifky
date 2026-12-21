@@ -67,13 +67,13 @@ CGI実行ユーザで実行できるよう、実行パーミッションを立�
 
 `` http://～/wifkyfarm.cgi `` へアクセスして、次のような画面が出たら成功です。
 
-![wifkyfarm-start.PNG](%5Bplugin%5D%20wifkyFarm.files/wifkyfarm-start.PNG)<!-- ((clear)) -->
+![wifkyfarm-start.PNG](%5Bplugin%5D%20wifkyFarm.files/wifkyfarm-start.PNG)<br clear />
 
 New user 欄に新規に作成するサブサイト名 ,
 Sign 欄に**親wifky の管理者パスワード**を入力すると、
 サブサイトが作成されます。
 
-![wifkyfarm-newuser.PNG](%5Bplugin%5D%20wifkyFarm.files/wifkyfarm-newuser.PNG)<!-- ((clear)) -->
+![wifkyfarm-newuser.PNG](%5Bplugin%5D%20wifkyFarm.files/wifkyfarm-newuser.PNG)<br clear />
 
 サブサイトは、管理者パスワードが設定されていないので、
 リンクをたどって、すぐ管理者パスワードを設定してください。

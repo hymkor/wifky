@@ -44,7 +44,7 @@
     ((img nyaosbnr.png 200 66))
 ```
 
-<!-- ((img nyaosbnr.png 200 66)) --><!-- ((clear)) -->
+<!-- ((img nyaosbnr.png 200 66)) --><br clear />
 
 #### バナー(画像付きリンク)プラグイン
 
