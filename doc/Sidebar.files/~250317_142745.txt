@@ -2,64 +2,64 @@
 
 ((sfiles))
 
-!!! ¸¡º÷
+!!! æ¤œç´¢
 
 ((search))
 
-!!! ¥¿¥°
+!!! ã‚¿ã‚°
 
 ((taglist))
 
-!!! ÌÜ¼¡
+!!! ç›®æ¬¡
 
 * [SourceForge|http://sourceforge.jp/]
-** [¥×¥í¥¸¥§¥¯¥È¥Ú¡¼¥¸|http://sourceforge.jp/projects/wifky/]
-** [¥À¥¦¥ó¥í¡¼¥É|http://sourceforge.jp/projects/wifky/files/]
-** [¥á¡¼¥ê¥ó¥°¥ê¥¹¥È|http://lists.sourceforge.jp/mailman/listinfo/wifky-users]
-** [Mercurial ¥ì¥İ¥¸¥È¥ê|http://hg.sourceforge.jp/view/wifky/wifky_dev/]
-** [¥Á¥±¥Ã¥È°ìÍ÷|http://sourceforge.jp/projects/wifky/ticket/]
-** http://togetter.com/li/63026{Togetter - ¡Öwifky Rumors¡×}
+** [ãƒ—ãƒ­ã‚¸ã‚§ã‚¯ãƒˆãƒšãƒ¼ã‚¸|http://sourceforge.jp/projects/wifky/]
+** [ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰|http://sourceforge.jp/projects/wifky/files/]
+** [ãƒ¡ãƒ¼ãƒªãƒ³ã‚°ãƒªã‚¹ãƒˆ|http://lists.sourceforge.jp/mailman/listinfo/wifky-users]
+** [Mercurial ãƒ¬ãƒã‚¸ãƒˆãƒª|http://hg.sourceforge.jp/view/wifky/wifky_dev/]
+** [ãƒã‚±ãƒƒãƒˆä¸€è¦§|http://sourceforge.jp/projects/wifky/ticket/]
+** http://togetter.com/li/63026{Togetter - ã€Œwifky Rumorsã€}
 
-* wifky´ØÏ¢¥×¥í¥¸¥§¥¯¥È
+* wifkyé–¢é€£ãƒ—ãƒ­ã‚¸ã‚§ã‚¯ãƒˆ
 ** [wutse cgi@sf|https://sourceforge.jp/projects/wutsecgi/]
 ** [script on wikipage|http://www.geocities.jp/scriptonwikipage/]
 * [mixi community|http://mixi.jp/view_community.pl?id=414584]
 
 * [[FrontPage]]
 
-* [[¡şÊ¸Ë¡¡Ú£±¡Û]]
-* [[¡şÊ¸Ë¡¡Ú£²¡Û]]
-* [[¥Ø¥Ã¥À¡¦¥Õ¥Ã¥¿¡¦CSS]]
+* [[â—‡æ–‡æ³•ã€ï¼‘ã€‘]]
+* [[â—‡æ–‡æ³•ã€ï¼’ã€‘]]
+* [[ãƒ˜ãƒƒãƒ€ãƒ»ãƒ•ãƒƒã‚¿ãƒ»CSS]]
 
-* [[¥¤¥ó¥¹¥È¡¼¥ë¤Ë¤Ä¤¤¤Æ]]
-* [[¥»¥­¥å¥ê¥Æ¥£¡¼¥¬¥¤¥É]]
-* [[´ÉÍı¼Ô¥á¥Ë¥å¡¼²òÀâ]]
+* [[ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã«ã¤ã„ã¦]]
+* [[ã‚»ã‚­ãƒ¥ãƒªãƒ†ã‚£ãƒ¼ã‚¬ã‚¤ãƒ‰]]
+* [[ç®¡ç†è€…ãƒ¡ãƒ‹ãƒ¥ãƒ¼è§£èª¬]]
 
-* ¥×¥é¥°¥¤¥ó
-** [[¥×¥é¥°¥¤¥ó¥ê¥¹¥È]]
+* ãƒ—ãƒ©ã‚°ã‚¤ãƒ³
+** [[ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãƒªã‚¹ãƒˆ]]
 
 
-* [¥µ¥ó¥É¥Ü¥Ã¥¯¥¹|./farm.cgi]
+* [ã‚µãƒ³ãƒ‰ãƒœãƒƒã‚¯ã‚¹|./farm.cgi]
 
 * [[Hack the Wifky !]]
-  ((br))(¥½¡¼¥¹²òÀâ)
+  ((br))(ã‚½ãƒ¼ã‚¹è§£èª¬)
 
-!!! Ï¢ÍíÀè
+!!! é€£çµ¡å…ˆ
 
-* http://lists.sourceforge.jp/mailman/listinfo/wifky-users{¥á¡¼¥ê¥ó¥°¥ê¥¹¥È}
-* [[·Ç¼¨ÈÄ]]
+* http://lists.sourceforge.jp/mailman/listinfo/wifky-users{ãƒ¡ãƒ¼ãƒªãƒ³ã‚°ãƒªã‚¹ãƒˆ}
+* [[æ²ç¤ºæ¿]]
 * Twitter: http://twitter.com/zetamatta{@zetamatta}
 
 ((calender))
 
-!!! ºÇ¶á¤Î¥Ë¥å¡¼¥¹
+!!! æœ€è¿‘ã®ãƒ‹ãƒ¥ãƒ¼ã‚¹
 
 ((recentdiary 8))
 
-!!! ºÇ¶á¤Î¹¹¿·
+!!! æœ€è¿‘ã®æ›´æ–°
 
 ((recentdays 7))
 
-!!! ºÇ¶á¤Î¥³¥á¥ó¥È
+!!! æœ€è¿‘ã®ã‚³ãƒ¡ãƒ³ãƒˆ
 
 ((recent_comment))

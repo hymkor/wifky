@@ -1,5 +1,5 @@
-* ����������ɡ�http://sourceforge.jp/projects/wifky/releases/58358
-* ������>>{[plugin] ���Ф��ޡ����ץ饰����}
+* ダウンロード：http://sourceforge.jp/projects/wifky/releases/58358
+* 説明：>>{[plugin] 見出しマークプラグイン}
 
-Delicious �Υޡ����������󶡤���ʤ��ʤä����ᡢ
-table���������Ѥ���褦�ˤ��ޤ�����
+Delicious のマーク画像が提供されなくなったため、
+tableタグで代用するようにしました。

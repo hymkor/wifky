@@ -1,7 +1,7 @@
-vim �� wifky �Υƥ����Ȥ��Խ�������ˡ�
-���󥿥å����ϥ��饤�Ȥ����뤿�����ˡ���������ޤ�
+vim で wifky のテキストを編集する時に、
+シンタックスハイライトさせるための方法をご説明します
 
-<<((#)). �ʲ��� ~/.vim/syntax/wifky.vim �Ȥ�����¸���Ƥ�������>>
+<<((#)). 以下を ~/.vim/syntax/wifky.vim として保存してください>>
 
 8<
 highlight wifkyStrong term=bold cterm=bold cterm=bold
@@ -26,7 +26,7 @@ syntax match  Underlined /\[[^\]]*|http:\/\/[^\]]*\]/
 syntax match  wifkyQuote /^"".*$/
 >8
 
-<<((#)). ~/.vimrc �˰ʲ���ʸ���ɲä��Ƥ�������>>
+<<((#)). ~/.vimrc に以下の文を追加してください>>
 
 8<
 syntax enable
@@ -34,6 +34,6 @@ filetype on
 au! BufRead,BufNewFile w3mtmp* setfiletype wifky
 >8
 
-w3mtmp* �ΤȤ����ϡ��ե�����̾�Υѥ�����Ǥ���
-w3m ��ͳ�� vim ��ư��������硢��� wifky �⡼�ɤ�ǧ������褦�����ꤷ�Ƥ��ޤ���
-¾�Υѥ����󤬤������ w3mtmp* �βս���ѹ����Ƥ���������
+w3mtmp* のところは、ファイル名のパターンです。
+w3m 経由で vim を起動させた場合、常に wifky モードと認識するように設定しています。
+他のパターンがある場合は w3mtmp* の箇所を変更してください。
