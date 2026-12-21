@@ -3,10 +3,12 @@ ifeq ($(OS),Windows_NT)
     SET=set
     NUL=nul
     CP=copy
+    MV=move
 else
     SET=export
     NUL=/dev/null
     CP=cp
+    MV=mv
 endif
 
 VERSION:=$(shell git describe --tags 2>$(NUL) || echo v0.0.0)
@@ -28,7 +30,8 @@ doc:
 	indexpage -utc -r $(MDDIR) > $(MDDIR)/RecentPage.md
 
 docs:
-	for %%I in ($(MDDIR)\*.md) do minipage -sidebar $(MDDIR)\Sidebar.md $(MDDIR)\Header.md "%%~I" > "$(HTMLDIR)\%%~nI.html"
+	for %%I in ($(MDDIR)\*.md) do minipage -readme-to-index -sidebar $(MDDIR)\Sidebar.md $(MDDIR)\Header.md "%%~I" > "$(HTMLDIR)\%%~nI.html"
+	cd "$(HTMLDIR)" && $(MV) "README.html" "index.html"
 	for /D %%I in ($(MDDIR)\*.files) do robocopy "%%~I" "$(HTMLDIR)\%%~nI.files" /E
 
 .PHONY: dist doc docs
