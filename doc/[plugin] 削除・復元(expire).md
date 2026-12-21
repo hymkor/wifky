@@ -15,9 +15,9 @@
 
 ### ダウンロード
 
-* [expire-0.3.zip](%5Bplugin%5D%20削除・復元(expire).files/expire-0.3.zip)(wifky 1.5.5 の索引メニュー対応)
-* [expire-0.2.zip](%5Bplugin%5D%20削除・復元(expire).files/expire-0.2.zip)(wifky 1.5.1 のプルダウンメニュー対応)
-* [expire-0.1.zip](%5Bplugin%5D%20削除・復元(expire).files/expire-0.1.zip)
+* [expire-0.3.zip](%5Bplugin%5D%20削除・復元%28expire%29.files/expire-0.3.zip)(wifky 1.5.5 の索引メニュー対応)
+* [expire-0.2.zip](%5Bplugin%5D%20削除・復元%28expire%29.files/expire-0.2.zip)(wifky 1.5.1 のプルダウンメニュー対応)
+* [expire-0.1.zip](%5Bplugin%5D%20削除・復元%28expire%29.files/expire-0.1.zip)
 
 ### 利用方法
 

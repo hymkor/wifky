@@ -1,1 +1,1 @@
-((comment -f))
+((comment -f euc))

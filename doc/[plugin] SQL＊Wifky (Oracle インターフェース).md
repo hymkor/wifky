@@ -6,7 +6,7 @@
 
 ### SQL*wifky とは
 
-[sqlwifky.pl](%5Bplugin%5D%20SQL＊Wifky%20(Oracle%20インターフェース).files/sqlwifky.pl)
+[sqlwifky.pl](%5Bplugin%5D%20SQL＊Wifky%20%28Oracle%20インターフェース%29.files/sqlwifky.pl)
 
 wifky を SQL*Plus の如く、Oracle のフロントエンドとして使うためのプラグインです。ページテキストに SQL を書いて、表示時に検索結果に置換します。
 
@@ -14,11 +14,11 @@ wifky を SQL*Plus の如く、Oracle のフロントエンドとして使うた
   ((sql select * from tab where tabtype=:tabtype ))
 ```
 
-![sqlwifky-image1.gif](%5Bplugin%5D%20SQL＊Wifky%20(Oracle%20インターフェース).files/sqlwifky-image1.gif)
+![sqlwifky-image1.gif](%5Bplugin%5D%20SQL＊Wifky%20%28Oracle%20インターフェース%29.files/sqlwifky-image1.gif)
 
 テキストボックスに例えば「TABLE」と入力して、QUERY ボタンを押下すると、次のようになります。
 
-![sqlwifky-image2.gif](%5Bplugin%5D%20SQL＊Wifky%20(Oracle%20インターフェース).files/sqlwifky-image2.gif)
+![sqlwifky-image2.gif](%5Bplugin%5D%20SQL＊Wifky%20%28Oracle%20インターフェース%29.files/sqlwifky-image2.gif)
 
 今のところ、select 文しか発行できませんが、データベースアプリケーションの動作検証などに十分利用できると思います。
 

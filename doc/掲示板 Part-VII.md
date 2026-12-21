@@ -1,7 +1,7 @@
 ## 掲示板 Part-VII
 
 <!-- source: 7b7ccb8a8c4c0205162747d2659494 -->
-<!-- timestamp: 2008-06-22 07:48:00 -->
+<!-- timestamp: 2008-06-21 22:48:00 -->
 * [掲示板&#x0020;Part-I](掲示板%20Part-I.md)
 * [掲示板&#x0020;Part-II](掲示板%20Part-II.md)
 * [掲示板&#x0020;Part-III](掲示板%20Part-III.md)
