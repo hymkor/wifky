@@ -2,16 +2,18 @@ ifeq ($(OS),Windows_NT)
     SHELL=CMD.EXE
     SET=set
     NUL=nul
+    CP=copy
 else
     SET=export
     NUL=/dev/null
+    CP=cp
 endif
 
 VERSION:=$(shell git describe --tags 2>$(NUL) || echo v0.0.0)
 
 dist:
-	cp wifky.pl wifky_usrbin.pl
-	gawk '{ gsub(/#!\/usr\/bin\/perl/,"#!/usr/local/bin/perl") ; print }' wifky.pl > wifky_local.pl
+	$(CP) wifky.pl wifky_usrbin.pl
+	gawk "{ gsub(/#!\/usr\/bin\/perl/,\"#!/usr/local/bin/perl\") ; print }" wifky.pl > wifky_local.pl
 	zip -m wifky-$(VERSION).zip wifky_local.pl wifky_usrbin.pl
 
 ifndef DATDIR
