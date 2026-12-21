@@ -1,7 +1,7 @@
 ## [plugin] FSWiki 文法エミュレーションプラグイン
 
 <!-- source: b507c6577696e6d50264357596b69602ac8bbc1a5a8a5afd5a5e5ace1acb5a7b5a7e5a3f5a7d5a9e5a0b5a4a5a3f -->
-<!-- timestamp: 2007-03-29 03:52:00 -->
+<!-- timestamp: 2007-03-28 18:52:00 -->
 (注意) 当プラグインは wifky 1.1以降でのみ利用可能です。
 
 ### 概要

@@ -1,7 +1,7 @@
 ## [plugin] ロードアベレージ測定プラグイン
 
 <!-- source: b507c6577696e6d5025ade1acb5a9c5a2a5a9d5ace1acb5a8b2cca4cae5a7d5a9e5a0b5a4a5a3f -->
-<!-- timestamp: 2007-02-02 11:01:00 -->
+<!-- timestamp: 2007-02-02 02:01:00 -->
 * [loadavg.pl](%5Bplugin%5D%20ロードアベレージ測定プラグイン.files/loadavg.pl)
 
 サーバの負荷の目安の一つロードアベレージを、次のような棒グラフに表現します。

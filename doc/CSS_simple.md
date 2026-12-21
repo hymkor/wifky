@@ -1,7 +1,7 @@
 ## CSS_simple
 
 <!-- source: 343535f53796d607c656 -->
-<!-- timestamp: 2008-05-25 12:29:00 -->
+<!-- timestamp: 2008-05-25 03:29:00 -->
 /* 最もシンプルなテーマかと思います。wifky オリジナルです */
 
 p.centering,big{ font-size:200% }

@@ -1,7 +1,7 @@
 ## [plugin] ディレクトリ名リンクプラグイン
 
 <!-- source: b507c6577696e6d5025a7c5a3a5ace5afa5a8c5aaecceb5aae5a3f5afa5a7d5a9e5a0b5a4a5a3f -->
-<!-- timestamp: 2006-03-09 09:57:00 -->
+<!-- timestamp: 2006-03-09 00:57:00 -->
 ### (注意)
 
 ~~当プラグインは IIS + ActivePerl 環境で機能しないという報告をいただいています。~~

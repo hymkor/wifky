@@ -1,7 +1,7 @@
 ## [plugin] 静的HTML風URL
 
 <!-- source: b507c6577696e6d5020c5c5caa8445d4c49c7f5525c4 -->
-<!-- timestamp: 2006-07-15 23:09:00 -->
+<!-- timestamp: 2006-07-15 14:09:00 -->
 || wifky 1.0 | ×
 || wifky 1.1 | ○
 

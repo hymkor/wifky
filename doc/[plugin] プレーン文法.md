@@ -1,7 +1,7 @@
 ## [plugin] プレーン文法
 
 <!-- source: b507c6577696e6d5025a7d5ace1acb5a3fac8bbc1a -->
-<!-- timestamp: 2007-02-02 23:20:00 -->
+<!-- timestamp: 2007-02-02 14:20:00 -->
 || wifky 1.0 | ○ 
 || wifky 1.1 | ×
 

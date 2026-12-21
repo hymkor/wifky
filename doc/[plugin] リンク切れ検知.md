@@ -1,7 +1,7 @@
 ## [plugin] リンク切れ検知
 
 <!-- source: b507c6577696e6d5025aae5a3f5afa0cad4ace8b1a3cec -->
-<!-- timestamp: 2006-03-01 09:17:00 -->
+<!-- timestamp: 2006-03-01 00:17:00 -->
 リンク切れのあるページを表示すると、error.log というページに記録を残すプラグインです。
 
 [errlog-0.2.zip](%5Bplugin%5D%20リンク切れ検知.files/errlog-0.2.zip)

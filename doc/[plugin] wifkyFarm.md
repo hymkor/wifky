@@ -1,7 +1,7 @@
 ## [plugin] wifkyFarm
 
 <!-- source: b507c6577696e6d502779666b697641627d6 -->
-<!-- timestamp: 2007-03-26 01:09:00 -->
+<!-- timestamp: 2007-03-25 16:09:00 -->
 wifkyFarm は [hikifarm](http://hikiwiki.org/ja/HikiFarm.html) のように
 ブラウザだけで
 

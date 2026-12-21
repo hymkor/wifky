@@ -1,7 +1,7 @@
 ## [plugin] ドラフト一時保存プラグイン
 
 <!-- source: b507c6577696e6d5025a9c5a9e5a5d5a8c0bcebbefacdd2c8b5a7d5a9e5a0b5a4a5a3f -->
-<!-- timestamp: 2012-10-01 03:11:00 -->
+<!-- timestamp: 2012-09-30 18:11:00 -->
 * [draft-0.6_0.zip](%5Bplugin%5D%20ドラフト一時保存プラグイン.files/draft-0.6_0.zip)
 
 書きかけのページを「添付ファイル」扱いで、

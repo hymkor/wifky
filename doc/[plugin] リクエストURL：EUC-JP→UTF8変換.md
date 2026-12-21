@@ -1,7 +1,7 @@
 ## [plugin] リクエストURL：EUC-JP→UTF8変換
 
 <!-- source: b507c6577696e6d5025aae5afa5a8a5a9b5a8c5525c4a3545534d2a4052aaa55456483ac1d4b9b -->
-<!-- timestamp: 2009-01-13 09:19:00 -->
+<!-- timestamp: 2009-01-13 00:19:00 -->
 ### メイン機能
 
 EUC-JP コンテンツを UTF-8 へ[コンバート](%5Btool%5D%20コンテンツUTF8変換スクリプト.md)すると、

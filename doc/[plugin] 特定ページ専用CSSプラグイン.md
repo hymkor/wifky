@@ -1,7 +1,7 @@
 ## [plugin] 特定ページ専用CSSプラグイン
 
 <!-- source: b507c6577696e6d5026c3c4cae5aad1acb5a8b0ccedc1d3435355a7d5a9e5a0b5a4a5a3f -->
-<!-- timestamp: 2006-10-22 05:11:00 -->
+<!-- timestamp: 2006-10-21 20:11:00 -->
 特定のページのみに適用される CSS を定義できるようにするプラグインです。
 wifky 1.1向けです。
 

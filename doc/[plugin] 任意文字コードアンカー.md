@@ -1,7 +1,7 @@
 ## [plugin] 任意文字コードアンカー
 
 <!-- source: b507c6577696e6d5027c4a0b5dac8bbbaf5a3b1acb5a9c5a2a5a3f5aba1acb -->
-<!-- timestamp: 2008-06-22 00:34:00 -->
+<!-- timestamp: 2008-06-21 15:34:00 -->
 ```
 ((a http://ja.wikipedia.org/wiki/源義経 "Wikipediaの源義経のページ"))
 ```

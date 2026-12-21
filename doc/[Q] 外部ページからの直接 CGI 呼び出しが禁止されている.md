@@ -1,7 +1,7 @@
 ## [Q] 外部ページからの直接 CGI 呼び出しが禁止されている
 
 <!-- source: b515d5023b0b9c4f5aad1acb5a8b4aba4a9e4aec4ceb0ccd02347494028b6c4a3ddb0d4a7b4aca6b8dbbfd4a5b4ace4a6c4a4a4abe -->
-<!-- timestamp: 2006-01-29 22:52:00 -->
+<!-- timestamp: 2006-01-29 13:52:00 -->
 infoseek では、サイト内の html ファイルからのリファラーが無い
 CGI 向けリクエストは拒否されてしまいます。
 

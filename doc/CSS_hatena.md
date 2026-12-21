@@ -1,7 +1,7 @@
 ## CSS_hatena
 
 <!-- source: 343535f586164756e616 -->
-<!-- timestamp: 2006-06-03 19:53:00 -->
+<!-- timestamp: 2006-06-03 10:53:00 -->
 /* 
     本 CSS は、 Junya Kondo 氏が作られた hatena スタイル用の CSS を、
     tDiary の base.css とマージしたものです。

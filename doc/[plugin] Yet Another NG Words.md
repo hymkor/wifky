@@ -1,7 +1,7 @@
 ## [plugin] Yet Another NG Words
 
 <!-- source: b507c6577696e6d5029556470214e6f64786562702e4740275f6274637 -->
-<!-- timestamp: 2011-07-31 05:24:00 -->
+<!-- timestamp: 2011-07-30 20:24:00 -->
 * [yangwords-0.2.zip](%5Bplugin%5D%20Yet%20Another%20NG%20Words.files/yangwords-0.2.zip)
 
 本文・コメントに特定の単語が入っている場合に、登録を拒否させるプラグインです。

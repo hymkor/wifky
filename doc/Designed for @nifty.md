@@ -1,7 +1,7 @@
 ## Designed for @nifty
 
 <!-- source: 4456379676e656460266f6270204e696664797 -->
-<!-- timestamp: 2006-08-09 09:41:00 -->
+<!-- timestamp: 2006-08-09 00:41:00 -->
 ### Designed for @nifty とは
 
 wifky は、nifty の @homepage で動作することを念頭において開発しています。

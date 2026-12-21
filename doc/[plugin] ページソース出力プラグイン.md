@@ -1,7 +1,7 @@
 ## [plugin] ページソース出力プラグイン
 
 <!-- source: b507c6577696e6d5025aad1acb5a8b5adb1acb5a9bdb0decfc5a7d5a9e5a0b5a4a5a3f -->
-<!-- timestamp: 2007-01-01 05:18:00 -->
+<!-- timestamp: 2006-12-31 20:18:00 -->
 ページのソースを出力するアクションプラグインです。
 
 * [raw.pl](%5Bplugin%5D%20ページソース出力プラグイン.files/raw.pl)

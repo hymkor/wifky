@@ -1,7 +1,7 @@
 ## [plugin] エクスポート・インポートプラグイン
 
 <!-- source: b507c6577696e6d5025a8a5afa5a9b5add1acb5a8c1a6a5a4a5a3f5add1acb5a8c5a7d5a9e5a0b5a4a5a3f -->
-<!-- timestamp: 2012-09-29 00:28:00 -->
+<!-- timestamp: 2012-09-28 15:28:00 -->
 wifky のコンテンツをページ単位でエクスポート・インポートするプラグインです。
 
 ### 重要

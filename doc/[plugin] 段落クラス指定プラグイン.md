@@ -1,7 +1,7 @@
 ## [plugin] 段落クラス指定プラグイン
 
 <!-- source: b507c6577696e6d5023cacdcee5afa5a9e5a9bbb8d4cae5a7d5a9e5a0b5a4a5a3f -->
-<!-- timestamp: 2006-07-29 15:45:00 -->
+<!-- timestamp: 2006-07-29 06:45:00 -->
 段落のクラス(スタイル)を個別に指定するプラグインです。
 
 [anyclass-20060722.zip](%5Bplugin%5D%20段落クラス指定プラグイン.files/anyclass-20060722.zip)

@@ -1,7 +1,7 @@
 ## CSS_softgold
 
 <!-- source: 343535f537f6664776f6c646 -->
-<!-- timestamp: 2006-02-25 18:42:00 -->
+<!-- timestamp: 2006-02-25 09:42:00 -->
 /* tDiary soft-gold スタイル
 
 当 CSS は、tDiary 用に kosaka 氏が作られた、Soft-gold テーマを

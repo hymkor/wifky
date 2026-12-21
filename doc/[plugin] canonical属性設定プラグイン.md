@@ -1,7 +1,7 @@
 ## [plugin] canonical属性設定プラグイン
 
 <!-- source: b507c6577696e6d5023616e6f6e6963616c62c0b0cda0cfd4cae5a7d5a9e5a0b5a4a5a3f -->
-<!-- timestamp: 2010-08-05 05:47:00 -->
+<!-- timestamp: 2010-08-04 20:47:00 -->
 「正しいサイトURLを認識させるcanonical属性」を設定するプラグインです。
 * (参考)
   * [検索エンジン3社、正しいサイトURLを認識させるcanonical属性を導入（URLの正規化）::SEM&#x0020;R](http://www.sem-r.com/09/20090213153711.html)

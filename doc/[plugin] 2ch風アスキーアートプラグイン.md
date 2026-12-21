@@ -1,7 +1,7 @@
 ## [plugin] 2ch風アスキーアートプラグイン
 
 <!-- source: b507c6577696e6d5022336869c7f5a2a5a9b5ada1acb5a2a1acb5a8c5a7d5a9e5a0b5a4a5a3f -->
-<!-- timestamp: 2006-12-12 00:13:00 -->
+<!-- timestamp: 2006-12-11 15:13:00 -->
 * [aa-0.1.zip](%5Bplugin%5D%202ch風アスキーアートプラグイン.files/aa-0.1.zip)
 
 2ch 風のアスキーアートを表示するためのプラグインです。

@@ -1,7 +1,7 @@
 ## [hack] Tools での設定項目をプラグインで追加する方法
 
 <!-- source: b5861636b6d50245f6f6c637024a7c4aec0cfd4cae9b0ecccd4a2f5a7d5a9e5a0b5a4a5a3f4a7c4c9c2b3c4a9b4abeacdfbc1a -->
-<!-- timestamp: 2007-02-02 22:39:00 -->
+<!-- timestamp: 2007-02-02 13:39:00 -->
 次のようなコードを記述すると、Tools の画面で、
 設定項目を追加することができます。
 

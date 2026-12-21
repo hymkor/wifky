@@ -1,7 +1,7 @@
 ## CSS_wideheader
 
 <!-- source: 343535f577964656865616465627 -->
-<!-- timestamp: 2008-03-05 10:43:00 -->
+<!-- timestamp: 2008-03-05 01:43:00 -->
 div.main{
   float:right;
   width:70%;

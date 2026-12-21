@@ -1,7 +1,7 @@
 ## [Q] ホームページ作成ツールとして使う場合の注意
 
 <!-- source: b515d5025abd1acb5a0e5aad1acb5a8babee0cea5a4c1acb5abe4a8c4a7b4a6cbb8c4a6aebce9b7e4aec3cde0b5d -->
-<!-- timestamp: 2006-07-08 22:09:00 -->
+<!-- timestamp: 2006-07-08 13:09:00 -->
 [nyaos.org&#x0020;のトップページ](http://nyaos.org)は、
 wifky で作成されています。
 このように wifky を Wiki 的な利用ではなく、

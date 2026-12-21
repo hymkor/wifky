@@ -1,7 +1,7 @@
 ## [plugin] 第二サイドバー
 
 <!-- source: b507c6577696e6d5022c8e6c3f5a5b5a4a5a9c5a0d1acb -->
-<!-- timestamp: 2009-01-19 06:39:00 -->
+<!-- timestamp: 2009-01-18 21:39:00 -->
 通常、一つのサイドバーを二つにするプラグインです。
 
 * ダウンロード → [sidebar2.pl](%5Bplugin%5D%20第二サイドバー.files/sidebar2.pl)

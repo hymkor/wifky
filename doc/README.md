@@ -1,7 +1,7 @@
 ## README
 
 <!-- source: 6427f6e64705167656 -->
-<!-- timestamp: 2023-02-23 23:46:16 -->
+<!-- timestamp: 2023-02-23 14:46:16 -->
 ![wifky_s.jpg](README.files/wifky_s.jpg)
 
 wifky はインストールのしやすさを重視した、

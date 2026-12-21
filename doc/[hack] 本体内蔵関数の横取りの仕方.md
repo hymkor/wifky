@@ -1,7 +1,7 @@
 ## [hack] 本体内蔵関数の横取りの仕方
 
 <!-- source: b5861636b6d502bccd2cec6c2e2c2a4b8dfb4f4aec2b3acb8e4aae4aecbb5cacdf -->
-<!-- timestamp: 2008-04-30 10:35:00 -->
+<!-- timestamp: 2008-04-30 01:35:00 -->
 Perl 4 以来の機能「型グロブ」を使って、
 シンボルテーブル上の名前と関数の対応を書き換えます。
 

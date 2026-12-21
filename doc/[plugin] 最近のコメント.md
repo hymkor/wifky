@@ -1,7 +1,7 @@
 ## [plugin] 最近のコメント
 
 <!-- source: b507c6577696e6d502ab7c6b1e4aec5a3b5a1e5a3f5a8c -->
-<!-- timestamp: 2010-12-14 06:12:00 -->
+<!-- timestamp: 2010-12-13 21:12:00 -->
 サイト全体の最近のコメントをリストするプラグインです。
 
 * [recent_comment-0.2.zip](%5Bplugin%5D%20最近のコメント.files/recent_comment-0.2.zip)

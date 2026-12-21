@@ -1,7 +1,7 @@
 ## 掲示板 Part-X
 
 <!-- source: 7b7ccb8a8c4c0205162747d285 -->
-<!-- timestamp: 2012-09-07 17:53:00 -->
+<!-- timestamp: 2012-09-07 08:53:00 -->
 * [掲示板&#x0020;Part-I](掲示板%20Part-I.md)
 * [掲示板&#x0020;Part-II](掲示板%20Part-II.md)
 * [掲示板&#x0020;Part-III](掲示板%20Part-III.md)

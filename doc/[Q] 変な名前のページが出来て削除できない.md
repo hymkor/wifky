@@ -1,7 +1,7 @@
 ## [Q] 変な名前のページが出来て削除できない
 
 <!-- source: b515d502ac1d4aaccceb1c0b4aec5aad1acb5a8b4acadb0ddc8e4a6cabfedbcf4a7c4ada4aac4a4a -->
-<!-- timestamp: 2006-07-08 22:12:00 -->
+<!-- timestamp: 2006-07-08 13:12:00 -->
 IndexPage から、そのページの更新日時を確認してください。
 その後、FTP ツールで、データディレクトリ(wifky.dat) に入り、
 同じ更新日時のページファイルを見付けます。

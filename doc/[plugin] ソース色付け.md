@@ -1,7 +1,7 @@
 ## [plugin] ソース色付け
 
 <!-- source: b507c6577696e6d5025adb1acb5a9bfb7a9c5d4a1b -->
-<!-- timestamp: 2009-02-08 02:53:00 -->
+<!-- timestamp: 2009-02-07 17:53:00 -->
 Google Code Prettify を使ってソースの色付けをするプラグインです。
 利用には
 

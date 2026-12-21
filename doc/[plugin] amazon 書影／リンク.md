@@ -1,7 +1,7 @@
 ## [plugin] amazon 書影／リンク
 
 <!-- source: b507c6577696e6d50216d616a7f6e602db1f1b6cf25aae5a3f5afa -->
-<!-- timestamp: 2012-10-09 04:57:00 -->
+<!-- timestamp: 2012-10-08 19:57:00 -->
 書籍を ASIN番号で指定して、amazon.co.jp の書影を表示してリンクできるプラグインです。
 
 * Tools 画面にて設定したアソシエイトIDを紐つけることができます。

@@ -1,7 +1,7 @@
 ## [Q] can not access (ワークディレクトリ名) と表示される
 
 <!-- source: b515d5023616e602e6f6470216363656373702825afe1acb5afa5a7c5a3a5ace5afa5a8c5aaecceb92024a8c9cdbcb8a4a5b4ace4abe -->
-<!-- timestamp: 2009-01-19 10:57:00 -->
+<!-- timestamp: 2009-01-19 01:57:00 -->
 Sourceforge.jp のように、suexec されていない CGI 実行環境の場合、パーミッション上、CGI が自分でサーバ上に ワークディレクトリを作成できない場合があります。
 (一般のホスティングサービスでは少数派のようです)
 

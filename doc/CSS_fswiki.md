@@ -1,7 +1,7 @@
 ## CSS_fswiki
 
 <!-- source: 343535f566377796b696 -->
-<!-- timestamp: 2006-02-20 08:06:00 -->
+<!-- timestamp: 2006-02-19 23:06:00 -->
 /*
 
 本CSS は、たけぞう氏作の FreeStyleWiki で提供されている標準 CSS を、

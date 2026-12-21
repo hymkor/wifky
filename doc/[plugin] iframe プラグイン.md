@@ -1,7 +1,7 @@
 ## [plugin] iframe プラグイン
 
 <!-- source: b507c6577696e6d50296662716d656025a7d5a9e5a0b5a4a5a3f -->
-<!-- timestamp: 2006-03-22 09:24:00 -->
+<!-- timestamp: 2006-03-22 00:24:00 -->
 [iframe-0.2.zip](%5Bplugin%5D%20iframe%20プラグイン.files/iframe-0.2.zip)
 
 ### 概要
