@@ -1,0 +1,7 @@
+http://cgi.geocities.jp/scriptonwikipage/wiki.pl{Script on WikiPage}にて、
+マウスクリックで開閉可能な木構造の形式でリンクを表示するプラグイン tree が、
+wifky 1.4以降でも以降でも使えるように更新されています。
+
+詳細は以下のページにてご確認ください。
+
+* http://cgi.geocities.jp/scriptonwikipage/wiki.pl?p=%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3+%3E+tree{Script on WikiPage - プラグイン > tree}

@@ -1,0 +1,6 @@
+* ダウンロード：((br))==http://sourceforge.jp/projects/wifky/releases/58358==((br))
+https://github.com/hymkor/wifky/releases/tag/hmarks-1.14_2{Release hmarks-1.14_2 ((v #183)) hymkor/wifky}
+* 説明：>>{[plugin] 見出しマークプラグイン}
+
+Delicious のマーク画像が提供されなくなったため、
+tableタグで代用するようにしました。

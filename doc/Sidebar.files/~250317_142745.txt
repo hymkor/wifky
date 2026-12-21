@@ -1,0 +1,65 @@
+((html 0))
+
+((sfiles))
+
+!!! 検索
+
+((search))
+
+!!! タグ
+
+((taglist))
+
+!!! 目次
+
+* [SourceForge|http://sourceforge.jp/]
+** [プロジェクトページ|http://sourceforge.jp/projects/wifky/]
+** [ダウンロード|http://sourceforge.jp/projects/wifky/files/]
+** [メーリングリスト|http://lists.sourceforge.jp/mailman/listinfo/wifky-users]
+** [Mercurial レポジトリ|http://hg.sourceforge.jp/view/wifky/wifky_dev/]
+** [チケット一覧|http://sourceforge.jp/projects/wifky/ticket/]
+** http://togetter.com/li/63026{Togetter - 「wifky Rumors」}
+
+* wifky関連プロジェクト
+** [wutse cgi@sf|https://sourceforge.jp/projects/wutsecgi/]
+** [script on wikipage|http://www.geocities.jp/scriptonwikipage/]
+* [mixi community|http://mixi.jp/view_community.pl?id=414584]
+
+* [[FrontPage]]
+
+* [[◇文法【１】]]
+* [[◇文法【２】]]
+* [[ヘッダ・フッタ・CSS]]
+
+* [[インストールについて]]
+* [[セキュリティーガイド]]
+* [[管理者メニュー解説]]
+
+* プラグイン
+** [[プラグインリスト]]
+
+
+* [サンドボックス|./farm.cgi]
+
+* [[Hack the Wifky !]]
+  ((br))(ソース解説)
+
+!!! 連絡先
+
+* http://lists.sourceforge.jp/mailman/listinfo/wifky-users{メーリングリスト}
+* [[掲示板]]
+* Twitter: http://twitter.com/zetamatta{@zetamatta}
+
+((calender))
+
+!!! 最近のニュース
+
+((recentdiary 8))
+
+!!! 最近の更新
+
+((recentdays 7))
+
+!!! 最近のコメント
+
+((recent_comment))

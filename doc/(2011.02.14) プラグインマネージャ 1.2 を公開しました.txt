@@ -1,0 +1,8 @@
+!!! 変更点
+
+* アップロードしたプラグインを逆にダウンロードも出来るようにしました。
+
+
+!!! ダウンロード
+
+* http://sourceforge.jp/projects/wifky/releases/50947

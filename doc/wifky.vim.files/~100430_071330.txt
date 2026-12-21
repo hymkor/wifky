@@ -1,0 +1,39 @@
+vim で wifky のテキストを編集する時に、
+シンタックスハイライトさせるための方法をご説明します
+
+<<((#)). 以下を ~/.vim/syntax/wifky.vim として保存してください>>
+
+8<
+highlight wifkyStrong term=bold cterm=bold cterm=bold
+highlight wifkyEm term=italic ctermfg=4
+highlight wifkyAttachment  term=standout ctermfg=2
+highlight wifkyPre  ctermfg=1
+highlight wifkyQuote term=italic ctermfg=3
+
+syntax region wifkyPre start=/^8</   end=/>8$/
+syntax region wifkyPre start=/```/  end=/```/
+syntax match  wifkyStrong /^<<.*>>$/
+syntax match  wifkyStrong /^!.*$/
+syntax region wifkyEm  start=/'''*/   end=/'''*/
+syntax region wifkyEm  start=/^>>/ end=/<<$/
+syntax match  wifkyEm /^[ \t]*[:\*+]\+/
+syntax match  wifkyAttachment /<<{[^}]*}\({[^}]*}\)\?/
+syntax region Function   start=/((/   end=/))/
+syntax region Underlined start=/\[\[/ end=/\]\]/
+syntax region Underlined start=/>>{/  end=/}/   skip=/}{/
+syntax region Underlined start=/http:\/\/[^{ \n][^{ ]*{/ end="}"
+syntax match  Underlined /\[[^\]]*|http:\/\/[^\]]*\]/
+syntax match  wifkyQuote /^"".*$/
+>8
+
+<<((#)). ~/.vimrc に以下の文を追加してください>>
+
+8<
+syntax enable
+filetype on
+au! BufRead,BufNewFile w3mtmp* setfiletype wifky
+>8
+
+w3mtmp* のところは、ファイル名のパターンです。
+w3m 経由で vim を起動させた場合、常に wifky モードと認識するように設定しています。
+他のパターンがある場合は w3mtmp* の箇所を変更してください。

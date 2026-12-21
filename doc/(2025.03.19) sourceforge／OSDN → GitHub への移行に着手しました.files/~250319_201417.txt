@@ -1,0 +1,10 @@
+* https://forest.watch.impress.co.jp/docs/serial/yajiuma/1670651.html{「スラド」と「OSDN」は結局終了へ 〜サービス終了予定は3月31日 - やじうまの杜 - 窓の杜 }
+
+今までファイル置き場として、OSDN (旧sourceforge.jp）のストレージを利用してきましたが、上記のとおりサービス終了がアナウンスされており、また現在すでにダウンロードページもほとんど機能していないようなので、主要なファイルから https://github.com/hymkor/wifky/releases{GitHub の Releases ページ} へ移動させ始めました。
+
+本サイトからのリンクも新しいものから順次張り替えを行っていきます（古いものはしないかもしれません）
+
+また、GitHub Releases OR http://wifky.nyaos.org へ移行できていない sourceforge / OSDN コンテンツで、ダウンロードできず不都合なものがありましたら、https://github.com/hymkor/wifky/discussions/2{GitHub の Discussion} へ一報ください。
+
+wifky の発展においては、旧 sourceforge.jp / OSDN にはたいへんお世話になりました。
+運営に携わってこられた各位に、この場を借りてお礼を申し上げます。ありがとうございました。

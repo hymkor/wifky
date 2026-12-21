@@ -1,0 +1,9 @@
+!!! ダウンロード
+
+* http://sourceforge.jp/projects/wifky/releases/50477{リリース詳細: 1.5.6_2 (wifky_dev) - A Single File Wiki - wifky! - SourceForge.JP}
+
+!!! 修正点
+
+* ファイルのダウンロードが1分で打ち切られてしまう問題を修正しました。
+
+本問題は安定版(1.4)にも含まれているので、追って安定版も修正いたします。

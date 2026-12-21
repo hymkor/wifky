@@ -1,0 +1,215 @@
+!!! ユーザ製作のプラグイン
+
+ありがとうございます＞ご製作者各位。
+
+当ページは自由に編集可能です。
+自由に追記ください。
+
+: http://bauxite.sakura.ne.jp/wiki/mypad.cgi?p=plugin%2Fmore.pl{more.pl改良版}
+  (http://bauxite.sakura.ne.jp/wiki/mypad.cgi{bauxite:チラシの裏})
+:: more.pl オリジナルの```((img…))``` を、
+   添付ファイル以外でも使えるようにしたバージョンにする差分です。
+: http://bauxite.sakura.ne.jp/wiki/mypad.cgi?p=plugin%2Farchive.pl{archive.pl}
+  (http://bauxite.sakura.ne.jp/wiki/mypad.cgi{bauxite:チラシの裏})
+:: 変更前のページ内容を自動バックアップします。
+   前回の変更が前日以前の時のみ、バックアップされます。
+: http://bauxite.sakura.ne.jp/wiki/mypad.cgi?p=plugin%2Fparanoid.pl{paranoid.pl}
+  (http://bauxite.sakura.ne.jp/wiki/mypad.cgi{bauxite:チラシの裏})
+:: メールアドレスをベタ書きする```((mailadd…))```
+   (ボット対策に文字を一部置換します) ,
+   ルビつき文字の記述する ```((ruby…))``` ,
+   任意のスタイルシートで装飾する ```((span…))``` の3つを拡張します。
+
+: http://chimachima-site.hp.infoseek.co.jp/{heading_list.pl}
+   (ちまちまとやっていくサイト→ wifkyプラグイン)
+:: JavaScriptで、見出しリストを作成します。outline に似ています。
+: http://chimachima-site.hp.infoseek.co.jp/{fold.pl}
+   (ちまちまとやっていくサイト→ wifkyプラグイン)
+:: セクションの折り畳みを実現します。クッキーを使って、閲覧者毎に折り畳み情報を
+   記録することもできます。
+: http://chimachima-site.hp.infoseek.co.jp/{bookmarklet.pl}
+   (ちまちまとやっていくサイト→ wifkyプラグイン)
+:: インラインで、bookmarklet 用のリンクを生成します。
+   セキュリティーのため、凍結ページでのみ機能するようになっています。
+
+: http://chibi.chobi.net/~nogood/index.cgi?p=banner.pl{banner.pl}
+  (http://chibi.chobi.net/~nogood/{NoGood が CHOBI.NET さんに
+   間借りして運営しているサイト})
+:: 任意の画像と任意のリンク先を表示可能にします。
+   凍結しているページでのみ機能します。
+: http://chibi.chobi.net/~nogood/index.cgi?p=color.pl{color.pl}
+  (http://chibi.chobi.net/~nogood/{NoGood が CHOBI.NET さんに
+   間借りして運営しているサイト})
+:: 引数の文字列に任意の色を設定します。
+: http://chibi.chobi.net/~nogood/index.cgi?p=logger.pl{logger.pl}
+  (http://chibi.chobi.net/~nogood/{NoGood が CHOBI.NET さんに
+   間借りして運営しているサイト})
+:: ページのアクセスを記録します。
+: http://chibi.chobi.net/~nogood/index.cgi?p=ref_html.pl{ref_html.pl}
+  (http://chibi.chobi.net/~nogood/{NoGood が CHOBI.NET さんに
+   間借りして運営しているサイト})
+:: 添付ファイルを素の html としてそのまま展開します。
+   凍結しているページでのみ機能します。
+: http://chibi.chobi.net/~nogood/index.cgi?p=versions.pl{versions.pl}
+  (http://chibi.chobi.net/~nogood/{NoGood が CHOBI.NET さんに
+   間借りして運営しているサイト})
+:: プラグインのバージョン情報を、著作権表示部に挿入します。
+
+: http://childs.squares.net/wiki/index.cgi?p=%5Bwifky%5D+%BA%C7%BD%AA%B9%B9%BF%B7%BB%FE%B9%EF%A4%F2%C9%BD%BC%A8%A4%B9%A4%EB%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3{
+lastdate.pl} (http://childs.squares.net/d/{Sense of Dary})
+:: そのページの最終更新時刻を表示します。
+: http://childs.squares.net/wiki/index.cgi?p=%5Bwifky%5D+%B0%EC%BB%FE%C5%AA%A4%CA%A5%DA%A1%BC%A5%B8%A4%CE%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3{
+temppage_in} (http://childs.squares.net/d/{Sense of Dary})
+:: 一時的なページを作りそれを表示します。入力したデータはファイルに書き出さず破棄されます。
+
+: http://park7.wakwak.com/~blackbox/cgi-bin/wifky.cgi?p=wifky{
+NG words}
+ (http://park7.wakwak.com/~blackbox/cgi-bin/wifky.cgi{BBL::Wiki})
+:: SPAM 除けプラグインです。
+   登録した NG ワードを含むページ・コメント登録を阻止します。
+: http://park7.wakwak.com/~blackbox/cgi-bin/wifky.cgi?p=wifky{
+ref_textj}
+ (http://park7.wakwak.com/~blackbox/cgi-bin/wifky.cgi{BBL::Wiki})
+:: 添付ファイルをテキストとみなして引用します。
+   Perl 5.8〜 のEncode モジュールを使って、
+   元テキストの文字コードを変換してくれます。
+
+: http://wave.iobb.net/blog/log/eid113.html{lilbox.pl}
+   (http://wave.iobb.net/blog/{備忘録か日記のようなもの})
+:: http://www.websmith.co.jp/lilbox/index.php{lilbox.php} 
+    というアマゾン広告スクリプトを iframe 内で呼び出す広告プラグインです。別途 php サーバが必要です。
+
+:http://hpcgi2.nifty.com/wutse/wifky/wifky.cgi?p=%5Bwifky%5D%A5%AB%A5%A6%A5%F3%A5%BF%A1%BC%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3{
+counter.pl}
+ (http://www.geocities.jp/nwroom/{wutseの勉強部屋})
+:: ページ毎の参照数をグラフで表示するプラグインです。
+:http://hpcgi2.nifty.com/wutse/wifky/wifky.cgi?p=%5Bwifky%5DNotFound%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3{
+notfound.pl}
+ (http://www.geocities.jp/nwroom/{wutseの勉強部屋})
+:: 存在しないページへアクセスされた時、
+   空のページを表示するのではなく指定したページを表示させるプラグインです。
+: http://hpcgi2.nifty.com/wutse/wifky/wifky.cgi?p=%5Bwifky%5DGoogleMap%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3{gmap.pl}
+ (http://www.geocities.jp/nwroom/{wutseの勉強部屋})
+:: GoogleMapをWikiに貼り付ける為のプラグインです。
+
+:http://goatclub.hp.infoseek.co.jp/{ls_chapt.pl}(遊び場→【wifky】1.1 ls_chapt プラグイン)
+::章番号・項番号をつけたページタイトルをソートします。インデントつきの一覧と、ナビゲーション（Back,Next）を作成できます。
+
+:http://goatclub.hp.infoseek.co.jp/{edit_helper.pl}(遊び場→【wifky】1.3 edit_helper プラグイン)
+::Edit画面にjavascriptで入力支援ボタンを追加します。wifky本体の改造が必要です。
+
+:http://cgi38.plala.or.jp/lowtech/index.cgi?p=access_log.pl+-+wifky%E3%81%AB%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%AD%E3%82%B0%E6%A9%9F%E8%83%BD%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B{access_log.pl} ([nt lowtech|http://cgi38.plala.or.jp/lowtech/])
+:: アクセスログ機能を追加する yet another プラグイン。
+
+:http://cgi38.plala.or.jp/lowtech/index.cgi?p=comment_out.pl+-+wifky%E3%81%AB%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%82%A2%E3%82%A6%E3%83%88%E6%A9%9F%E8%83%BD%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B{comment_out.pl} ([nt lowtech|http://cgi38.plala.or.jp/lowtech/])
+:: ```<!-- -->``` に展開されるコメントアウトプラグイン ```((co ...))``` と、HTMLに展開しない ```((rem ...))``` のセット。
+
+: http://www.cybnet.co.jp/~enomoto/index.cgi?p=Wifky+Plugin#p1{
+  matex.pl}(Wolf & Kiss)
+:: MathMLを用いて、wifky上で数式表示を可能にします。
+: http://www.cybnet.co.jp/~enomoto/index.cgi?p=Wifky+Plugin#p2{
+    wkmenu.pl}(Wolf & Kiss)
+:: Windowsアプリのようなメニュー(ポップアップメニュー)を作成します。
+
+: [sowp.Rinclude|http://cgi.geocities.jp/scriptonwikipage/wiki.pl?p=%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3+%3E+rinclude] ([SoWP|http://www.geocities.jp/scriptonwikipage/])
+:: 別の wifky ページを取込み、何の加工もせずそのまま挿入します。どのような名前のページでも指定できます。また、挿入するページ全体を div 要素で括って、id属性、class属性、style属性を与えることも可能です。
+: [sowp.ui.Finclude|http://cgi.geocities.jp/scriptonwikipage/wiki.pl?p=%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3+%3E+finclude] ([SoWP|http://www.geocities.jp/scriptonwikipage/])
+:: 別の wifky ページを取込み、表示を切り替えるためのコントロールなどを付して、挿入します。また、挿入した内容の表示/非表示を閲覧者が切り替えられます。
+: [sowp.ui.Tabs|http://cgi.geocities.jp/scriptonwikipage/wiki.pl?p=%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3+%3E+tabs] ([SoWP|http://www.geocities.jp/scriptonwikipage/])
+:: 複数の wifky ページを取込み、表示を切り替えるためのタブを付して、挿入します。また、タブのクリックによりどの内容を表示するかを閲覧者が切り替えられます。
+: [sowp.ui.Winclude|http://cgi.geocities.jp/scriptonwikipage/wiki.pl?p=%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3+%3E+winclude] ([SoWP|http://www.geocities.jp/scriptonwikipage/])
+:: 別のwifkyページを取込み、可動式のウィンドウ形式で表示します。
+: [sowp.ui.Tip|http://cgi.geocities.jp/scriptonwikipage/wiki.pl?p=%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3+%3E+tip] ([SoWP|http://www.geocities.jp/scriptonwikipage/])
+:: マウスカーソルを近づけるとツールチップが表示されるようになります。
+: [sowp.ui.Tree|http://cgi.geocities.jp/scriptonwikipage/wiki.pl?p=%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3+%3E+tree] ([SoWP|http://www.geocities.jp/scriptonwikipage/])
+:: マウスクリックで開閉可能なツリー構造の形式でリンクを表示するプラグインです。
+: [perl|http://cgi.geocities.jp/scriptonwikipage/wiki.pl?p=%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3+%3E+perl] ([SoWP|http://www.geocities.jp/scriptonwikipage/])
+:: wifky ページとして作成されたPerlスクリプトをプラグインとして実行します。 
+: [sowp.HeartRailsCapture|http://cgi.geocities.jp/scriptonwikipage/wiki.pl?p=%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3+%3E+HeartRailsCapture] ([SoWP|http://www.geocities.jp/scriptonwikipage/])
+:: 指定するウェブサイトのサムネール画像を生成し、表示します。
+: [sowp.HeartRailsGraph|http://cgi.geocities.jp/scriptonwikipage/wiki.pl?p=%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3+%3E+HeartRailsGraph] ([SoWP|http://www.geocities.jp/scriptonwikipage/])
+:: 円グラフを生成し、表示します。
+: [sowp.WeatherHacks|http://cgi.geocities.jp/scriptonwikipage/wiki.pl?p=%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3+%3E+WeatherHacks] ([SoWP|http://www.geocities.jp/scriptonwikipage/])
+:: 指定の都市と日の天気予報を表示します。
+: [sowp.Ls++|http://cgi.geocities.jp/scriptonwikipage/wiki.pl?p=%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3+%3E+ls%2B%2B] ([SoWP|http://www.geocities.jp/scriptonwikipage/])
+:: wifky 組み込みのプラグイン「ls」の機能を高機能にしたものです。タイトルが指定のパターンを満たす wifky ページを検索し、指定の順番で並べ替えて、表示します。表示の方法は、既定ではリスト形式ですが、表形式、円グラフ形式など、他のプラグインを使ってカスタマイズすることも可能です。
+: [sowp.KaoCol|http://cgi.geocities.jp/scriptonwikipage/wiki.pl?p=%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3+%3E+KaoCol] ([SoWP|http://www.geocities.jp/scriptonwikipage/])
+:: 無料で使用できる画像を提供しているウェブサイト 「顔文字コレクション (http://www.kaocol.com/)」 で提供されている顔文字画像を貼り付けるものです。例えば、「((ll))笑((rr))」という記述で「<<{sowp.KaoCol.Warai.gif}」と表示されます。自分の好きな顔文字を追加もできます。初期設定のままで使える顔文字は「((ll))笑((rr))」「((ll))爆笑((rr))」「((ll))泣((rr))」「((ll))はてな((rr))」「((ll))怒((rr))」「((ll))大好き((rr))」など 36種類です。
+
+
+以上、無断リンク失礼します。``m(__)m``
+
+!!! 当サイトで提供しているプラグイン
+
+: [[more.pl|[plugin] 諸々詰合せ]]
+:: サンプルを兼ねた修飾関係のツール集です。
+    サイズ調整可能な画像表示(img) , 画像付きリンク(banner) , 
+    青色表示(blue) , プラグインバージョン表示(version) ,
+    日付でグルーピングした更新ページリスト(recentdays)
+    などがあります。
+    いろんな方々による、改良バージョンが存在します。
+: [[nikky.pl|[plugin] にっきプラグイン]]
+:: (yyyy.mm.dd) で始まるページについて、
+    「にっき」としての表示をサポートするプラグインです。
+    最新に「にっき」、カレンダー、RSS 出力、リファラーの
+    記録・表示などができます。
+: [[fancyurl.pl|[plugin] 静的HTML風URL]] (wifky 1.1 以降必要)
+:: いかにも CGI風となる URL を
+    ```http://localhost/cgi-bin/wifky.pl/8223030363e20363e2234392.html```
+   といった形式に変更します。
+: [[rawhtml.pl|[plugin] マクロプラグイン]]
+:: 任意の HTML を展開するためのプラグインです。
+   HTML 自体は設定画面(Tools)で定義し、
+    ```((任意の名前))``` といった形でページ中から呼び出します。
+   主に、プロバイダーから提供されているアクセスカウンタや、
+   ブログパーツなどを利用する際に用います。
+   また、引数を取ることもできるため、マクロ的に用いることも可能です。
+: [[index.plg|[plugin] ディレクトリ名リンクプラグイン]]
+:: 自ページへのリンクに使われる URL をスクリプト名から、
+    ディレクトリ名に変更します。
+    スクリプト名を index.cgi にしたり、.htaccess で
+    ディレクトリ名へのアクセス→CGIアクセスに定義されている時に、
+    表記をディレクトリ名で統一させたい場合などに使います。
+: [[ad.pl|[plugin] バナー広告プラグイン]]
+  (wifky 1.1以降では不要)
+:: 無料サービスを利用する時に出力を義務付けられるバナー広告の表示を
+    サポートするプラグインのテンプレートです。
+    普通、何もせずともプロバイダー側で強制的にバナー広告が挿入されますが、
+    画像・添付ファイルの出力が壊れてしまうため、
+    強制広告挿入をオフにして、当プラグインで HTML 
+    出力の時だけ挿入するようにします。
+    wifky 1.1以降では、本体の設定項目
+    ``HTML-Code after <body> (for banner)``で用が足りるので不要となっています。
+:[[autolink.pl|[plugin] キーワード自動リンクプラグイン]]
+:: 「○○とは」などというページを作ると、以後、○○という単語が現れた時、
+   自動で「○○とは」へリンクさせるプラグインです。
+   実際は「とは」などの接尾語は自由に設定できます(接頭語も Ok)
+:[[robot_stealth.pl|[plugin] ロボットステルスプラグイン]]
+:: 特定のユーザエージェント(たいていボット)からのアクセスに対し、
+   ページを隠すプラグインです。
+:[[ref_text.pl|[plugin] 添付テキストファイル表示]]
+:: 添付ファイルのテキストを、そのまま、テキストファイルとして、
+   本文に展開するプラグインです。
+:[[vote.pl|[plugin] 投票箱プラグイン]]
+:: 投票箱プラグインです。ページ内に投票箱を設置できます。
+:[[duppage.pl|[plugin] ページ複写ボタン]]
+:: 現在表示されているページをテンプレートとして、
+   これを複写して、新ページを作成するフォームを表示します。
+:[[cowifky.cgi|[plugin] ブログペット投稿CGI]]
+:: ブログペットからの投稿を受け取る「CGI」です。
+   UTF8 からのコンバートを行う都合、Perl 5.8 が必要です。
+   ブログペットを表示するだけであれば、rawhtml.pl で十分です。
+:[[pluginmgr.pl|[plugin] プラグインマネージャ]]
+:: ウェブ経由で、プラグインをアップロード・有効化/無効化・削除
+   するためのプラグインです。
+:[[amazon.pl|[plugin] amazon 書影/リンク]]
+:: amazon.co.jp の書影とリンクを作成するプラグインです。
+   アソシエイトプログラムに対応しています。
+:[[wifkyFarm|[plugin] wifkyFarm]]
+:: hikifarm のように、サブの Wiki サイトをウェブ操作で
+   作成できるようにする CGI です。
+   wifky 1.1.7_1 以降が必要です
+
+!!! 説明なしバージョン
+
+((ls [plugin]*))

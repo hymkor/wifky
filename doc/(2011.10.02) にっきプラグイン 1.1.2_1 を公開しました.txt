@@ -1,0 +1,11 @@
+不具合修正です。
+
+!!! 変更点
+
+* date= や a=nikky で表示された Footest/Sidebar/Header などで ```((on_nikky nextday))``` の nextday が表示されない問題を修正
+
+Footer やページそのものでは問題なく表示されていましたが、Footest/Sidebar/Header などでは、現在、にっきページを表示していると認識できていませんでした。
+
+!!! ダウンロード
+
+* http://sourceforge.jp/projects/wifky/releases/53375

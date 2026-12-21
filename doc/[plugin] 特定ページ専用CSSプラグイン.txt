@@ -1,0 +1,19 @@
+特定のページのみに適用される CSS を定義できるようにするプラグインです。
+wifky 1.1向けです。
+
+* <<{pagecustomcss-0.1.zip}
+
+このプラグインを導入すると、Tools 画面に以下の項目が追加されます。
+
+: Prefix for Page-custom CSS
+:: 専用CSSページのページ名の接頭語を定義します。
+: Postfix for Page-custom CSS 
+:: 専用CSSページのページ名の接尾語を定義します。
+
+たとえば、「Prefix for Page-custom CSS」に「``CSS for ``」と記述すると、
+「CSS for FrontPage」というページが、
+「FrontPage」に対する追加CSSを定義するページとなります。
+
+* Prefix…,Postfix… 双方が未定義の場合、機能は off になります。
+* 静的URLプラグインとの併用時に、うまく動作しなかったという報告があります(調査中)
+

@@ -1,0 +1,5 @@
+* ダウンロード：http://sourceforge.jp/projects/wifky/releases/58358
+* 説明：>>{[plugin] 見出しマークプラグイン}
+
+Delicious のマーク画像が提供されなくなったため、
+tableタグで代用するようにしました。

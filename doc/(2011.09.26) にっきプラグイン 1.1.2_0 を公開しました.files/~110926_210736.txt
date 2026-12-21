@@ -1,0 +1,13 @@
+!!! 変更点
+
+* にっきページだけで続くコマンドを実行する ```((on_nikky))`` コマンドを追加
+
+```((on_nikky prevday))``` とか ```((on_nikky nextday))``` などとすると、
+(YYYY.MM.DD) 形式のページの時だけ ```((prevday))``` , ```((nextday))```
+などが実行されます。
+
+* ((prevday)),((nextday))を Footer に入れて、複数ページを表示した時に、表示ページの前日、翌日ではなく、ページ群の前日、翌日が表示されていたのを修正。
+
+!!! ダウンロード
+
+* http://sourceforge.jp/projects/wifky/releases/53327

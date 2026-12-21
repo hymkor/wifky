@@ -1,0 +1,15 @@
+!!! 修正点
+
+!! 仕様変更
+
+* 生URLの拡張子が jpg, jpeg, gif, png の時、<a>タグではなく、<img>タグにするようにした
+
+!! 不具合修正
+
+* ソート順を変えた時に、tag 指定が消えてしまう不具合を修正
+* float要素を使った時に、previewでテキストエリアが右にズレることがあるのを回避
+* p=(空文字) と設定した時にエラーとなる問題を修正
+
+!!! ダウンロード
+
+* http://sourceforge.jp/projects/wifky/releases/51526{リリース詳細: 1.5.7_0 (wifky_dev) - A Single File Wiki - wifky! - SourceForge.JP}

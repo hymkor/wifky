@@ -1,0 +1,30 @@
+!!! ダウンロード
+
+* http://sourceforge.jp/projects/wifky/releases/52291{wifky 1.5.8}
+* http://sourceforge.jp/projects/wifky/releases/52290{nikky.pl 1.1.1_0}
+* >>{[plugin] 見出しマークプラグイン}
+
+!!! 変更点
+
+!! Footest サポート
+
+<<{Footest図解.png}
+
+Footer は、にっきプラグインでは引用各ページの末尾に付くため、
+本当の意味でのフッタに相当するものがありませんでした。
+「Footest」は「Header」に非対称ながら対応するもので、
+1ページ表示時も、にっき表示時も、表示ページ全体の末尾一箇所だけに表示されます。
+
+!! wifky 1.5.8_0 変更点
+
+* 上記 Footest 対応
+* %preferences で select〜option を使えるようにした。
+* デフォルトのCSSで、pre の背景色を #DDF から #DDD とし、margin を上下左右5mm へ変更した。
+
+!! にっきプラグイン 1.1.1_0 変更点
+
+* 上記 Footest 対応
+
+!! 見出しマークプラグイン 1.8_0 変更点
+
+* Footest で見出しを表示しないようにした。

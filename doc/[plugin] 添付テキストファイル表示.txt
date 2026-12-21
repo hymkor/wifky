@@ -1,0 +1,9 @@
+添付したテキストファイルを、そのまま本文中に表示します。
+
+<<{ref_text.pl}
+
+!!! 例
+
+<pre>
+   ((ref_text ref_text.pl))
+</pre>

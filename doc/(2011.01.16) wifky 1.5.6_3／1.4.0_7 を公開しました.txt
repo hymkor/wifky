@@ -1,0 +1,8 @@
+!!! ダウンロード
+
+* http://sourceforge.jp/projects/wifky/releases/50622{リリース詳細: 1.5.6_3 (wifky_dev) - A Single File Wiki - wifky! - SourceForge.JP}
+* http://sourceforge.jp/projects/wifky/releases/50623{リリース詳細: 1.4.0_7 (wifky) - A Single File Wiki - wifky! - SourceForge.JP}
+
+!!! 変更点
+
+* HTMLで、ログイン画面等へのリンク等、検索ロボットがクロールする必要のないことを示す属性「rel="nofollow"」が「ref="nofollow"」となっていたのを修正しました。

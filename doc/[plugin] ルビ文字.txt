@@ -1,0 +1,37 @@
+!!! 概要
+
+((ruby 単語 テキスト))にルビを付ける((ruby 機能拡張 プラグイン))です。
+
+8<
+((ruby 単語 テキスト))にルビを付ける((ruby 機能拡張 プラグイン))です。
+>8
+
+次のようなタグを利用しています。
+
+8<
+<ruby><rb>第一引数</rb><rp>(</rp><rt>第二引数</rt><rp>)</rp></ruby>
+>8
+
+Firefox は本来ルビのタグをサポートしていないのですが、
+下記サイトで紹介されている手法を元に CSS で、実現しています。
+(ブラウザが Firefox の場合、当プラグインが自動で、CSS を追加するようになっています)
+
+* http://www.akatsukinishisu.net/itazuragaki/2001_10.html#ruby_for_Mozilla_3{
+徒書・2001年10月}
+* http://www.akatsukinishisu.net/itazuragaki/css/use_ruby_style_as_user_stylesheet.html{
+ルビ表示はユーザスタイルシートで! - 徒書}
+* http://blog.livedoor.jp/dankogai/archives/50516570.html{
+  404 Blog Not Found:css - ルビの理想と現実}
+
+IE , Firefox 以外のブラウザでは、ルビ文字列とならず、
+
+8<
+単語(テキスト)にルビを付ける機能拡張(プラグイン)です。
+>8
+
+というような表示になってしまいますので、ご了承ください。
+(上記 CSS を使えば、Opera も大丈夫だそうですが、開発者環境で確認できていないので、とりあえず、Firefox だけにしています)
+
+!!! ダウンロード
+
+<<{cssruby-20060603.zip}

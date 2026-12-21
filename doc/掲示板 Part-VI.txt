@@ -1,0 +1,13 @@
+1行掲示板では書きにくいようでしたら、
+http://sourceforge.jp/projects/wifky/{SourceForge.jp}の
+http://sourceforge.jp/projects/wifky/forums/{公開フォーラム}や、
+http://sourceforge.jp/projects/wifky/tracker/{トラッキング}の方に
+書いていただいても Ok です。
+
+* [[掲示板 Part-I]]
+* [[掲示板 Part-II]]
+* [[掲示板 Part-III]]
+* [[掲示板 Part-IV]]
+* [[掲示板 Part-V]]
+
+((comment -f))

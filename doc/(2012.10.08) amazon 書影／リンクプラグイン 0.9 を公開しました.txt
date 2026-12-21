@@ -1,0 +1,16 @@
+* >>{[plugin] amazon 書影/リンク}
+
+amazon.co.jp へアクセスする際に経由するプロクシーCGIのデフォルトを
+「``forgot.uh-oh.jp/amazon_proxy.cgi``」から
+「``wifky.sourceforge.jp/cgi-bin/amazon_proxy.cgi``」へ変更しました。
+
+なお、デフォルトが変わるだけですので、明示的に設定 ProxyServer の内容を
+ ``wifky.sourceforge.jp/cgi-bin/amazon_proxy.cgi``
+に変えれば、バージョンアップする必要はありません。
+
+また、既存の書影については影響しませんので、
+改めて書影を貼り直す必要などはありません。
+
+変更の理由ですが、単に開発者のサーバ移転で、
+forgot.uh-oh.jp がそのうち使えなくなる可能性があるためです。
+個人的な理由で申しわけありません。

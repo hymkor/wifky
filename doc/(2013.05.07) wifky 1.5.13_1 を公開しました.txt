@@ -1,0 +1,8 @@
+!!! ダウンロード
+
+* ==http://sourceforge.jp/projects/wifky/releases/58780==
+* https://github.com/hymkor/wifky/releases/tag/1.5.13_1
+
+!!! 変更点
+
+* ```((title))``` 中に`@` `` `@`などを使うと、```<tt>``` などのタグがタイトルに出てしまう問題を修正しました。

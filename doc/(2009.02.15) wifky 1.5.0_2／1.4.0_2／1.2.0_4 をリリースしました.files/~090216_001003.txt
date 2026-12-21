@@ -1,0 +1,22 @@
+!!! 変更点
+
+'''重大な不具合修正です'''。
+ページ名のエスケープ処理漏れがありました。たとえば：
+
+8<
+</title><script>alert("hoge")</script><title>
+>8
+
+という名前のページを作成すると、スクリプト部分の alert が実行されて、
+表示の度に「hoge」というダイアログを表示してしまいます。
+
+!!! ダウンロード
+
+:安定版(1.4系列)
+::[wifky (1.4.0_2)|http://sourceforge.jp/projects/wifky/releases/37660]
+:開発版(1.5系列)
+::[wifky_dev (1.5.0_2)|http://sourceforge.jp/projects/wifky/releases/37661]
+:前安定版(1.2系列)
+::[wifky_old (1.2.0_4)|http://sourceforge.jp/projects/wifky/releases/37670]
+
+なお、1.0.3 には当不具合はありません。

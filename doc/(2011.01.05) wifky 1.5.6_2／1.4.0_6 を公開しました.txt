@@ -1,0 +1,10 @@
+!!! ダウンロード
+
+* 開発版：
+** http://sourceforge.jp/projects/wifky/releases/50477{リリース詳細: 1.5.6_2 (wifky_dev) - A Single File Wiki - wifky! - SourceForge.JP}
+* 安定版
+** http://sourceforge.jp/projects/wifky/releases/50478{リリース詳細: 1.4.0_6 (wifky) - A Single File Wiki - wifky! - SourceForge.JP}
+
+!!! 修正点
+
+* 添付ファイルのダウンロードが1分で打ち切られてしまう問題を修正しました。
