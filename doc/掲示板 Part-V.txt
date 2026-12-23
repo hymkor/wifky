@@ -3,4 +3,4 @@
 * [[掲示板 Part-III]]
 * [[掲示板 Part-IV]]
 
-((comment -f))
+((comment -f 1))
