@@ -25,7 +25,8 @@ MDDIR=$(CURDIR)/doc
 HTMLDIR=$(CURDIR)/docs
 
 doc:
-	wifky2fs -utc -eucjp -frontpage-to-readme $(DATDIR) $(MDDIR)
+	wifky2fs -utc -eucjp $(DATDIR) $(MDDIR)
+	joinarticles $(MDDIR)/(2*.md $(MDDIR)/FrontPage.md > $(MDDIR)/README.md
 	indexpage -utc $(MDDIR) > $(MDDIR)/IndexPage.md
 	indexpage -utc -r $(MDDIR) > $(MDDIR)/RecentPage.md
 
