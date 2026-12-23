@@ -3,9 +3,9 @@
 <!-- source: 7b7ccb8a8c4c0205162747d26594 -->
 <!-- timestamp: 2006-07-29 22:21:00 -->
 1行掲示板では書きにくいようでしたら、
-~~SourceForge.jp~~[^fn0]の
-~~公開フォーラム~~[^fn1]や、
-~~トラッキング~~[^fn2]の方に
+~~SourceForge.jp~~[^qfza0]の
+~~公開フォーラム~~[^qfza1]や、
+~~トラッキング~~[^qfza2]の方に
 書いていただいても Ok です。
 
 * [掲示板&#x0020;Part-I](掲示板%20Part-I.md)
@@ -284,6 +284,6 @@
 <!-- comment:end -->
 
 
-[^fn0]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/~~
-[^fn1]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/forums/~~
-[^fn2]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/tracker/~~
+[^qfza0]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/~~
+[^qfza1]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/forums/~~
+[^qfza2]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/tracker/~~

@@ -19,7 +19,7 @@ wifky で「にっき」を書く場合の支援プラグインです。
 
 ### インストール
 
-~~ダウンロードページ~~[^fn0]より、
+~~ダウンロードページ~~[^ioss0]より、
 アーカイブファイル nikky-X.XX.X.zip をダウンロードしてください。
 これを展開して、nikky.pl をワークディレクトリ(wifky.dat)に置いてください。その後、ナビゲーションメニューの Tools を押下すると、
 設定画面に下記のような項目が現れます。
@@ -59,7 +59,7 @@ wifky で「にっき」を書く場合の支援プラグインです。
 ##### アクションプラグイン方式
 
 「``Print diary as FrontPage``」を On にして、FrontPage にアクセスするか
-[^fn2]、
+[^ioss2]、
 `` ((a_nikky `` *適当な標題文字列*`` )) `` 
 で生成される URL「`` http://…/wifky.pl?a=nikky ``」へアクセスする
 ことにより、最新３回分の日記を新しいものより順に表示します。
@@ -335,8 +335,8 @@ wifky 0.81 で、リンクアンカーを含む標題が RSS 上で化けるよ�
 * RSS 出力の charset を wifky 本体のものと合わせるようにした。
 
 以降は、~~
-ダウンロードページの変更履歴~~[^fn1]参照のこと
+ダウンロードページの変更履歴~~[^ioss1]参照のこと
 
-[^fn0]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/files/~~
-[^fn1]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/files/~~
-[^fn2]: p=FrontPage という指定を明示的に入れてはいけません
+[^ioss0]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/files/~~
+[^ioss1]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/files/~~
+[^ioss2]: p=FrontPage という指定を明示的に入れてはいけません

@@ -7,11 +7,11 @@
 
 ### ダウンロード
 
-* ~~pluginmgr-1.3_0.zip~~[^fn0]
-* ~~pluginmgr-1.2.zip~~[^fn1]
-* ~~pluginmgr-1.1.zip~~[^fn2]
-* ~~pluginmgr-1.0.zip~~[^fn3]
-* ~~pluginmgr-0.9.zip~~[^fn4]
+* ~~pluginmgr-1.3_0.zip~~[^nqlz0]
+* ~~pluginmgr-1.2.zip~~[^nqlz1]
+* ~~pluginmgr-1.1.zip~~[^nqlz2]
+* ~~pluginmgr-1.0.zip~~[^nqlz3]
+* ~~pluginmgr-0.9.zip~~[^nqlz4]
 * [pluginmgr-0.8.zip](%5Bplugin%5D%20プラグインマネージャ.files/pluginmgr-0.8.zip) (wifky 1.0～1.3 共用版)
 * [pluginmgr-0.6.zip](%5Bplugin%5D%20プラグインマネージャ.files/pluginmgr-0.6.zip) (wifky 1.3限定)
 * [pluginmgr-0.5.2.zip](%5Bplugin%5D%20プラグインマネージャ.files/pluginmgr-0.5.2.zip)(wifky 1.0～1.2向け)
@@ -133,8 +133,8 @@ a=pluginmgr や a=signin が URL に含まれる時、
 * 1.3_0 (2012/01/10)
     * プラグインの1行目の #～# で囲まれた文字列をプラグインリストで表示するようにした。
 
-[^fn0]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/54490~~
-[^fn1]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/50947~~
-[^fn2]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/37760~~
-[^fn3]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/37322~~
-[^fn4]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/36523~~
+[^nqlz0]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/54490~~
+[^nqlz1]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/50947~~
+[^nqlz2]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/37760~~
+[^nqlz3]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/37322~~
+[^nqlz4]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/36523~~
