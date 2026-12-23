@@ -34,7 +34,7 @@
 8\<
 Syntax extender 0.1
 
-□ Enable to replace ~+Linefeed to \<br\>
+□ Enable to replace ~+Linefeed to <br>
 □ Enable to use Entity References (\&#...;)
 □ Enbale to replace \>\>...\>\> to \<div align="right"\>...\</div\>
 \>8
