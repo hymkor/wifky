@@ -54,10 +54,10 @@
    ((banner nyaosbnr.png http://www.nyaos.org/))
 ```
 
-((banner nyaosbnr.png http://www.nyaos.org/))((clear))
+<!-- ((banner nyaosbnr.png http://www.nyaos.org/))((clear))
 
 リンク付きの画像を表示することができます。
-\<\<｛ファイル名｝ では、添付画像は表示できても、
+((lt)) -->\<｛ファイル名｝ では、添付画像は表示できても、
 リンクを張ることが出来ませんでした。
 
 #### recentdays(日付グループ済み更新ページ一覧)プラグイン
