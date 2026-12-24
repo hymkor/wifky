@@ -33,6 +33,8 @@ doc:
 docs:
 	for %%I in ($(MDDIR)\*.md) do minipage -css "./default.css" -readme-to-index -sidebar $(MDDIR)\Sidebar.md $(MDDIR)\Header.md $(CURDIR)/caution.md "%%~I" > "$(HTMLDIR)\%%~nI.html"
 	cd "$(HTMLDIR)" && $(MV) "README.html" "index.html"
+
+files:
 	for /D %%I in ($(MDDIR)\*.files) do robocopy "%%~I" "$(HTMLDIR)\%%~nI.files" /E
 
 .PHONY: dist doc docs
