@@ -334,8 +334,7 @@ wifky 0.81 で、リンクアンカーを含む標題が RSS 上で化けるよ�
 * 新規にっきのタイトルに時刻も挿入できるようにした。
 * RSS 出力の charset を wifky 本体のものと合わせるようにした。
 
-以降は、~~
-ダウンロードページの変更履歴~~[^ioss1]参照のこと
+以降は、~~ダウンロードページの変更履歴~~[^ioss1]参照のこと
 
 [^ioss0]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/files/~~
 [^ioss1]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/files/~~
