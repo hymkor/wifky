@@ -32,7 +32,7 @@ doc:
 	indexpage -utc -r $(MDDIR) > $(MDDIR)/RecentPage.md
 
 docs:
-	for %%I in ($(MDDIR)\*.md) do minipage -css "./default.css" -readme-to-index -sidebar $(NEWDIR)\Sidebar.md $(MDDIR)\Header.md $(NEWDIR)/caution.md "%%~I" > "$(HTMLDIR)\%%~nI.html"
+	for %%I in ($(MDDIR)\*.md) do minipage -title "A single file wiki wifky - %%~nI" -css "./default.css" -readme-to-index -sidebar $(NEWDIR)\Sidebar.md $(MDDIR)\Header.md $(NEWDIR)/caution.md "%%~I" > "$(HTMLDIR)\%%~nI.html"
 	cd "$(HTMLDIR)" && $(MV) "README.html" "index.html"
 
 files:
