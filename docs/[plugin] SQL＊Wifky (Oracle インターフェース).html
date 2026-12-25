@@ -1,0 +1,179 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="plugin-sql%EF%BC%8Awifky-oracle-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9">[plugin] SQL＊Wifky (Oracle インターフェース)</h2>
+<!-- source: b507c6577696e6d5023515c4a2759666b6970282f4271636c656025a4a5a3f5afb1acb5a5d5a7a1acb5a9b92 -->
+<!-- timestamp: 2006-03-19 00:33:00 -->
+<p><strong>当プラグインは、イントラネット専用です!!! インターネット上で使うのは、セキュリティー以前の問題です</strong>。イントラネット内の開発現場でのみ使うのが正しい利用法です。</p>
+<h3 id="sqlwifky-%E3%81%A8%E3%81%AF">SQL*wifky とは</h3>
+<p><a href="%5Bplugin%5D%20SQL%EF%BC%8AWifky%20%28Oracle%20%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9%29.files/sqlwifky.pl">sqlwifky.pl</a></p>
+<p>wifky を SQL*Plus の如く、Oracle のフロントエンドとして使うためのプラグインです。ページテキストに SQL を書いて、表示時に検索結果に置換します。</p>
+<pre><code>  ((sql select * from tab where tabtype=:tabtype ))
+</code></pre>
+<p><img src="%5Bplugin%5D%20SQL%EF%BC%8AWifky%20%28Oracle%20%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9%29.files/sqlwifky-image1.gif" alt="sqlwifky-image1.gif" /></p>
+<p>テキストボックスに例えば「TABLE」と入力して、QUERY ボタンを押下すると、次のようになります。</p>
+<p><img src="%5Bplugin%5D%20SQL%EF%BC%8AWifky%20%28Oracle%20%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9%29.files/sqlwifky-image2.gif" alt="sqlwifky-image2.gif" /></p>
+<p>今のところ、select 文しか発行できませんが、データベースアプリケーションの動作検証などに十分利用できると思います。</p>
+<h3 id="%E5%88%A9%E7%94%A8%E3%81%AB%E5%BF%85%E8%A6%81%E3%81%AA%E3%82%82%E3%81%AE">利用に必要なもの</h3>
+<ul>
+<li>Oracle の DB がネットワーク上でアクセスできる範囲にある必要があります。</li>
+<li>Web サーバ上に、Perl/DBI ,DBI-Oracle が導入されている必要があります。</li>
+</ul>
+<h3 id="%E7%A8%BC%E5%83%8D%E7%A2%BA%E8%AA%8D%E7%92%B0%E5%A2%83">稼働確認環境</h3>
+<ol>
+<li>
+<ul>
+<li>Redhat Linux AS 2.1</li>
+<li>Oracle 9i Standard Edition 9.2.0.5</li>
+<li>DBI ?.?? (失念して、確認中)</li>
+<li>DBD-Oracle ?.?? (失念して、確認中)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>WindowsXP Home Edition</li>
+<li>Oracle Database 10g Express Edition Release 10.2.0.1.0</li>
+<li>Perl 5.8.0 (Cygwin/X on Windows)</li>
+<li>DBI 1.50</li>
+<li>DBD-Oracle 1.17</li>
+</ul>
+</li>
+</ol>
+<h3 id="%E5%B0%8E%E5%85%A5%E6%89%8B%E9%A0%86">導入手順</h3>
+<p>通常のプラグインと同様に、sqlwifky.pl を wifky のワークディレクトリの中に置いてください。
+その上で、Tools に現れる Oracle セクションの下記項目を設定してください。</p>
+<ul>
+<li>
+<p>ORACLE_BASE ※</p>
+<ul>
+<li>環境変数 ORACLE_BASE に設定すべきディレクトリ名を記述してください。</li>
+</ul>
+</li>
+<li>
+<p>ORACLE_HOME ※</p>
+<ul>
+<li>ORACLE_HOME に設定すべきディレクトリを ORACLE_BASE からの相対パスで記述してください。</li>
+</ul>
+</li>
+<li>
+<p>SID ※</p>
+<ul>
+<li>ORACLE_SID を指定してください。</li>
+</ul>
+</li>
+<li>
+<p>user</p>
+<ul>
+<li>Oracle に接続する際のユーザ名を指定してください。</li>
+</ul>
+</li>
+<li>
+<p>password (retype)</p>
+<ul>
+<li>上記ユーザでログインするためのパスワードを指定してください。
+二箇所書いてください。</li>
+</ul>
+</li>
+<li>
+<p>max rows</p>
+<ul>
+<li>select した時に画面に表示する、最大行数を指定してください。</li>
+</ul>
+</li>
+<li>
+<p>※ がついた項目は Windows 上の Oracle Server では指定しなくて Ok です。</p>
+</li>
+<li>
+<p>サーバが Windows の場合、一度、httpd を再起動させる必要があります。</p>
+</li>
+</ul>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

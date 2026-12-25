@@ -1,0 +1,185 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="plugin-bugtrack">[plugin] BugTrack</h2>
+<!-- source: b507c6577696e6d50224577645271636b6 -->
+<!-- timestamp: 2006-02-02 00:26:00 -->
+<ul>
+<li><a href="%5Bplugin%5D%20BugTrack.files/bugtrack-0.3.0.zip">bugtrack-0.3.0.zip</a></li>
+<li><a href="%5Bplugin%5D%20BugTrack.files/bugtrack-0.2.0.zip">bugtrack-0.2.0.zip</a></li>
+</ul>
+<p>バグトラックプラグインです。</p>
+<h3 id="%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89">コマンド</h3>
+<h4 id="%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E8%A1%A8%E7%A4%BA">フォーム表示</h4>
+<pre><code>    ((bugtrack 種別1 種別2…))
+</code></pre>
+<ul>
+<li>
+<p>種別を1個以上指定すると、入力欄にカテゴリの選択肢として表示されます。</p>
+</li>
+<li>
+<p>表示されるフォームに情報を登録すると、
+「<code>(そのフォームを持つページ名)/nnnn - (サマリー内容)</code>」という形式のページが作成され、
+そこに、登録内容が作成されます。</p>
+</li>
+<li>
+<p>ソースの中に、日本語文字列を EUC で直接記述しているので、誤変換に注意ください。</p>
+</li>
+<li>
+<p>あまり汎用な作りでもないので、分かる人は適当に改造しちゃってください。</p>
+</li>
+<li>
+<p><a href="BugTrack.html">入力フォーム例</a></p>
+</li>
+<li>
+<p><a href="BugTrack%EF%BC%8F0001%20-%20%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%A2%E3%83%83%E3%83%97%E3%81%AE%E3%83%86%E3%82%B9%E3%83%88.html">出力結果の例</a></p>
+</li>
+</ul>
+<h4 id="%E3%83%AA%E3%82%B9%E3%83%88%E8%A1%A8%E7%A4%BA">リスト表示</h4>
+<pre><code>    ((bugtracklist [マスク] [タイトル]))
+</code></pre>
+<ul>
+<li>タイトルは、バグトラックフォームを持つページのタイトルです。
+省略すると、現ページ名になります。</li>
+<li>マスクは、表示しないステータスの文字を指定します。
+<table>
+<thead>
+<tr>
+<th>マスク文字</th>
+<th>ステータス</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>提案</td>
+</tr>
+<tr>
+<td>1</td>
+<td>着手</td>
+</tr>
+<tr>
+<td>2</td>
+<td>完了</td>
+</tr>
+<tr>
+<td>3</td>
+<td>リリース済</td>
+</tr>
+<tr>
+<td>4</td>
+<td>保留</td>
+</tr>
+<tr>
+<td>5</td>
+<td>却下</td>
+</tr>
+</tbody>
+</table>
+</li>
+</ul>
+<h5 id="%E4%BE%8B">例</h5>
+<p><code>((bugtracklist 012))</code> と指定すると、
+提案・着手・完了のステータスのものがリストから除かれます。</p>
+<h3 id="%E5%A4%89%E6%9B%B4%E5%B1%A5%E6%AD%B4">変更履歴</h3>
+<h4 id="030-%E3%82%92%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82">0.3.0 をリリースしました。</h4>
+<ul>
+<li>bugtracklist を追加</li>
+</ul>
+<h4 id="020-%E3%82%92%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82">0.2.0 をリリースしました。</h4>
+<ul>
+<li>通し番号を、登録フォームのあるページの添付ファイルで管理するようにした
+(それまでは、ページ数を数えていた)</li>
+<li>ステータス管理機能の追加（添付ファイル「status」で管理）</li>
+<li>ページを凍結すると、ステータスも変更できなくなります。</li>
+</ul>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

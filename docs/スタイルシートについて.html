@@ -1,0 +1,377 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E3%82%B7%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">スタイルシートについて</h2>
+<!-- source: 5a9b5afb5a4a5abe5a7b1acb5a8c4abc4a4c4a4a4a6c -->
+<!-- timestamp: 2008-03-05 02:05:00 -->
+<h3 id="%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E3%82%B7%E3%83%BC%E3%83%88%E3%81%AE%E5%AE%9A%E7%BE%A9%E3%81%AE%E4%BB%95%E6%96%B9">スタイルシートの定義の仕方</h3>
+<p>スタイルシートを定義するには、「CSS」というページを作って、
+そこに通常 CSS ファイルに記述する内容を「そのまま」書いてください。
+（プレビューの際、空行以外の行がつながってしまいますが、特に問題ありません）</p>
+<h3 id="%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB">サンプル</h3>
+<table>
+<thead>
+<tr>
+<th>ページリンク</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="CSS_original.html">CSS_original</a></td>
+<td>wifky の標準テーマ</td>
+</tr>
+<tr>
+<td><a href="CSS_tDiary%E6%A8%99%E6%BA%96.html">CSS_tDiary標準</a></td>
+<td>tDiary の標準テーマの移植 ※</td>
+</tr>
+<tr>
+<td><a href="CSS_fswiki.html">CSS_fswiki</a></td>
+<td>FreeStyleWiki の標準テーマの移植 ※</td>
+</tr>
+<tr>
+<td><a href="CSS_hatena.html">CSS_hatena</a></td>
+<td>はてなの標準テーマの移植 ※</td>
+</tr>
+<tr>
+<td><a href="CSS_nyaos.org%EF%BC%8Ftop.html">CSS_nyaos.org/top</a></td>
+<td><a href="http://nyaos.org">nyaos.org</a> のトップ</td>
+</tr>
+<tr>
+<td><a href="CSS_softgold.html">CSS_softgold</a></td>
+<td>tDiary のテーマの一つ SoftGold の移植 ※</td>
+</tr>
+</tbody>
+</table>
+<p>※ 1.0 にて利用の際は、設定「<code>imitate tDiary's style (put header in mainframe..)</code>」のチェックを ON する必要があります。(wifky 1.1以降では設定が廃止され、常に ON と等価状態になっているため、不要です)</p>
+<h3 id="%E5%85%A8%E4%BD%93%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E6%A7%8B%E6%88%90">全体のページ構成</h3>
+<h4 id="1-10-%E7%B3%BB%E3%83%87%E3%83%95%E3%82%A9%E3%83%AB%E3%83%88">[1] 1.0.* 系(デフォルト)</h4>
+<ol>
+<li>ヘッダページ(div.header)</li>
+<li>本文(div.main)
+<ol>
+<li>表示ページ(div.body)</li>
+<li>フッタページ(div.terminator = div.footer)</li>
+<li>署名表示(div.copyright)</li>
+</ol>
+</li>
+<li>サイドバー(div.sidebar)</li>
+</ol>
+<h4 id="2-11%E4%BB%A5%E9%99%8D--10%E7%B3%BB%E3%81%AE%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3%E6%8C%87%E5%AE%9A%E6%99%82">[2] 1.1以降 &amp; 1.0系のオプション指定時</h4>
+<p>1.1以降や 1.0系 で設定「<code>imitate tDiary's style (put header in mainframe..)</code>」のチェックを ON にした時は、下記のとおりになっています。</p>
+<ol>
+<li>本文(div.main)
+<ol>
+<li>ヘッダページ(div.header)</li>
+<li>表示ページ(div.body)</li>
+<li>フッタページ(div.terminator)</li>
+<li>署名表示(div.copyright = div.footer)</li>
+</ol>
+</li>
+<li>サイドバー(div.sidebar)</li>
+</ol>
+<h4 id="3-132%E4%BB%A5%E9%99%8D">[3] 1.3.2以降</h4>
+<p>基本は [2] と同じですが、プラグインでレイアウト構造を変えることができます。
+<a href="%5Bplugin%5D%20%E3%81%AF%E3%81%A6%E3%81%AA%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3.html">[plugin] はてなレイアウトプラグイン</a>
+を利用すれば、はてなのような HTML 構造にできます。</p>
+<h3 id="wifky-%E3%81%A7%E5%88%A9%E7%94%A8%E3%81%95%E3%82%8C%E3%82%8B%E3%82%AF%E3%83%A9%E3%82%B9">wifky で利用されるクラス</h3>
+<h4 id="%E3%82%AF%E3%83%A9%E3%82%B9%E5%90%8D%E3%81%AE%E3%81%82%E3%82%8B%E3%82%82%E3%81%AE">クラス名のあるもの</h4>
+<ul>
+<li>div.sidebar
+<ul>
+<li>サイドバー全体</li>
+</ul>
+</li>
+<li>div.header
+<ul>
+<li>ヘッダ部分</li>
+</ul>
+</li>
+<li>div.terminator
+<ul>
+<li>フッタ部分</li>
+</ul>
+</li>
+<li>div.body
+<ul>
+<li>本文全体</li>
+</ul>
+</li>
+<li>p.menubar (p.adminmenu)
+<ul>
+<li>先頭のメニュー「FrontPage New Admin Index」全体</li>
+</ul>
+</li>
+<li>p.menubar a (p.adminmenu a)
+<ul>
+<li>先頭のメニューの各要素(リンク)</li>
+</ul>
+</li>
+<li>div.main
+<ul>
+<li>サイドバーとヘッダ以外の部分。</li>
+</ul>
+</li>
+<li>p.centering
+<ul>
+<li>&gt;&gt;～&lt;&lt; で囲まれる段落。スタイルシートの有無に関わらず、
+タグ自身に align=&quot;center&quot; が記述されていますので、
+スタイルシートの text-align 属性が働かない可能性があります。</li>
+</ul>
+</li>
+<li>div.footnote <del>div.footnotetext</del>
+<ul>
+<li>脚注のテキスト</li>
+</ul>
+</li>
+<li>ul.comment
+<ul>
+<li>コメント</li>
+</ul>
+</li>
+<li>span.commentator
+<ul>
+<li>コメント主</li>
+</ul>
+</li>
+<li>span.comment_date
+<ul>
+<li>コメント日時</li>
+</ul>
+</li>
+<li>div.copyright
+<ul>
+<li>最下部の著作権表示</li>
+</ul>
+</li>
+<li>a.sectionmark / a.subsectionmark / a.subsubsectionmark
+<ul>
+<li>見出しへの恒久アンカーを示す文字(当サイトの場合 †)</li>
+</ul>
+</li>
+</ul>
+<h4 id="%E3%82%BF%E3%82%B0%E3%82%92%E3%82%AF%E3%83%A9%E3%82%B9%E5%90%8D%E3%81%AA%E3%81%97%E3%81%AB%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%82%82%E3%81%AE">タグをクラス名なしに使っているもの</h4>
+<ul>
+<li>body
+<ul>
+<li>凍結されていないページ</li>
+</ul>
+</li>
+<li>h1
+<ul>
+<li>自動挿入されるページタイトル。!!!! で始まるセクション</li>
+</ul>
+</li>
+<li>h2
+<ul>
+<li>&lt;&lt;～&gt;&gt; で囲まれているか、!!! で始まるセクション</li>
+</ul>
+</li>
+<li>h3
+<ul>
+<li>&lt;&lt;&lt;～&gt;&gt;&gt; で囲まれているか、!! で始まるサブセクション</li>
+</ul>
+</li>
+<li>h4
+<ul>
+<li>&lt;&lt;&lt;&lt;～&gt;&gt;&gt; で囲まれているか、! で始まるサブサブセクション</li>
+</ul>
+</li>
+<li>ol
+<ul>
+<li>番号付きリスト全体(* で始まる段落)</li>
+</ul>
+</li>
+<li>ul
+<ul>
+<li>番号無しリスト全体(+ で始まる段落)</li>
+</ul>
+</li>
+<li>li
+<ul>
+<li>リストの各要素(* や + で始まる行)</li>
+</ul>
+</li>
+<li>dl
+<ul>
+<li>定義リスト全体(: で始まる段落)</li>
+</ul>
+</li>
+<li>dt
+<ul>
+<li>定義用語(行頭 + : 以下)</li>
+</ul>
+</li>
+<li>dd
+<ul>
+<li>定義内容(行頭 + :: 以下)</li>
+</ul>
+</li>
+<li>table
+<ul>
+<li>表(|| で始まる段落)</li>
+</ul>
+</li>
+<li>tr
+<ul>
+<li>表の行全体(|| か空行で囲まれる範囲)</li>
+</ul>
+</li>
+<li>td
+<ul>
+<li>表の１セル(| か空行で囲まれる範囲)</li>
+</ul>
+</li>
+<li>pre
+<ul>
+<li>整形済みテキスト</li>
+</ul>
+</li>
+<li>blink
+<ul>
+<li>リンク切れのページリンク</li>
+</ul>
+</li>
+<li>sup a
+<ul>
+<li>脚注マーク</li>
+</ul>
+</li>
+</ul>
+<h4 id="wifky-%E8%87%AA%E8%BA%AB%E3%81%AF%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E3%81%8C%E4%BD%BF%E7%94%A8%E3%81%8C%E8%A8%B1%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%82%BF%E3%82%B0">wifky 自身は使っていないが使用が許されているタグ</h4>
+<p>単純な &lt;tt&gt; &lt;/tt&gt; といった形でのみ使用可能です。</p>
+<ul>
+<li>b</li>
+<li>big</li>
+<li>blockquote</li>
+<li>br</li>
+<li>code</li>
+<li>center</li>
+<li>del</li>
+<li>dfn</li>
+<li>em</li>
+<li>hr</li>
+<li>i</li>
+<li>ins</li>
+<li>kbd</li>
+<li>q</li>
+<li>s</li>
+<li>samp</li>
+<li>small</li>
+<li>span</li>
+<li>strike</li>
+<li>strong</li>
+<li>sup</li>
+<li>sub</li>
+<li>tt</li>
+<li>u</li>
+<li>var</li>
+</ul>
+<h3 id="tdiary-%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AE%E7%A7%BB%E6%A4%8D">tDiary のテーマの移植</h3>
+<p>tDiary のテーマを wifky で使うには、次のような手順を踏みます。</p>
+<ol>
+<li>設定「<code>imitate tDiary's style (put header in mainframe..)</code>」にチェックを入れる(wifky 1.0系のみ)</li>
+<li>ページ「CSS」を作成。内容として、
+tDiary 本体付属の「<code>theme/base.css</code>」と、
+希望のテーマの css ファイルの中身を展開する。
+(二つのページの内容を連続してペーストするだけで Ok です)</li>
+</ol>
+<p>が、そもそも、スタイルシート体系がフルコンパチではないので、
+全然ダメダメである場合もあること、あらかじめ御了承ください。
+(はてな系も、ちと辛いようで。。)</p>
+<p>なお、画像を使うテーマの場合、これだけではなく、
+画像ファイルの配置やパスの調整が必要です。</p>
+<p>添付ファイル(例:XXXXXX.jpg)を背景画像として使う場合</p>
+<pre><code>    background:url(wifky.pl?p=CSS;f=XXXXXX.jpg)
+</code></pre>
+<p>等と CSS で指定します。</p>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

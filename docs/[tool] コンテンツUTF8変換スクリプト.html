@@ -1,0 +1,234 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="tool-%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84utf8%E5%A4%89%E6%8F%9B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88">[tool] コンテンツUTF8変換スクリプト</h2>
+<!-- source: b547f6f6c6d5025a3b5a3f5a6c5a3f5a4c55456483ac1d4b9b5a9b5afa5aae5a7d5a8c -->
+<!-- timestamp: 2009-01-12 23:44:00 -->
+<p>1.4 までの EUC-JP で作成されたコンテンツを、
+1.5 向けの UTF-8 データヘコンバートする Perl スクリプトです。</p>
+<ul>
+<li>wifky のプラグインではなく、シェル上で利用するスクリプトです。</li>
+<li>利用する際は、
+<strong><strong>元コンテンツは全て間違いなく、全てバックアップしてください</strong></strong>。
+<ul>
+<li>涙目の実話ですが、
+開発者は利用中、ミスって過去1年分の「にっき」を失なってしまいました。</li>
+<li>当然ながら、再発防止のための安全処置は打ってありますが、
+何事も絶対ということはありません。</li>
+<li>コンテンツを失なっても、開発者は責任を負いかねますので、
+_<strong><strong>基本は自己責任でお願い致します</strong></strong>。</li>
+</ul>
+</li>
+</ul>
+<h3 id="%E5%88%B6%E9%99%90%E3%83%BB%E6%B3%A8%E6%84%8F">制限・注意</h3>
+<p>以下に書いてある内容が分からない場合、本スクリプトは利用すべきではありません。</p>
+<ul>
+<li>利用には Encode モジュールを持つ Perl 5.8 以降が必要です。</li>
+<li>日本語が含まれていたページは URL が変わってしまうので、
+外部からのリンクが切れてしまいます。
+<ul>
+<li><a href="%5Bplugin%5D%20%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88URL%EF%BC%9AEUC-JP%E2%86%92UTF8%E5%A4%89%E6%8F%9B.html">[plugin] リクエストURL:EUC-JP→UTF8変換</a>というプラグインで、
+リクエストされたページ名の EUC-JP → UTF-8 変換して、
+リンク切れを解消できます。</li>
+</ul>
+</li>
+<li>添付ファイルについては、日本語コードを変換すべきか、そうでないか、
+ファイル名のパターンで見ています。
+<ul>
+<li>comment で始まるファイル名、拡張子 .txt のもの
+<br />→ 変換する</li>
+<li>book で始まるファイル名、拡張子 .nst のもの
+<br />→ キャッシュファイルなので、コピーをしない(wifky自体に再生成させる)</li>
+<li>その他
+<br />→ 変換せず、バイナリコピーする</li>
+</ul>
+</li>
+<li>このスクリプトは、パーミッションの調整は自動で行いますが、
+ファイル所有者の変更まで出来ません。
+<ul>
+<li>そのため、suexec 環境でない場合は、自分で前後に chown -R する必要があります。</li>
+<li>chown できるのは root だけですので、root権限のない
+ホスティングサービスで、suexec 環境でない場合(=sourceforge.jpなど)は、
+利用すべきではありません。</li>
+</ul>
+</li>
+<li>削除・復元プラグインで削除したコンテンツは変換対象外です。</li>
+<li>長い名前のページ名・添付ファイル名のコンテンツは
+コンバートできない場合があります。
+<ul>
+<li>日本語一字を表現するのに EUC-JP では 2bytes だったのが、
+UTF-8 では 3bytes 必要になるためです。
+内部で利用しているファイル名ではそれが更に倍になるので、
+255bytes以内というファイル名制限を持つ Windows では
+「ファイル名の長さ+添付ファイル名の長さ ≦ 42文字(日本語)」
+となってしまいます。
+(実際は、さらにディレクトリ名なども差し引かれますので、
+もっと少ないはず)</li>
+<li>Windows で、長い名前のページを使っている場合は、
+そのまま EUC-JP で運用した方が無難です。</li>
+</ul>
+</li>
+</ul>
+<p>一番、最後が結構深刻で「サーバ上で直接実施するのは危険だから、
+まずはローカルの Windows へ rsync してテストする」といったことが
+難しくなっています。</p>
+<h3 id="%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89">ダウンロード</h3>
+<ul>
+<li><a href="%5Btool%5D%20%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84UTF8%E5%A4%89%E6%8F%9B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88.files/14to15.pl">14to15.pl</a></li>
+</ul>
+<h3 id="%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95">利用方法</h3>
+<pre><code>$ perl 14to15.pl EUC-JPのワークディレクトリ名
+</code></pre>
+<p>を実行すると、UTF-8のワークディレトリが作成され、
+そこへコンテンツがコンバートされます。
+(「14to15.pl index.dat」の場合、
+「index.d」という新ワークディレクトリに格納される)</p>
+<p>以下は、実行イメージです。
+メッセージは ShiftJIS(正確には cp932) ですので、ご注意ください。</p>
+<pre><code>$ perl ./14to15.pl index.dat
+[A] 2005.12.17
+[A] 2006.07.28
+[A] □ NYAOSで澤という漢字が入力できない
+[A] □ coLinux を入れる
+[B] CSS_black - sunset.jpg
+[A] □ NYAOSで%BEGINLIBPATH%をSETで設定できない
+[A] CSS quiet black
+[A] CSS quiet black - referer.txt
+[-] 積読リスト - bookinfo.4150116660
+[A] CSS_char
+[A] CSS_test
+[A] CSS_char - referer.txt
+[Plugin] ruby.pl
+[A] test
+[A] trackbacktest
+[A] trackbacktest - trackback.txt
+[A] (2004.01.02)
+[B] test - 05-02-12_14-47夫婦杉.jpg
+[A] スクリプト勉強会
+[A] Footer
+[A] (2004.01.11) テスト
+[A] (2004.01.18) 携帯より更新してみる
+[A] gawk で Wiki-Engine を書いてみた!
+[B] gawk で Wiki-Engine を書いてみた! - index.awk
+[A] (2004.01.01) ココログよりのコンバート
+[A] (2004.01.01) ココログよりのコンバート - comment.0
+    :(以下省略)
+</code></pre>
+<ul>
+<li>
+<p>[A] は EUC-JP → UTF-8 変換</p>
+</li>
+<li>
+<p>[B] は変換なしのバイナリコピー</p>
+</li>
+<li>
+<p>[-] はキャッシュファイルのため、コピー見送り</p>
+</li>
+<li>
+<p>[Plugin] はプラグインファイル(バイナリコピー)</p>
+</li>
+<li>
+<p>[Config] は設定ファイル(変換ありコピー)</p>
+</li>
+<li>
+<p>あとに続くテキストは、ページ名 - 添付ファイル名
+<br />(添付ファイル名が無い時はページ本文のコンバート)</p>
+</li>
+</ul>
+<p>コンバートをかけた結果できるディレクトリ(wifky.d とか index.d)は、
+wifky から直ちに認識されます。</p>
+<p>もし、結果に問題があるなど、EUC-JP に戻したくなった場合、
+UTF-8 版のディレクトリを別の名前にリネームすれば、
+EUC-JP 版のディレクトリを再認識するようになります。</p>
+<h3 id="%E6%9C%80%E5%BE%8C%E3%81%AB">最後に</h3>
+<p>ご利用は計画的に…</p>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

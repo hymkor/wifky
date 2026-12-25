@@ -1,0 +1,488 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="css-softgold">CSS_softgold</h2>
+<!-- source: 343535f537f6664776f6c646 -->
+<!-- timestamp: 2006-02-25 09:42:00 -->
+<p>/* tDiary soft-gold スタイル</p>
+<p>当 CSS は、tDiary 用に kosaka 氏が作られた、Soft-gold テーマを
+hayama が base.css とマージ、wifky 用に若干の修正を加えたものです。</p>
+<table>
+<thead>
+<tr>
+<th>サイドバー</th>
+<th>対応</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>設定変更</td>
+<td>「sidebar in mainframe」ON</td>
+</tr>
+<tr>
+<td>オリジナル</td>
+<td><a href="http://www.tdiary.org/theme/themebench.rhtml?theme=soft-gold">http://www.tdiary.org/theme/themebench.rhtml?theme=soft-gold</a></td>
+</tr>
+</tbody>
+</table>
+<p>``  */</p>
+<p>/* wifky append */</p>
+<p>div.day table td,
+div.day table th{
+border-color:#960;
+border-width:0px 1px 1px 0px;
+border-style:solid;
+}</p>
+<p>.centering{
+font-size:x-large;
+color:#960;
+}</p>
+<p>/*
+shared style sheet for tDiary.</p>
+<p>Copyright (C) 2001-2005, TADA Tadashi <a href="mailto:sho@spc.gr.jp">sho@spc.gr.jp</a>
+You can redistribute it and/or modify it under GPL2.
+*/</p>
+<p>/*
+nyear
+*/
+h2 span.nyear {
+font-size: small;
+}</p>
+<p>/*
+calendar2 plugin
+*/
+table.calendar {
+font-size: 90%;
+line-height: 1.1em;
+}
+table.calendar td {
+margin: 0px;
+text-align: right;
+padding: 0px;
+}
+table.calendar td.calendar-prev-month, table.calendar td.calendar-current-month, table.calendar td.calendar-next-month {
+text-align: center;
+}</p>
+<p>/*
+footnote plugin
+*/
+div.body span.footnote {
+vertical-align: super;
+font-size: 70%;
+}
+div.footnote {
+font-size: small;
+}
+p.footnote {
+margin: 0.5em;
+padding: 0em;
+}</p>
+<p>/*
+quoted source
+*/
+p.source{
+margin-right: 1.5em;
+text-align: right;
+font-size:90%;
+font-style: italic;
+}</p>
+<p>/*
+amazon plugin
+*/
+img.left {
+float: left;
+margin: 0.5em;
+}</p>
+<p>img.right {
+float: right;
+margin: 0.5em;
+}</p>
+<p>div.section, div.comment {
+clear: both;
+}</p>
+<p>/*
+image plugin
+*/
+img.photo {
+float: right;
+margin: 0.5em;
+}</p>
+<p>/*
+calendar3 plugin
+*/
+.calendar-popup {
+display: none;
+text-align: left;
+position: absolute;
+padding: 0 1ex 0 1ex;
+background-color: #fff;
+color: #000;
+border-style: solid;
+border-width: 1px;
+}</p>
+<p>.calendar-sunday {
+color: #f00;
+}</p>
+<p>.calendar-saturday {
+color: #00f;
+}</p>
+<p>.calendar-weekday {
+color: #000;
+}</p>
+<p>.calendar-normal {
+}</p>
+<p>.calendar-day {
+}</p>
+<p>.calendar-todo {
+border-style: solid;
+border-color: #f00;
+border-width: 1px;
+}</p>
+<p>/*
+highlight plugin
+*/
+.highlight {
+color: #000;
+background: #ffff66;
+}</p>
+<p>/*
+calendar2 plugin
+*/
+td.calendar-day img {
+width: 25px;
+height: 25px;
+border: 0;
+}</p>
+<p>/*
+sidebar lists
+<em>/
+/</em> disable for wifky
+div.sidebar h3 {
+font-size: medium;
+margin-top: 0.5em;
+margin-bottom: 0.1em;
+}</p>
+<p>div.sidebar ul {
+margin-top: 0.1em;
+margin-bottom: 0.5em;
+margin-left: 1.5em;
+padding-left: 0em;
+}
+div.sidebar ol {
+margin-top: 0.1em;
+margin-bottom: 0.5em;
+margin-left: 2em;
+padding-left: 0em;
+}
+div.sidebar ul ul, div.sidebar ol ul {
+margin-left: 1em;
+}</p>
+<p>ul.recent-list-item {
+list-style-type: none;
+}
+*/</p>
+<p>/*
+category_to_tag plugin
+*/
+div.day div.tags {
+font-size: 80%;
+text-align: right;
+}</p>
+<p>/*
+recent_list plugin (obsolute)
+*/
+p.recentitem {
+font-size: 90%;
+margin-top: 0px;
+margin-bottom: 0px;
+}</p>
+<p>div.recentsubtitles {
+font-size: 90%;
+margin-top: 0px;
+margin-bottom: 1em;
+margin-left: 1em;
+}</p>
+<p>@charset &quot;euc-jp&quot;;
+/*
+Title: Soft-gold
+Revision: $Revision: 1.1 $
+Author: kosaka
+Access: <a href="mailto:kosaka@tnat.net">kosaka@tnat.net</a>
+License: GPL
+Comment:</p>
+<p>Copyright 2005 (C) by KOSAKA Takashi <a href="mailto:kosaka@tnat.net">kosaka@tnat.net</a>
+validated by W3C.
+*/</p>
+<p>body {
+font-family:Verdana,Geneva,Arial,Sans-serif;
+background-color:#ffc;
+}</p>
+<p>hr.sep {
+display:none;
+}</p>
+<p>/* ---------- link ---------- */
+a:link,a:visited {
+text-decoration:none;
+color:#960;
+}</p>
+<p>a:hover {
+text-decoration:underline;
+}
+/* ----- Sidebar ----- */
+div.main {
+margin-left: 200px;
+}</p>
+<p>div.main form {
+margin:0 0 0 2em;
+}</p>
+<p>div.sidebar {
+color:#960;
+position: absolute;
+top : 0.5em;
+left: 0.5em;
+width:200px;
+font-size:80%;
+}</p>
+<p>/* ---------- h1-h4 ---------- */
+h1 {
+color:#960;
+text-align:right;
+font-size:130%;
+}</p>
+<p>h2 {
+color:#960;
+border-bottom:1px #960 solid;
+padding-bottom:3px;
+/* margin:0; * 2006.01.22 hayama cut */
+font-size:100%;
+}</p>
+<p>h3 {
+color:#960;
+font-size:110%;
+}</p>
+<p>span.canchor {
+font-size:80%;
+}</p>
+<p>span.sanchor {
+background-image: url(aicon_138.gif);
+background-position:bottom right;
+background-repeat: no-repeat;
+padding: 10px 10px 0px 0px;
+background-color: transparent;
+font-size: 1px;
+}</p>
+<p>div.weather {
+text-align:right;
+font-size:80%;
+padding-top:3px;
+}</p>
+<p>/* ---------- adminmenu ---------- */
+span.nyear {
+font-weight:normal;
+}</p>
+<p>div.weather {
+margin:0 5px 0 0;
+}</p>
+<p>div.adminmenu{
+text-align:right;
+font-size:90%;
+}</p>
+<p>/* ---------- Section ---------- */
+div.day {
+background-color:#FFFFF0;
+padding:1em;
+margin:1em 0 1em 0;
+border: #960 solid 1px;
+}</p>
+<p>div.body {
+margin-bottom:1em;
+}</p>
+<p>div.section {
+margin:0 2em 1em 1em;
+}</p>
+<p>div.section p {
+line-height:1.7em;
+margin-left:1.3em;
+}</p>
+<p>div.section li{
+line-height:1.5em;
+}</p>
+<p>div.section pre, div.section blockquote {
+margin:0;
+padding:5px;
+line-height:1.5em;
+background-color:#FF9;
+margin-left:1.5em;
+}</p>
+<p>div.section blockquote {
+font-style:italic;
+}</p>
+<p>/* ---------- Caption ---------- */
+div.caption {
+font-size:90%;
+margin-bottom :5px;
+padding-bottom:3px;
+border-bottom:1px #960 solid;
+}</p>
+<p>/* ---------- Comment ---------- */
+div.commentshort p {
+line-height:1.5em;
+margin:0 0 2px 1.8em;
+font-size:90%;
+}</p>
+<p>div.commentbody  {
+margin:1em 0 0 1em;
+}</p>
+<p>div.commentbody p  {
+line-height: 1.5em;
+margin:0.5em 0 1em 1.5em;
+}</p>
+<p>.commentator {
+color:#960;
+font-weight:bold;
+}</p>
+<p>/* ---------- Referer ---------- */
+div.refererlist {
+font-size:90%;
+margin:1em 0 1em 0;
+}</p>
+<p>div.refererlist ul {
+line-height:1.5em;
+}</p>
+<p>div.referer {
+font-size:90%;
+text-align:right;
+}</p>
+<p>/* ---------- Image ---------- */
+img {
+border:0;
+}</p>
+<p>img.right{
+float:right;
+margin-left:10px;
+}</p>
+<p>img.amazon{
+float:right;
+margin-top:1em;
+margin-left:5px;
+}</p>
+<p>img.bk1 {
+margin-right:10px;
+}</p>
+<p>/* ---------- Plugin ---------- */
+span.blogmap {
+font-weight:normal;
+margin-left:5px;
+}</p>
+<p>div.footnote {
+margin:3em 2em 3em 2em;
+text-align:right;
+}</p>
+<p>span.footnote {
+margin: 0 2px 0 1px;
+vertical-align:super;
+}</p>
+<p>em {
+font-style:normal;
+font-weight:bold;
+}</p>
+<p>.highlight {
+background-color:#ff9;
+font-weight:bold;
+color:#960;
+}</p>
+<p>div.footer {
+font-size:90%;
+}</p>
+<p>/*
+``</p>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

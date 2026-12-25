@@ -1,0 +1,7 @@
+!!! 変更点
+
+* ページ数が 0 の時、プラグインを複数回読み込んでしまう不具合を修正しました。
+
+!!! ダウンロード
+
+* http://sourceforge.jp/projects/wifky/releases/57872

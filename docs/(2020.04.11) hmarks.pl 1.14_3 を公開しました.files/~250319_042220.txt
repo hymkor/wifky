@@ -1,0 +1,8 @@
+!!! ダウンロード
+
+* https://osdn.net/projects/wifky/releases/72735
+
+!!! 変更点
+
+* ブラウザの警告を削除するため、Google+ のアンカーなどを削除しました。
+* あわせてサービス終了した、delicious のアンカーも削除しました。

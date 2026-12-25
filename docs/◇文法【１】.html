@@ -1,0 +1,474 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91">◇文法【１】</h2>
+<!-- source: 1aefac8bbc1a1aad3a1b1abd -->
+<!-- timestamp: 2012-10-05 21:20:00 -->
+<!-- ((viewsource このページをダウンロードする)) -->
+<!-- ((outline)) -->
+<p>【当ページの<del>ソース</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>は、コピー自由です！】</p>
+<p>wifky の文法体系は、基本的に FreeStyleWiki に準拠していますが、
+「'''改行を空白と等価に扱い、空行でもって表示上の改行となし、
+ブロック文法の区切りとする'''」
+といった点など、一部、違っているところがあります。</p>
+<h3 id="%E9%80%9A%E5%B8%B8%E6%AE%B5%E8%90%BD">通常段落</h3>
+<p>空行を挟まない連続した行は「段落」とされ、連結されます。
+(HTML的には &lt;p&gt;～&lt;/p&gt;ブロックとなります)</p>
+<pre><code>    ほげほげ
+    うはうは
+
+    いひひひ
+</code></pre>
+<p>これは次のようになります。</p>
+<p>ほげほげ
+うはうは</p>
+<p>いひひひ</p>
+<h3 id="%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E8%A6%81%E7%B4%A0">ブロック要素</h3>
+<p>通常、段落は &lt;p&gt;～&lt;/p&gt; ブロックとなりますが、
+先頭にある文字によって、文法が適用されます。</p>
+<h4 id="%E3%83%AA%E3%82%B9%E3%83%88">リスト</h4>
+<p>段落先頭を * あるいは + で始めることにより、リストとなります。</p>
+<pre><code>* その１。
+* その２。
+    おっと、次の行にも、続きを書きたくなっちった。
+** 深くも書けます
+* その３。
+++ 番号付きリストは「+」を使います。
+++ 二番目のはず。
+++ 三番目ですよ～
+*** しつこく深く書いてみよう。
+</code></pre>
+<p>これは次のようになります。</p>
+<ul>
+<li>その１。</li>
+<li>その２。
+おっと、次の行にも、続きを書きたくなっちった。
+<ul>
+<li>深くも書けます</li>
+</ul>
+</li>
+<li>その３。
+<ol>
+<li>番号付きリストは「+」を使います。</li>
+<li>二番目のはず。</li>
+<li>三番目ですよ～
+<ul>
+<li>しつこく深く書いてみよう。</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<h4 id="%E5%AE%9A%E7%BE%A9%E3%83%AA%E3%82%B9%E3%83%88">定義リスト</h4>
+<p>段落先頭を : で始めることにより、定義リストになります。
+「:」で始まる行が &lt;DL&gt; , 「::」で始める行は &lt;DD&gt; 相当となります。</p>
+<pre><code>: おれおれ
+:: さぎさぎ
+: いひひ
+:: うががが
+</code></pre>
+<ul>
+<li>おれおれ
+<ul>
+<li>さぎさぎ</li>
+</ul>
+</li>
+<li>いひひ
+<ul>
+<li>うががが</li>
+</ul>
+</li>
+</ul>
+<h4 id="%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB">テーブル</h4>
+<p>段落先頭を || で始めることにより、その段落はテーブルと解釈されます。
+「行」を || (2連続)で区切り、列を | (1個単品)で区切ってください。</p>
+<pre><code>||| 0-1 | 0-2 | あ
+|| 1-1 | 1-2 | い
+|| 2-1 | 2-2 |
+    2-3 | 2-4 | 2-5
+|| 3-1 | 3-2 | う
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>0-1</th>
+<th>0-2</th>
+<th>あ</th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1-1</td>
+<td>1-2</td>
+<td>い</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2-1</td>
+<td>2-2</td>
+<td>2-3</td>
+<td>2-4</td>
+<td>2-5</td>
+</tr>
+<tr>
+<td>3-1</td>
+<td>3-2</td>
+<td>う</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>「||」ではなく、「|||」で始まる行については、各要素は「&lt;th&gt;～&lt;/th&gt;」で囲まれます。</p>
+<h4 id="%E8%A6%8B%E5%87%BA%E3%81%97">見出し</h4>
+<pre><code>    &lt;&lt;大見出し(&lt;h3&gt;相当) &gt;&gt;
+
+    &lt;&lt;&lt;中見出し(&lt;h4&gt;相当) &gt;&gt;&gt;
+
+    &lt;&lt;&lt;&lt;小見出し(&lt;h5&gt;相当) &gt;&gt;&gt;&gt;
+
+    &lt;&lt;&lt;&lt;&lt;微少見出し(&lt;h6&gt;相当) &gt;&gt;&gt;&gt;&gt;
+
+    &lt;&lt;+章番号付き大見出し(&lt;h3&gt;相当) &gt;&gt;
+
+    &lt;&lt;&lt;+章番号付き中見出し(&lt;h4&gt;相当) &gt;&gt;&gt;
+
+    !!!! サイト全体用見出し(&lt;h1&gt;相当)
+
+    !!! 大見出し(&lt;h3&gt;相当)
+
+    !! 中見出し(&lt;h4&gt;相当)
+
+    ! 小見出し(&lt;h5&gt;相当)
+</code></pre>
+<ul>
+<li>見出しも段落相当なので、前後に空行が必要です。</li>
+<li>
+<ul>
+<li>がついていると、LaTeX のように、章番号を付けてくれます。</li>
+</ul>
+</li>
+<li>&lt;h2&gt; は、自動で付けられるページ見出しに使用されます。</li>
+<li>「!!!!」は Header ページなどで使用することを想定しています。</li>
+</ul>
+<h4 id="%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B0">センタリング</h4>
+<p>256倍本のようなセンタリング文章を書きたい時：</p>
+<pre><code>    &gt;&gt; センタリング &lt;&lt;
+</code></pre>
+<p>という段落を書くことで</p>
+<p class="centering block" align="center"> センタリング </p>
+のような表現ができます。
+スタイルシートのクラスは p.centering です。
+<h4 id="%E3%81%9D%E3%81%AE%E3%81%BE%E3%81%BE%E5%87%BA%E5%8A%9B">そのまま出力</h4>
+<blockquote>
+<p>　 &lt;pre&gt;<br />
+そのまま出力<br />
+　 &lt;/pre&gt;</p>
+</blockquote>
+<blockquote>
+<p>　 8&lt;<br />
+そのまま出力<br />
+　 &gt;8</p>
+</blockquote>
+<p>「<code>&lt;pre&gt; ～ &lt;/pre&gt;</code>」、「<code>8&lt; ～ &gt;8</code>」で囲まれたブロックについては、
+改行がそのまま改行となり、後述のアンカー変換等はされません。
+また、これらの間に限って、空行が挟めます。</p>
+<h4 id="%E5%BC%95%E7%94%A81">引用1</h4>
+<blockquote>
+<p>引用1
+（「&quot;&quot;」で始まる段落が引用とみなされます）</p>
+</blockquote>
+<pre><code>&quot;&quot; 引用1
+（「&quot;&quot;」で始まる段落が引用とみなされます）
+</code></pre>
+<h4 id="%E5%BC%95%E7%94%A82">引用2</h4>
+<blockquote>
+<p>引用2
+(<code>6&lt;～&gt;9</code> で囲まれる部分が引用とみなされます</p>
+</blockquote>
+<pre><code>6&lt;
+引用2
+(```6&lt;～&gt;9``` で囲まれる部分が引用とみなされます
+&gt;9
+</code></pre>
+<h4 id="%E5%8C%BA%E5%88%87%E3%82%8A%E7%B7%9A">区切り線</h4>
+<p>「---」だけの段落は区切り線になります。</p>
+<hr />
+<pre><code>---
+</code></pre>
+<h3 id="%E3%82%A4%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%A6%81%E7%B4%A0">インライン要素</h3>
+<p>wifky.pl は <code>&lt;pre&gt;～&lt;/pre&gt;</code> や <code>8&lt; ～ &gt;8</code>
+で囲まれたブロック以外で、次のような置換を行います。</p>
+<h4 id="%E5%A4%96%E9%83%A8%E3%82%A2%E3%83%B3%E3%82%AB%E3%83%BC%E5%A4%89%E6%8F%9B">外部アンカー変換</h4>
+<p>以下のようなアンカー変換を行います。</p>
+<p>URL <a href="http://example.com/hoge.html">http://example.com/hoge.html</a> への素リンク</p>
+<pre><code> URL http://example.com/hoge.html への素リンク
+</code></pre>
+<p><a href="http://example.com/hoge.html">外部へのエイリアスリンク(オリジナル)</a></p>
+<pre><code> http://example.com/hoge.html{外部へのエイリアスリンク(オリジナル)}
+</code></pre>
+<p><a href="http://example.com/hoge.html">外部へのエイリアスリンク(一般Wiki風)</a></p>
+<pre><code> [外部へのエイリアスリンク(一般Wiki風)|http://example.com/hoge.html]
+</code></pre>
+<p>アンカー変換は http: , ftp: のみ有効ですが、
+<del>一般の Wiki 風のリンクで、かつ、</del> Preferences で enable にした場合にのみ、
+file: 形式のリンクも有効になります。</p>
+<h4 id="%E5%86%85%E9%83%A8%E3%82%A2%E3%83%B3%E3%82%AB%E3%83%BC%E5%A4%89%E6%8F%9B">内部アンカー変換</h4>
+<p>内部ページ <a href="FrontPage.html">FrontPage</a> へのリンク(オリジナル)</p>
+<pre><code>内部ページ &gt;&gt;{FrontPage} へのリンク(オリジナル)
+</code></pre>
+<p>内部ページ <a href="FrontPage.html">FrontPage</a> へのリンク(一般のWiki風)</p>
+<pre><code>内部ページ [[FrontPage]] へのリンク(一般のWiki風)
+</code></pre>
+<p><a href="FrontPage.html">内部ページ</a> へのエイリアスリンク</p>
+<pre><code>[[内部ページ|FrontPage]] へのエイリアスリンク
+</code></pre>
+<p><a href="FrontPage.html">内部ページ</a> へのエイリアスリンク</p>
+<pre><code>&gt;&gt;{FrontPage}{内部ページ} へのエイリアスリンク
+</code></pre>
+<h5 id="%E9%96%8B%E7%99%BA%E7%89%8811%E3%81%AE%E3%83%AA%E3%83%B3%E3%82%AF%E6%A9%9F%E8%83%BD">開発版(1.1)のリンク機能</h5>
+<p>バージョン 1.1.3 以降では</p>
+<p><a href="FrontPage#p2.html">内部ページ</a> へのエイリアスリンク</p>
+<pre><code>[[内部ページ|FrontPage#p2]] へのエイリアスリンク
+</code></pre>
+<p>と段落指定をすることができます。
+また、1.1.6 以降では、自ページのリンクについて</p>
+<pre><code>[[通常段落|#p1]]
+</code></pre>
+<p><a href="#p1.html">通常段落</a></p>
+<p>のように、自ページ名部分を省略できます。</p>
+<h4 id="%E5%90%8C%E4%B8%80%E3%83%9B%E3%82%B9%E3%83%88%E4%B8%8A%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%B8%E3%81%AE%E3%83%AA%E3%83%B3%E3%82%AF">同一ホスト上のページへのリンク</h4>
+<p>ドットで始まっていれば、相対URLと解釈されます。</p>
+<p><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.files/./index.cgi">自分自身</a></p>
+<pre><code>[自分自身|./index.cgi]
+</code></pre>
+<p><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.files/../cgi-bin/index.cgi">自分自身(2)</a></p>
+<pre><code>[自分自身(2)|../cgi-bin/index.cgi]
+</code></pre>
+<h4 id="%E6%96%87%E5%AD%97%E4%BF%AE%E9%A3%BE">文字修飾</h4>
+<p><strong>ボールド（strongを使う強調）</strong></p>
+<pre><code>'''ボールド（strong を使う強調）'''
+</code></pre>
+<p><em>斜体（emを使う強調）</em></p>
+<pre><code>''斜体（emを使う強調）''
+</code></pre>
+<p><del>取り消し線</del></p>
+<pre><code>==取り消し線==
+</code></pre>
+<p><del>取り消し</del> <strong>訂正</strong> (← <code>&lt;del&gt;～&lt;/del&gt;&lt;ins&gt;～&lt;/ins&gt;</code>を使用)</p>
+<pre><code>==取り消し=={訂正}
+</code></pre>
+<p><strong>アンダーライン</strong></p>
+<pre><code>__アンダーライン__
+</code></pre>
+<p><code>等角フォント</code></p>
+<pre><code>``等角フォント``
+</code></pre>
+<p><code>そのまま出力（インライン版）&lt; とか &gt; といった文字も、そのまま書けます</code></p>
+<pre><code>```そのまま出力（インライン版）&lt; とか &gt; といった文字も、そのまま書けます```
+</code></pre>
+<p><code>```</code> の二文字目は実は任意の文字が可能で、
+「<code>`!`</code>」とか「<code>`@`</code>」などで囲んでも Ok です。
+<code>&lt;pre&gt;</code> や <code>8&lt;～&gt;8</code>と違い、<code>&lt;pre&gt;</code>タグではなく、
+<code>&lt;tt&gt;</code>や<code>&lt;br&gt;</code> で表示を実現しています。</p>
+<p><big>大フォント</big></p>
+<pre><code>''''大フォント''''
+</code></pre>
+<p>(コメント)</p>
+<pre><code>(行頭)// … 表示されません
+</code></pre>
+<h4 id="%E7%94%BB%E5%83%8F%E8%B2%BC%E3%82%8A%E4%BB%98%E3%81%91%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%83%AA%E3%83%B3%E3%82%AF">画像貼り付け/添付ファイルリンク</h4>
+<p><img src="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.files/05-04-15_20-52.jpg" alt="05-04-15_20-52.jpg" /></p>
+<pre><code>     &lt;&lt;{05-04-15_20-52.jpg}
+</code></pre>
+<p><img src="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.files/05-04-15_20-52.jpg" alt="ALTに付くラベル" /></p>
+<pre><code>     &lt;&lt;{05-04-15_20-52.jpg}{ALTに付くラベル}
+</code></pre>
+<h4 id="html-%E3%82%BF%E3%82%B0">HTML タグ</h4>
+<p>以下の HTML タグは、そのまま使えます。</p>
+<ul>
+<li>
+<p>b</p>
+</li>
+<li>
+<p>blockquote</p>
+</li>
+<li>
+<p>i</p>
+</li>
+<li>
+<p>tt</p>
+</li>
+<li>
+<p>strike</p>
+</li>
+<li>
+<p>strong</p>
+</li>
+<li>
+<p>em</p>
+</li>
+<li>
+<p>u</p>
+</li>
+<li>
+<p>big</p>
+</li>
+<li>
+<p>sup</p>
+</li>
+<li>
+<p>sub</p>
+</li>
+<li>
+<p>small</p>
+</li>
+<li>
+<p>br</p>
+</li>
+<li>
+<p>cite</p>
+</li>
+<li>
+<p>code</p>
+</li>
+<li>
+<p>del</p>
+</li>
+<li>
+<p>dfn</p>
+</li>
+<li>
+<p>hr</p>
+</li>
+<li>
+<p>ins</p>
+</li>
+<li>
+<p>kbd</p>
+</li>
+<li>
+<p>q</p>
+</li>
+<li>
+<p>s</p>
+</li>
+<li>
+<p>samp</p>
+</li>
+<li>
+<p>span</p>
+</li>
+<li>
+<p>var</p>
+</li>
+<li>
+<p>center</p>
+</li>
+</ul>
+<p>なお、blockquote と center はブロック文法扱いです。
+段落の頭と末尾にある時以外、有効になりません。</p>
+<h4 id="%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88">コメント</h4>
+<pre><code>// 「//」で始まる行は、HTML に出力されません
+</code></pre>
+<div class="footnotes" role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn:1">
+<p>Link removed for security reasons: <del>h<!-- -->ttp://wifky.sourceforge.jp/cgi-bin/index.cgil?a=edt&amp;p=%CA%B8%CB%A1%20%A1%DA%A3%B1%A1%DB&amp;u=admin</del>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

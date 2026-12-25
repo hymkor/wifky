@@ -1,0 +1,488 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="plugin-%E3%81%AB%E3%81%A3%E3%81%8D%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3">[plugin] にっきプラグイン</h2>
+<!-- source: b507c6577696e6d5024abc4a3c4ada5a7d5a9e5a0b5a4a5a3f -->
+<!-- timestamp: 2012-11-13 17:46:00 -->
+<p>wifky で「にっき」を書く場合の支援プラグインです。
+開発者のにっきや、当サイトの FrontPage のニュースは、
+これを利用して書いています。</p>
+<p>具体的には「<code>(yyyy.mm.dd)</code>」という形式で始まるページを
+「にっきページ」とみなし、これらを効果的に閲覧する、下記の仕組みを設けます。</p>
+<ul>
+<li>最新/最古の日記 n 回分の表示機能</li>
+<li>前の日記・次の日記のメニューバーからのリンク</li>
+<li>RSS 出力</li>
+<li>リファラー記録・表示</li>
+</ul>
+<p>当然ながら、専用ツール（ブログ・にっきツール）に
+勝るはずもありませんので、その点、ご了承ください。</p>
+<h3 id="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB">インストール</h3>
+<p><del>ダウンロードページ</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>より、
+アーカイブファイル nikky-X.XX.X.zip をダウンロードしてください。
+これを展開して、nikky.pl をワークディレクトリ(wifky.dat)に置いてください。その後、ナビゲーションメニューの Tools を押下すると、
+設定画面に下記のような項目が現れます。</p>
+<table>
+<thead>
+<tr>
+<th>Author</th>
+<th>RSS に出力する著者名（省略時はタイトルを出力）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Print diary as FrontPage</td>
+<td>チェックすると、FrontPage のかわりに最新日記をデフォルト表示する。</td>
+</tr>
+<tr>
+<td>Days of top diary</td>
+<td>(アクションプラグインで表示する場合の)表示日数</td>
+</tr>
+<tr>
+<td>1-section to 1-rss-item</td>
+<td>チェックすると、RSS に出力するアイテムが、ページ内のセクション単位となる。</td>
+</tr>
+<tr>
+<td>RSS description</td>
+<td>RSS に出力される、サイトの説明</td>
+</tr>
+<tr>
+<td>insert hh:mm into title</td>
+<td>チェックすると、新ページ作成の際のデフォルトタイトルに時刻(hh:mm)が     付加される。</td>
+</tr>
+<tr>
+<td>Symbol of start day link</td>
+<td>最古の日記へのリンクシンボル(デフォルトは「``</td>
+</tr>
+<tr>
+<td>Symbol of previous month link</td>
+<td>前月を示すリンク文字列を指定します(デフォルトは「<code>&lt;&lt;</code>」)</td>
+</tr>
+<tr>
+<td>Symbol of previous day link</td>
+<td>前日を示すリンク文字列を指定します(デフォルトは「<code> &gt;</code>」)</td>
+</tr>
+<tr>
+<td>Symbol of next day link</td>
+<td>翌日を示すリンク文字列を指定します(デフォルトは「<code>&lt; </code>」)</td>
+</tr>
+<tr>
+<td>Symbol of next month link</td>
+<td>翌月を示すリンク文字列を指定します(デフォルトは「<code>&gt;&gt;</code>」)</td>
+</tr>
+<tr>
+<td>Symbol of end day link</td>
+<td>最新の日記へのリンクシンボル(デフォルトは「``</td>
+</tr>
+<tr>
+<td>Print month with English</td>
+<td>チェックすると、月を英語表記します(January…)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="%E6%A9%9F%E8%83%BD">機能</h3>
+<h4 id="%E6%96%B0%E8%A6%8F%E3%81%AB%E3%81%A3%E3%81%8D%E4%BD%9C%E6%88%90">新規にっき作成</h4>
+<p>新規ページ作成時([New]リンク押下時)、ページ名のテキストボックスに、
+その日の日付を <code>(YYYY.MM.DD)</code> 形式でデフォルト値として挿入します。
+にっきを編集する場合、そのままか、標題を追記します。</p>
+<p>設定「insert hh:mm into title」にチェックを入れている時は、
+時刻 hh:mm も挿入します。</p>
+<p>にっき以外のページを作るのであれば、挿入された日付を削除して、
+目的のページ名を入力してください。</p>
+<h4 id="%E6%9C%80%E6%96%B0%E6%97%A5%E8%A8%98%E3%81%AE%E8%A1%A8%E7%A4%BA">最新日記の表示</h4>
+<p>二種類の方法があります。</p>
+<h5 id="%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E5%BC%8F">アクションプラグイン方式</h5>
+<p>「<code>Print diary as FrontPage</code>」を On にして、FrontPage にアクセスするか
+<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup>、
+<code>((a_nikky</code> <em>適当な標題文字列</em><code>))</code>
+で生成される URL「<code>http://…/wifky.pl?a=nikky</code>」へアクセスする
+ことにより、最新３回分の日記を新しいものより順に表示します。</p>
+<p>各日記の末尾には、各々「Footer」が付きます。
+コメントや(後述の)リファラ表示のプラグインを
+Footer ページ内に配置すると、ブログっぽくなります。</p>
+<p>この方式で表示させる時の日数は、設定「<code>Days of top diary</code>」で設定します。</p>
+<h5 id="%E3%82%A4%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E5%BC%8F">インラインプラグイン方式</h5>
+<p>既存のページ内に「<code>((lastdiary 日数))</code>」と記述することで、
+現在までの、日数分の最新日記をインクルードさせることができます。</p>
+<p>この方式の場合、引用日記のフッタの他、元ページのフッタも表示されますので、
+文言を工夫しないと、フッタだらけでみっともないことになります。
+（たとえば、そのままコメント・リファラープラグインを使わず、
+にっきページでしか機能しない、<code>((nikky_comment))</code>
+,<code>((nikky_referer))</code> を使って回避する…など）</p>
+<h5 id="%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89">その他のコマンド</h5>
+<p><code>((lastdirary))</code> に似たものとして次のインラインコマンドも用意されています。</p>
+<table>
+<thead>
+<tr>
+<th><code>((newdiary 日数))</code></th>
+<th><code>(((lastdiary))</code> は、未来のにっきを表示しません。     これは未来のものも含めた上での最新にっきを include します。</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>((olddiary 日数))</code></td>
+<td>逆に最古のにっきを include します。</td>
+</tr>
+</tbody>
+</table>
+<h4 id="%E3%83%AA%E3%83%B3%E3%82%AF%E5%85%83%E8%A1%A8%E7%A4%BA">リンク元表示</h4>
+<pre><code>((referer 排他キーワード…))
+</code></pre>
+<p>アクセスしてきた時の参照元 URL を記録・表示します。
+通常、Footer に記述します。</p>
+<p>１ページ内に何回でも記述できますが、カウントが更新されるのは最初のものだけで、
+あとは表示するだけとなります。</p>
+<h4 id="%E3%81%AB%E3%81%A3%E3%81%8D%E3%83%9A%E3%83%BC%E3%82%B8%E9%99%90%E5%AE%9A%E3%83%AA%E3%83%B3%E3%82%AF%E5%85%83%E8%A1%A8%E7%A4%BA">にっきページ限定リンク元表示</h4>
+<pre><code>((nikky_referer 排他キーワード…))
+</code></pre>
+<p>(yyyy.mm.dd) 形式で始まるページでしか機能しない点を除けば、<code>((referer))</code> と同じです。</p>
+<p>Footer 内に置いた場合、<code>((lastdiary 日数))</code> や a=nikky でインクルードされた各日の末尾では機能しますが、インクルード元のページ自身の末尾では、そのページが(yyyy.mm.dd)という形式で始まらない限り、機能しません。</p>
+<h4 id="%E3%81%AB%E3%81%A3%E3%81%8D%E3%83%9A%E3%83%BC%E3%82%B8%E9%99%90%E5%AE%9A%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E8%A1%A8%E7%A4%BA">にっきページ限定コメント表示</h4>
+<pre><code>((nikky_comment 排他キーワード…))
+</code></pre>
+<p>(yyyy.mm.dd) 形式で始まるページでしか機能しない点を除けば、<code>((comment))</code> と同じです。</p>
+<p>Footer 内に置いた場合、<code>((lastdiary 日数))</code> や a=nikky でインクルードされた各日の末尾では機能しますが、インクルード元のページ自身の末尾では、そのページが(yyyy.mm.dd)という形式で始まらない限り、機能しません。</p>
+<h4 id="%E6%9C%80%E6%96%B0%E6%97%A5%E8%A8%98%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB%E4%B8%80%E8%A6%A7">最新日記タイトル一覧</h4>
+<pre><code>((recentdiary 日数))
+</code></pre>
+<p>((recent)) と同じですが、出力されるのは、
+「<code>(YYYY.MM.DD)</code>」で始まる名前だけに限定されます。</p>
+<h4 id="rss-%E5%87%BA%E5%8A%9B%E6%A9%9F%E8%83%BD">RSS 出力機能</h4>
+<pre><code>http://…/wifky.pl?a=rss
+</code></pre>
+<p>で、RSS が出力されます。
+このリンクは、署名表示部に追加されます。</p>
+<ul>
+<li>RSS 出力は、1ページ=1アイテムか、
+1セクション(1ページを大見出しで分割したもの)かを選択できます。
+セクション単位にする場合、設定の『1-section to 1-rss-item』
+にチェックを入れてください。</li>
+<li>RSS に出力する著者名・サイトの説明は、
+設定「Author」「RSS Description」に記述します。
+空の場合、ページタイトルが変わりに出力されます。</li>
+<li><code>((read_more))</code> 以降は RSS に出力されません。</li>
+</ul>
+<h4 id="cgi-%E5%BC%95%E6%95%B0%E6%8B%A1%E5%BC%B5">CGI 引数拡張</h4>
+<p>新たな記事指定の引数として、<code>?date=YYYYMMDD</code> というものを追加します
+(YYYY:西暦,MM:月,DD:日)。
+これは、「(YYYY.MM.DD)」で始まる記事を連結して出力するものです。</p>
+<h4 id="%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E5%87%BA%E5%8A%9B%E6%A9%9F%E8%83%BD">カレンダー出力機能</h4>
+<p>表示している日記の日付か、あるいは、現在の月のカレンダーを表示します。</p>
+<pre><code>((calender)) … テーブル型の場合
+((calender f)) … フラット型の場合
+</code></pre>
+<p>CSS 定義は下記とおりです。</p>
+<ul>
+<li><code>table.calender</code> / <code>div.calender_flat</code>
+<ul>
+<li>カレンダー全体</li>
+</ul>
+</li>
+<li><code>table.calender caption</code> / <code>div.calender_flag span.calender_header</code>
+<ul>
+<li>カレンダーのヘッダ</li>
+</ul>
+</li>
+<li><code>table.calender td</code> / <code>div.calender.span</code>
+<ul>
+<li>カレンダー中の各日付部分</li>
+</ul>
+</li>
+<li><code>td.Today</code> / <code>span.Today</code>
+<ul>
+<li>今日の日付、あるいは、現在表示中の日付</li>
+</ul>
+</li>
+<li><code>td.Sun</code>…<code>td.Sat</code> / <code>span.Sun</code> … <code>span.Sat</code>
+<ul>
+<li>各曜日の日の日付</li>
+</ul>
+</li>
+</ul>
+<h4 id="%E3%83%AA%E3%83%B3%E3%82%AF%E7%94%A8%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89">リンク用コマンド</h4>
+<p>次のようなインラインコマンドが用意されます。</p>
+<table>
+<thead>
+<tr>
+<th><code>((nextday))</code></th>
+<th>翌日へのリンクを表示します。</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>((prevday))</code></td>
+<td>前日へのリンクを表示します。</td>
+</tr>
+<tr>
+<td><code>((nextmonth))</code></td>
+<td>翌月へのリンクを表示します。</td>
+</tr>
+<tr>
+<td><code>((prevmonth))</code></td>
+<td>前月へのリンクを表示します。</td>
+</tr>
+</tbody>
+</table>
+<h4 id="%E5%B9%B4%E9%96%93%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E8%A1%A8%E7%A4%BA%E6%A9%9F%E8%83%BD">年間カレンダー表示機能</h4>
+<p><code>((archives)</code> , <code>((packedarchives))</code> で、
+にっきが存在する年・月のリストを表示します。</p>
+<ul>
+<li><code>((archives [n]))</code>
+<ul>
+<li>縦方向にリストを表示します。月の表記は、
+設定「Print month with English」に依存します。
+n を指定すると、nヶ月前以降の月のみ表示します。</li>
+<li>表示例 <!-- ((archives 5)) --></li>
+</ul>
+</li>
+<li><code>((packedarchives))</code>
+<ul>
+<li>横方向にリストを表示しまう。月の表記は、数字固定です。</li>
+<li>表示例 <!-- ((packedarchives)) --></li>
+</ul>
+</li>
+</ul>
+<p>各「月」に貼られたリンクをたどると、その月の記事全てを連結して表示します。</p>
+<h4 id="%E3%81%AB%E3%81%A3%E3%81%8D%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%A7%E3%81%AE%E3%81%BF%E3%81%AE%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E5%AE%9F%E8%A1%8C-112-0-%E4%BB%A5%E9%99%8D%E3%81%AE%E3%81%BF">にっきページでのみのコマンド実行 (1.1.2_0 以降のみ)</h4>
+<pre><code>((on_nikky xxxxxxx ))
+</code></pre>
+<p>とすると、表示ページが (YYYY.MM.DD)～ 形式の時だけ、コマンド xxxxxx が実行されます。</p>
+<h3 id="%E6%9B%B4%E6%96%B0%E5%B1%A5%E6%AD%B4">更新履歴</h3>
+<h4 id="005-%E3%81%A7%E8%BF%BD%E5%8A%A0%E3%81%95%E3%82%8C%E3%81%9F%E6%A9%9F%E8%83%BD">0.05 で追加された機能</h4>
+<ul>
+<li>RSS 出力機能</li>
+</ul>
+<h4 id="007-%E3%81%A7%E8%BF%BD%E5%8A%A0%E3%81%95%E3%82%8C%E3%81%9F%E6%A9%9F%E8%83%BD">0.07 で追加された機能</h4>
+<ul>
+<li>カレンダー出力機能</li>
+<li>プルダウンメニュー拡張（現在は廃止）</li>
+<li>RSS 出力でカテゴリーを出力</li>
+<li>前日・翌日へのリンク</li>
+</ul>
+<h4 id="071">0.7.1</h4>
+<ul>
+<li>0.79 以降の整形済みテキストを、RSS出力でエスケープ処理できていない
+箇所がありましたので修正しました。</li>
+</ul>
+<h4 id="073">0.7.3</h4>
+<h5 id="%E8%99%AB%E7%B9%95">虫繕</h5>
+<ul>
+<li>最初の <code>!!!</code> よりも前に文章があると、RSS のリンク位置がずれてしまっていた。</li>
+<li>1月・2月のカレンダーの曜日がおかしくなっていた。</li>
+</ul>
+<h4 id="080">0.8.0</h4>
+<ul>
+<li>RSS 出力で、著者名 <code>&lt; author&gt;</code>/<code>&lt;dc:creator&gt;</code>・
+作成日時 <code>&lt;dc:date&gt;</code> を出力するようにした。
+(著者名は、設定画面より任意名を設定)</li>
+<li>[RSS] マークを、フッタに移動した。</li>
+<li>JavaScript によるメニュー拡張を廃止した。</li>
+<li>[New] ボタンの押下時の挙動を、0.5 相当に戻した。</li>
+<li>tDiary 互換の <code>?date=…</code> 型リンクをなるべく使用しないようにした。</li>
+</ul>
+<h4 id="081">0.8.1</h4>
+<ul>
+<li>Perl 5.005 環境(ひらたく言うと nifty)で動作しない不具合を修正</li>
+</ul>
+<h4 id="082">0.8.2</h4>
+<ul>
+<li>本体 0.81 対応</li>
+</ul>
+<p>wifky 0.81 で、リンクアンカーを含む標題が RSS 上で化けるようになってしまいました。
+これは、wifky 本体側での span.adminmenu 対応のため、
+リンクアンカータグをエンコード処理したためです。
+(なぜ、そのような処理が必要だったかというと、書きだすと長くなります汗)</p>
+<p>この対応のため、タイトル展開時にデコードを行うようにしました。</p>
+<h4 id="090">0.9.0</h4>
+<ul>
+<li>アクションプラグイン方式追加</li>
+</ul>
+<h4 id="0100">0.10.0</h4>
+<ul>
+<li>tDiary 模倣モードの時、日付の見出しに<code>&lt;h2&gt;</code> を使うようにした。</li>
+<li>非公開で実装していた <code>((include)),((includes))</code> を廃止</li>
+</ul>
+<h4 id="0101">0.10.1</h4>
+<ul>
+<li>本体 0.83 での、@main::history 廃止に伴う対応
+(そのままだと、最新ページ連結ページで、リファラーが二重カウントされる)</li>
+</ul>
+<h4 id="0110">0.11.0</h4>
+<ul>
+<li><code>(yyyy.mm.dd)</code> で始まるページでしか機能しない
+<code>((nikky_comment)) , ((nikky_referer))</code> を追加
+(機能は <code>((comment)),((referer))</code> と全く同じ )</li>
+</ul>
+<h4 id="0111">0.11.1</h4>
+<ul>
+<li>CGIパラメータ date=<em>yyyymmdd</em> が効かなくなっていたのを修正</li>
+<li>「)」移行に文字列があっても、date パラメータで指定できるようになった(ただし、同一日時に複数あった場合は、どれか一つになる:特定不能)</li>
+<li>スクリプト中の不要な空行・末尾の空白を削除</li>
+</ul>
+<h4 id="0120">0.12.0</h4>
+<ul>
+<li>RSS に出力する標題が「ページ名 - 大見出し」となっていたのを「大見出し」だけとした。大見出しが無い部分には、ページ名だけが標題となるのは従来どおり</li>
+<li>スクリプト中のタブを空白にコンバートした。</li>
+</ul>
+<h4 id="0140">0.14.0</h4>
+<ul>
+<li>1ページ - 1RSSアイテムモードを追加した。</li>
+<li>RSS に出力される見出しの自ページへのリンクに
+ページ名(p=???)が入っていなかったのを修正。</li>
+</ul>
+<h4 id="0150">0.15.0</h4>
+<ul>
+<li>date=YYYYMMDD を (YYYY.MM.DD)* にマッチする
+全ての記事を連結したものを返すコマンドとした。</li>
+<li>カレンダーの基準日時を、date 引数からも得るようにした。</li>
+<li>カレンダーのリンク先を date 引数で指定するようにした。</li>
+</ul>
+<h4 id="0160">0.16.0</h4>
+<ul>
+<li>未来の日記を FrontPage に出さないようにした。</li>
+<li><code>&lt;&lt;</code> , <code>&gt;&gt;</code> の起点を今日の最後に設定した。</li>
+</ul>
+<h4 id="0170">0.17.0</h4>
+<ul>
+<li>CGI引数 a=new を、そのまま、新規にっきページ作成とした。
+それに伴い a=newdiary は廃止。</li>
+<li>前月へのリンクコマンド <code>((prevmonth))</code>追加</li>
+<li>翌月へのリンクコマンド <code>((nextmonth))</code>追加</li>
+<li>カレンダーのヘッダに前月・翌月へのアンカーの設置</li>
+<li>カレンダーのヘッダの年月表示で、英名の月表示だけでなく、
+数字による月表記も出来るようにした。</li>
+<li>翌日・前日・翌月・前月のリンクシンボルの変更機能(Tools)</li>
+</ul>
+<h4 id="0180">0.18.0</h4>
+<ul>
+<li>
+<p>NoGood 氏による nikky_plus.pl のコードを統合。</p>
+<ul>
+<li>横一列なフラットカレンダー <code>((calender f))</code></li>
+<li>calender のキャプションの左右両端に最新・最古の日記へのリンクを追加</li>
+</ul>
+</li>
+<li>
+<p>カレンダーから翌日・前日リンクを削除(リンクが多過ぎるため)</p>
+</li>
+<li>
+<p>メニューバーから翌月・前月リンク等を削除(リンクが多過ぎるため)</p>
+</li>
+<li>
+<p>本文ファイルが存在しない時、そのページは表示しないようにした(amazon.pl 向け対応)</p>
+</li>
+<li>
+<p>RSS の description を設定で定義できるようにした。</p>
+</li>
+<li>
+<p>新規にっきのタイトルに時刻も挿入できるようにした。</p>
+</li>
+<li>
+<p>RSS 出力の charset を wifky 本体のものと合わせるようにした。</p>
+</li>
+</ul>
+<p>以降は、<del>ダウンロードページの変更履歴</del><sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup>参照のこと</p>
+<div class="footnotes" role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn:1">
+<p>Link removed for security reasons: <del>h<!-- -->ttp://sourceforge.jp/projects/wifky/files/</del>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>p=FrontPage という指定を明示的に入れてはいけません&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p>Link removed for security reasons: <del>h<!-- -->ttp://sourceforge.jp/projects/wifky/files/</del>&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

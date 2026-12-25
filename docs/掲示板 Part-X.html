@@ -1,0 +1,197 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="%E6%8E%B2%E7%A4%BA%E6%9D%BF-part-x">掲示板 Part-X</h2>
+<!-- source: 7b7ccb8a8c4c0205162747d285 -->
+<!-- timestamp: 2012-09-07 08:53:00 -->
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-I.html">掲示板 Part-I</a></li>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-II.html">掲示板 Part-II</a></li>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-III.html">掲示板 Part-III</a></li>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-IV.html">掲示板 Part-IV</a></li>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-V.html">掲示板 Part-V</a></li>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VI.html">掲示板 Part-VI</a></li>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VII.html">掲示板 Part-VII</a></li>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-IX.html">掲示板 Part-IX</a></li>
+</ul>
+<!-- comment(0):begin -->
+<p><strong>はやま</strong> 量もそこそこ溜ってきましたので、ページを改めました。 (2010/04/24 12:40:23)</p>
+<p><strong>いのっち</strong> \サーバ名\abcフォルダ\xyz.pdf・・・のようにファイルサーバへのリンクはできますでしょうか？ (2010/05/19 09:50:05)</p>
+<p><strong>はやま</strong> 「Tools」→「<em>General Options</em>」→「□ Enable link to file://...」にチェックすれば、[被リンク文字列|file://サーバ名/abcフォルダ/xyz.pdf] みたいな形でリンクはできます。Internet Explorer 限定となりますけれども… (2010/05/19 23:10:45)</p>
+<p><strong>N.Y.City</strong> Wifky!1.4.0_4を使用しています。おおむね順調に動作しているのですが、管理者メニューのIndexをクリックすると、下記のエラーを吐くようになってしまいました。原因がよくわかりません。<br />
+どなたかおわかりになりますでしょうか？</p>
+<p>Error !</p>
+<p>: invalid filename at ./wifky.pl line 505.</p>
+<p>: invalid filename at ./wifky.pl line 505.<br />
+on main::<strong>ANON</strong> at ./wifky.pl line 505.<br />
+on main::title2fname at ./wifky.pl line 495.<br />
+on main::title2mtime at plugins/c616374746164756e207c6 line 2.<br />
+on main::<strong>ANON</strong> at ./wifky.pl line 1752.<br />
+on main::plugin at ./wifky.pl line 1839.<br />
+on main::preprocess_plugin at ./wifky.pl line 1854.<br />
+on main::preprocess at ./wifky.pl line 2042.<br />
+on main::block_normal at ./wifky.pl line 1923.<br />
+on main::call_block at ./wifky.pl line 1915.<br />
+on main::syntax_engine at ./wifky.pl line 1461.<br />
+on main::print_page at ./wifky.pl line 1319.<br />
+on main::template_callback at ./wifky.pl line 1297.<br />
+on main::print_template at ./wifky.pl line 1157.<br />
+on main::do_index at ./wifky.pl line 136.<br />
+on main::<strong>ANON</strong> at ./wifky.pl line 53.<br />
+on (eval) at ./wifky.pl line 24.</p>
+<p>(2010/09/26 16:02:59)</p>
+<p><strong>はやま</strong> lastdate.pl でエラーが発生しているみたいです。おそらく、Index はページ名が無いのに、最終更新日時を得るためにページ名を使おうとしているからだと思われます。Footer からプラグインの記述を除くか、lastdate.pl 自体を外すかしてみていただけませんか？ (2010/09/29 22:39:53)</p>
+<p><strong>N.Y.City</strong> はやまさん＞<br />
+レスポンスありがとうございます。確かに、Footerからlastdateの記述を除いたところ、正常にIndexが表示されました。<br />
+本体の故障でなくて一安心です。 (2010/09/30 14:40:01)</p>
+<p><strong>はやま</strong> 参考「wifkyのlastdate.plがエラーになる件」http://lyxose.cocolog-nifty.com/blog/2010/03/wifkylastdatepl.html (2010/10/01 11:43:11)</p>
+<p><strong>N.Y.City</strong> はやまさん＞<br />
+情報ありがとうございます。教えていただいた情報を参考に早速プラグインを修正しました。 (2010/10/02 18:14:13)</p>
+<p><strong>まるまる</strong> wifkyをnikkyプラグインを使用して日記サイトに使用しているのですが、新しく書き込まれたコメントだけを表示もしくは拾う方法はあるのでしょうか？現在はRSS出力機能で新着コメントを拾っているのですが、普段RSSを使っていない為不便に感じてしまいます。サイト上に新着コメントのみを表示するような方法をご存知の方がおられましたら教えてもらえないでしょうか。 (2010/12/06 17:55:36)</p>
+<p><strong>はやま</strong> そういう機能はなかったので、現在作成中(テスト中)ですが、イメージとしては、本サイトのサイドバー右下の「最近のコメント」のようなものでよいでしょうか？ (2010/12/11 21:47:06)</p>
+<p><strong>まるまる</strong> &gt;はやまさん<br />
+ありがとうございます。まさにそういう機能です。<br />
+にっきプラグインを使ってBlogのようにエントリー毎にコメントを書けるようにしていたのですが、古いエントリーにコメントを頂くと見つけられずに放置してしまうことがあったので、wifkyに最新コメント機能が付くと本当に助かります。</p>
+<p>遅くなりましたが、昨年からwifkyを使用してサイト運営をしています。手軽に使えて拡張性が高いので重宝しています。ありがとうございます。<br />
+www2.plala.or.jp/canaan/ (2010/12/12 17:53:56)</p>
+<p><strong>まるまる</strong> &gt;はやまさん<br />
+recent_comment.plを早速使わせて貰いました。ありがとうございます。<br />
+使用してみての要望なのですが、出力するコメント本文の部分にスタイルシートの指定を付けてもらえないでしょうか？ (2010/12/13 18:12:19)</p>
+<p><strong>まるまる</strong> &gt;はやまさん<br />
+出力される記事タイトルの部分へもスタイルシートの指定を付けてもらえないでしょうか。何度も申し訳ありません。 (2010/12/13 18:18:26)</p>
+<p><strong>はやま</strong> 不具合もありましたので、それの修正と合わせて、class名を追加したものを公開しました。いかがでしょうか？ (2010/12/13 21:15:19)</p>
+<p><strong>まるまる</strong> 早速使ってみました。<br />
+最新コメント関係の全ての部分にclassが付いたので細かい変更が出来るようになりました。<br />
+今までコメントのチェックが大変だったのが、これで一気に楽になりました。本当にありがとうございます。 (2010/12/13 22:48:01)</p>
+<p><strong>いのっち</strong> wifkyにhtmlで言うところの「mailto:」機能はありませんか？ (2011/01/12 10:55:22)</p>
+<p><strong>はやま</strong> 直接該当する機能はありませんが、マクロプラグイン( <a href="http://wifky.sourceforge.jp/cgi-bin/index.cgi?p=%5Bplugin%5D+%A5%DE%A5%AF%A5%ED%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3">http://wifky.sourceforge.jp/cgi-bin/index.cgi?p=%5Bplugin%5D+%A5%DE%A5%AF%A5%ED%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3</a> )を使えば実現できると思います。 (2011/01/13 00:24:19)</p>
+<p><strong>はやま</strong> 「mailto」という名称で「<a href="mailto:$1">$1</a>」と定義しておけば、((mailto <a href="mailto:example@example.com">example@example.com</a>)) というコマンドで mailto のアンカーに変換できるはずです。 (2011/01/13 00:28:34)</p>
+<p><strong>通りすがり</strong> 生成されたページのソースを見ていると ref=&quot;nofollow&quot; という記述があちこちで見られますが、ref=&quot;nofollow&quot; は間違いです。正しくは rel=&quot;nofollow&quot; です。 (2011/01/15 14:11:46)</p>
+<p><strong>はやま</strong> ご指摘ありがとうございます (2011/01/15 15:20:53)</p>
+<p><strong>いのっち</strong> 毎度お世話になります。wifky 1.0.3.2,Windwos2003Serverを使用しています。wifkyをバックアップしようと思い、wifkyフォルダを丸々別のところへコピーしようとしたら・・・ (2011/02/09 18:51:09)</p>
+<p><strong>いのっち</strong> 「ファイルをコピーできません。指定されたファイル名は、無効かまたは長すぎます。別の名前を指定してください。」と出ます。バックアップ方法を教えてください。 (2011/02/09 18:51:35)</p>
+<p><strong>いのっち</strong> たぶん、wifky.datフォルダの中の長いファイル名がコピー時ひっかかっているようです。 (2011/02/09 18:53:16)</p>
+<p><strong>はやま</strong> ファイルの「フルパス」が256文字を越えることが出来ないのが原因と考えられますので、バックアップするなら、バックアップ先のフォルダをよりルート(C:,D:)に近い浅いフォルダにするか、wifkyフォルダを起点にzipで1ファイルにするのがよいと思われます。 (2011/02/10 23:54:50)</p>
+<p><strong>いのっち</strong> アドバイスありがとうございました。wifkyフォルダを圧縮zipファイルにすると丸々バックアップできました。m(<em>.</em>)m (2011/02/16 11:11:44)</p>
+<p><strong>まるまる</strong> 日々の日記としてwifkyを使わせて頂いています。<br />
+1.5.4_0で追加されたタグ機能について質問なのですが。taglistでタグの一覧を表示させ、特定のタグをクリックしてタグで絞り込んだ一覧を表示した場合、一覧は日付が古い順にソートされていますが、Last Modified Timeをクリックして新しい順にソートしようとすると、URLのtag=xxxの条件が消えてしまいます。<br />
+タグで絞り込んだ一覧を日付の新しい順に表示する方法は無いでしょうか？ (2011/03/31 22:40:35)</p>
+<p><strong>はやま</strong> ご連絡ありがとうございます。本日公開した 1.5.7 にて、ご指摘の点修正いたしました。よろしくお願い致します。 (2011/04/02 23:01:57)</p>
+<p><strong>まるまる</strong> 1.5.7_0をDLしました。tagのソートの件、ありがとうございます。とても使いやすくなりました。<br />
+それと、画像ファイルのリンクをimgタグに変換する機能も、別サーバの画像を貼りつける為にプラグインを使っていたので、かゆいところに手が届く修正で使いやすいです。 (2011/04/06 11:54:57)</p>
+<p><strong>まるまる</strong> SNSボタンプラグインありがとうごいました。今までTwitterボタンを自力で付けていたので助かります。<br />
+ところで、<br />
+ttp://wifky.sourceforge.jp/cgi-bin/index.cgi?p=%5Bplugin%5D+%B8%AB%BD%D0%A4%B7%A5%DE%A1%BC%A5%AF%A5%D7%A5%E9%A5%B0%A5%A4%A5%F3<br />
+のページのTwitterボタンから2回つぶやいたのですが、ツイート数のカウンターが回っていないようでした。何か事前準備が必要なのでしょうか？ (2011/05/24 08:02:30)</p>
+<p><strong>まるまる</strong> ツイートボタンのカウンタの件ですが、反映されるまでのタイムラグがあったのが原因のようです。お騒がせして申し訳ありませんでした。 (2011/05/24 16:47:25)</p>
+<p><strong>はやま</strong> いえいえ、ご報告ありがとうございます。どうも、ツイートボタンのカウンタはうまく回らないことが多くて… (2011/05/24 20:42:20)</p>
+<p><strong>通りすがり2011</strong> wifkyで、他のサーバの稼働状況を取得・表示できるような方法orプラグインはないでしょうか？pukiwikiのcheckhostプラグインみたいにOK/NGだけでもいいのですが・・・load averageも表示できれば完璧です。 (2011/06/26 23:19:57)</p>
+<p><strong>はやま</strong> 今のところ、そのようなプラグインは無いですね。サーバ監視をするなら Wiki ではなく、Hinemos や Zabbix といった専用のツールを使った方がよいような気がします。 (2011/06/27 23:19:31)</p>
+<p><strong>Apple</strong> 編集画面の sage とは何でしょうか？ (2012/06/04 01:40:43)</p>
+<p><strong>はやま</strong> (すごく亀レスになってしまった…) チェックすると、ページの最終変更日時を変更しません。誤字脱字レベルの修正を行う際に使うことを意図しています。 (2012/08/18 16:29:09)</p>
+<p><strong>Apple</strong> わかりました。ありがとうございます。(｡▰‿‿▰​｡)ノ (2012/08/20 16:07:16)</p>
+<p><strong>Apple</strong> 上コメント、文末の顔文字の部分、表示が変になっちゃいました。使えない文字があるんですね。(；・∀・) (2012/08/20 16:10:36)</p>
+<p><strong>はやま</strong> すみません。このサイトの文字コードが EUC-JP になっているためかもしれません。今はデフォルト UTF-8 なんですが、一度 EUC-JP で立ち上げてしまうと、UTF-8 に切り替えられないんですよね… (2012/08/20 18:21:40)</p>
+<p><strong>Apple</strong> ログインしてから一定時間が過ぎたら自動的にログアウトする機能はありませんか？ (2012/08/23 01:14:43)</p>
+<p><strong>はやま</strong> 現行だと24時間で自動的にログアウトします。任意時間に出来た方がよいでしょうか？ (2012/08/25 17:08:25)</p>
+<p><strong>Apple</strong> 24時間で切れるんですね、知りませんでした。1時間とかのオプションがあったら嬉しいかもです。( <em>´ސު｀</em>) (2012/08/27 01:03:29)</p>
+<p><strong>Apple</strong> ワガママなんですけど、Wikipedia だと Alt+Shift+E → 編集 とか Alt+Shift+P → プレビュ とか Alt+Shift+S → 保存 とかのアクセスキーがあるんですけど、そういうのを設定できるようにはできませんでしょぉか？ 編集するページが多い場合とかにキーボード操作できると嬉しいです…。(´・ω・`) (2012/08/27 01:09:02)</p>
+<p><strong>はやま</strong> 了解です。今、仕掛り中の改造があったり、JavaScript があまり得意でないので、結構、先になるかもしれませんが、TO DO に入れさせていただきます。 (2012/08/28 13:46:21)</p>
+<p><strong>Apple</strong> ありがとぉございます。(・∀・) (2012/08/28 23:59:31)</p>
+<p><strong>ささき</strong> コメントの新着順表示は行えないのでしょうか。<br />
+あると嬉しいです。 (2012/08/31 19:36:14)</p>
+<p><strong>はやま</strong> 今のところ逆順は無いですね。プラグインで対応しましょうか (2012/09/06 17:36:53)</p>
+<p><strong>はやま</strong> リクエストが少々たまってきたので、Sourceforge.jp のチケットに登録しました( sourceforge.jp/projects/wifky/ticket/ )。漏れなどありましたら、この掲示板なり、twitter( @zetamatta )なりでお知らせください (2012/09/06 17:55:53)</p>
+<p><strong>ささき</strong> ありがとうございます。 (2012/09/07 08:53:36)</p>
+<!-- comment:end -->
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

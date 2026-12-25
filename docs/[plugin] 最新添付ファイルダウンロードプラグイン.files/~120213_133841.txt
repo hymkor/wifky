@@ -1,0 +1,26 @@
+ワイルドカードで指定された添付ファイル群の中で、
+辞書順で最も最後になるファイルへのリンクを作成します。
+
+!! ダウンロード
+
+* ((latest_attach latest_attach-*.zip))
+
+!! 使い方
+
+hogehoge-0.1.zip , hogehoge-0.2.zip … hogehoge-0.9.zip とある時に
+
+8<
+((latest_attach hogehoge-*.zip))
+>8
+
+とすると、hogehoge-0.9.zip へのリンクが作成されます。
+
+!! 注意
+
+あくまで名前の辞書順であるため、hogehoge-0.9.zip と hogehoge-0.10.zip がある場合、
+hogehoge-0.9.zip の方のリンクになってしまいますので、御注意ください。
+
+!! 変更履歴
+
+* 0.1 (2012.02.13)
+** 初版

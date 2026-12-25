@@ -1,0 +1,5 @@
+div.main{ float:right; width:70%; }
+
+div.sidebar{ float:left; width: 25%; font-size:90%; background-color:transparent; padding:145px 3px 3px 3px; }
+
+div.header{ background-color:blue }

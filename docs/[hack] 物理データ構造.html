@@ -1,0 +1,366 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="hack-%E7%89%A9%E7%90%86%E3%83%87%E3%83%BC%E3%82%BF%E6%A7%8B%E9%80%A0">[hack] 物理データ構造</h2>
+<!-- source: b5861636b6d502acaadcdf5a7c1acb5afb9bdb2c4a -->
+<!-- timestamp: 2010-08-28 08:00:00 -->
+<h3 id="%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA">ワークディレクトリ</h3>
+<p>ワークディレクトリは、スクリプトファイルのフルパスの拡張子を</p>
+<ul>
+<li>UTF-8 運用の場合は「<code>.d</code>」、</li>
+<li>EUC-JP 運用の場合は「<code>.dat</code>」</li>
+</ul>
+<p>に変えたもとのなる。
+ワークディレクトリは CGI にて、初回実行の際、自動作成される。</p>
+<p>コード量削減の為、スクリプトはワークディレクトリへ chdir して動作する。</p>
+<h5 id="%E4%BE%8B">例</h5>
+<table>
+<thead>
+<tr>
+<th>スクリプトのパス</th>
+<th>UTF-8運用</th>
+<th>EUC-JP運用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>/foo/bar/wifky.pl</td>
+<td>/foo/bar/wifky.d/</td>
+<td>/foo/bar/wifky.dat/</td>
+</tr>
+<tr>
+<td>/var/www/cgi-bin/index.cgi</td>
+<td>/var/www/cgi-bin/index.d/</td>
+<td>/var/www/cgi-bin/index.dat/</td>
+</tr>
+</tbody>
+</table>
+<h3 id="%E7%AE%A1%E7%90%86%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E4%B8%80%E8%A6%A7">管理ファイル一覧</h3>
+<table>
+<thead>
+<tr>
+<th>通称</th>
+<th>設定者</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ページファイル</td>
+<td>CGI生成</td>
+<td>ユーザがタイプしたページ内容をそのまま保持するテキスト</td>
+</tr>
+<tr>
+<td>添付ファイル</td>
+<td>CGI生成</td>
+<td>添付ファイル。ファイル名以外無加工</td>
+</tr>
+<tr>
+<td>タグファイル</td>
+<td>CGI生成</td>
+<td>添付ファイルの一種の形で作成される</td>
+</tr>
+<tr>
+<td>設定ファイル</td>
+<td>CGI生成</td>
+<td>1個のみ。変数:値形式で、設定内容を保持</td>
+</tr>
+<tr>
+<td>プラグイン</td>
+<td>FTP設置</td>
+<td>ユーザによりワークディレクトリ(後述)内に設置</td>
+</tr>
+<tr>
+<td>本体スクリプト</td>
+<td>FTP設置</td>
+<td>ユーザにより、任意の CGI 実行可能ディレクトリに配置される。</td>
+</tr>
+</tbody>
+</table>
+<p>本体スクリプトを除き、これら全て、ワークディレクトリに配置する。
+また、これら以外のファイルは、原則作らない。</p>
+<p>プラグインで利用するファイルも、ページファイル、あるいは添付ファイルの形で作成し、
+ブラウザ経由でユーザに変更・削除ができることを保証する。</p>
+<h3 id="%E3%83%9A%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB">ページファイル</h3>
+<p>ファイル名形式：<em>hhhhhhh</em></p>
+<ul>
+<li><em>hhhhhhh</em>
+<ul>
+<li>16進 ASCII 化したページ名。perl だと unpack('h*','ページ名) で生成する。</li>
+</ul>
+</li>
+</ul>
+<p>ユーザが入力した通りの内容を無加工でファイル化したもの。
+加工は原則表示時に行う。</p>
+<h4 id="%E5%87%8D%E7%B5%90">凍結</h4>
+<p>凍結は、本文ファイルの書き込み可能属性をフラグとしている。これが</p>
+<ul>
+<li>0666 の時(<code>-w</code>)は、非凍結状態</li>
+<li>0444 の時(<code>! -w</code>)は、凍結状態</li>
+</ul>
+<p>とみなされる。</p>
+<h3 id="%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB">添付ファイル</h3>
+<p>ファイル名形式：<em>hhhhhhh</em><code>__</code><em>aaaaaa</em></p>
+<ul>
+<li><em>hhhhhhh</em>
+<ul>
+<li>16進 ASCII 化したページ名。perl だと unpack('h*',ページ名) で生成する。</li>
+</ul>
+</li>
+<li><em>aaaaaaa</em>
+<ul>
+<li>16進 ASCII 化した添付ファイル名。perl だと unpack('h*',ファイル名) で生成する。</li>
+</ul>
+</li>
+</ul>
+<h4 id="%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%EF%BC%88%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%B8%80%E5%BD%A2%E6%85%8B%EF%BC%89">コメントファイル（添付ファイルの一形態）</h4>
+<p><code>comment.0</code> という名前の添付ファイル扱いとなる。
+<code>((comment))</code> に引数がある場合、「0」部分が引数に置き換わる。
+中身は次の行の繰り返し。</p>
+<pre><code> YYYY/MM/DD hh:mm:ss(TAB)名前(TAB)コメント
+</code></pre>
+<p>コメントの文字列はファイル上で次のようにエンコードされる。</p>
+<table>
+<thead>
+<tr>
+<th>入力文字</th>
+<th>ファイル上</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>改行コード(LF)</td>
+<td><code>^n</code></td>
+</tr>
+<tr>
+<td>復帰コード(CR)</td>
+<td><code>^r</code></td>
+</tr>
+<tr>
+<td>タブコード</td>
+<td><code>^t</code></td>
+</tr>
+<tr>
+<td>キャレット(^)</td>
+<td><code>^y</code></td>
+</tr>
+<tr>
+<td><code>&lt;,&gt;,&amp;</code></td>
+<td>そのまま</td>
+</tr>
+</tbody>
+</table>
+<p>エンコードは <code>&amp;::yen(…)</code> , デコードは <code>&amp;::deyen(…)</code> で行う。</p>
+<h3 id="%E3%82%BF%E3%82%B0">タグ</h3>
+<p>ファイル名形式：<em>hhhhhhh</em><code>__00</code><em>aaaaaa</em></p>
+<ul>
+<li><em>hhhhhhh</em>
+<ul>
+<li>16進 ASCII 化したページ名。perl だと unpack('h*',ページ名) で生成する。</li>
+</ul>
+</li>
+<li><em>aaaaaaa</em>
+<ul>
+<li>16進 ASCII 化したタグ。perl だと unpack('h*',タグ名) で生成する。</li>
+</ul>
+</li>
+</ul>
+<p>ファイル自体は 0 バイト</p>
+<h3 id="%E8%A8%AD%E5%AE%9A%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB">設定ファイル</h3>
+<p>固定で一つのみ存在する 。
+1.0.1 までのファイル名は 「ワークディレクトリ/<code>__0716373777f62746</code>」
+（語源は <code>'__' . unpack('h*','password')</code> の結果）。
+1.0.2 以降は「ワークディレクトリ/<code>index.cgi</code>」に変わっている。</p>
+<ul>
+<li>
+<p>(ファイルの内容)</p>
+<ul>
+<li>= { (変数名) + (TABコード) + (値) + (改行コード) }の繰返し + EOF</li>
+</ul>
+</li>
+<li>
+<p>(変数名)</p>
+<ul>
+<li>= { (非空白文字) } の繰返し</li>
+</ul>
+</li>
+<li>
+<p>(値)</p>
+<ul>
+<li>≪二値の場合≫ 未設定「0」「NG」が偽、それ以外は真</li>
+<li>≪テキストの場合≫ 設定テキストそのまま。ただし、
+キャレット(^) ⇒ <code>^y</code> ,
+改行コード(LF) ⇒ <code>^n</code> ,
+復帰コード(CR) ⇒ <code>^r</code> ,
+タブコード(TAB) ⇒ <code>^t</code>
+と置換されている。</li>
+</ul>
+</li>
+<li>
+<p>本ファイルのみ、パーミッション(セキュリティー)の配慮が必要</p>
+</li>
+<li>
+<p>定義行の順は何でもよし。</p>
+</li>
+<li>
+<p>設定未定義の解釈は、設定内容ごとに解釈</p>
+</li>
+<li>
+<p>変数名には、名前空間は特に設けていない。</p>
+</li>
+<li>
+<p>利用している変数としては下記がある(全てではない)</p>
+<table>
+<thead>
+<tr>
+<th>変数名</th>
+<th>型</th>
+<th>値</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>crypt</code></td>
+<td>テキスト</td>
+<td>crypt(～,'wk') で暗号化したパスワード</td>
+</tr>
+<tr>
+<td><code>sitename</code></td>
+<td>テキスト</td>
+<td>サイト名(EUC)</td>
+</tr>
+<tr>
+<td><code>locallink</code></td>
+<td>二値</td>
+<td>file:// のリンクを有効にするか</td>
+</tr>
+<tr>
+<td><code>CSS</code></td>
+<td>テキスト</td>
+<td>CSS のページ名</td>
+</tr>
+<tr>
+<td><code>sectionmark</code></td>
+<td>テキスト</td>
+<td>標題先頭のマーク</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td>テキスト</td>
+<td>外部リンクへの target 属性</td>
+</tr>
+</tbody>
+</table>
+</li>
+</ul>
+<h4 id="053-%E3%81%BE%E3%81%A7%E3%81%AE%E6%97%A7%E5%BD%A2%E5%BC%8F">0.53 までの旧形式</h4>
+<ul>
+<li>1行目 ⇒ 符号化されたパスワード</li>
+<li>2行目 ⇒ サイト名</li>
+</ul>
+<p>0.99 以降ではサポートしていません。</p>
+<h3 id="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB">プラグインファイル</h3>
+<ul>
+<li>拡張子 .pl or .plg</li>
+<li>プラグインファイルの有効・無効は管理しない。
+ワークディレクトリに置くだけで、即、有効になる。</li>
+</ul>
+<h3 id="%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E6%9C%AC%E4%BD%93">スクリプトファイル本体</h3>
+<ul>
+<li>どんな名前にユーザが rename してもよい。
+<ul>
+<li>$0 を元にスクリプトファイル名・ワークディレクトリ名を生成させる。</li>
+<li>スクリプトファイル名を直書きするのは、署名欄のみ</li>
+</ul>
+</li>
+</ul>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>
