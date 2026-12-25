@@ -1,4 +1,4 @@
-### コンテンツ
+### 目次
 
 * [GitHubレポジトリ](https://github.com/hymkor/wifky)
     * [リリースファイル](https://github.com/hymkor/wifky/releases)
