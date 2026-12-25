@@ -1,0 +1,277 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="plugin-amazon-%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF">[plugin] amazon 書影／リンク</h2>
+<!-- source: b507c6577696e6d50216d616a7f6e602db1f1b6cf25aae5a3f5afa -->
+<!-- timestamp: 2012-10-08 19:57:00 -->
+<p>書籍を ASIN番号で指定して、amazon.co.jp の書影を表示してリンクできるプラグインです。</p>
+<ul>
+<li>Tools 画面にて設定したアソシエイトIDを紐つけることができます。</li>
+<li>amazon.co.jp へは、wifky.sourceforge.jp に設置されているプロクシーCGI経由で、
+アクセスします( amazon.co.jp へのアクセスキーは公開を禁止されているため、
+プラグイン自身にキーを含めるわけにはいかなかったからです。
+方式的には <a href="http://sho.tdiary.net/20090619.html#p01">tDiaryの方法</a>
+を真似ています )。</li>
+</ul>
+<h3 id="%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89">ダウンロード</h3>
+<ul>
+<li><a href="%5Bplugin%5D%20amazon%20%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF.files/amazon-0.9_0.zip">amazon-0.9_0.zip</a></li>
+</ul>
+<h3 id="%E9%87%8D%E8%A6%81%E3%81%AA%E6%B3%A8%E6%84%8F">重要な注意</h3>
+<ul>
+<li>当プラグインが想定どおり機能しなかったために生じる損害
+(得られるであろう利益が得られなかった場合の損失)
+について、保障は一切おこないません。</li>
+<li>アソシエイトID を Tools 画面にて設定しない場合、何も設定されません。
+amazon.co.jp が儲かるだけです。</li>
+<li>利用には Socket モジュールが使え、ソケットが利用可能なサーバ環境である
+必要があります(残念ながら、@nifty の @homepage は要件を満たしていません)</li>
+<li>Perl 5.8 以降で Encode モジュールが使える場合は、&lt;img&gt; タグの alt 属性に
+書名がセットされます。</li>
+<li><strong>(2012.10.08記)</strong> <strong>0.8 までの amazon プロクシー <code>forgot.uh-oh.jp/amazon_proxy.cgi</code>
+は近日中に使用不能になり、そのままでは新規に書影を貼れなくなります</strong>
+<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>。
+プロクシーを wifky.sourceforge.jp のものに変えるため、
+0.9_0 にバージョンアップするか、あるいは設定「amazon.pl」→「ProxyServer」に
+「<code>wifky.sourceforge.jp/cgi-bin/amazon_proxy.cgi</code>」と記入してください。
+なお、既存の書影は特に影響を受けません(貼り直す必要などはありません)。</li>
+</ul>
+<h3 id="%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95">利用方法</h3>
+<ol>
+<li>プラグインファイル(amazon.pl)を、ワークディレクトリに ftp で put するか、
+プラグインマネージャ経由でアップロードしてください。</li>
+<li>アソシエイトプログラムに登録している場合は、
+Tools 画面の Amazon セクション → Your Amazon associate-ID に、
+貴方のアソシエイトID を設定してください(任意)</li>
+<li>書影を表示したいページにて、次のようなプラグイン呼び出しを記述してください。</li>
+</ol>
+<pre><code>  ((amazon ASIN番号 {left|right|center|image|large|small|middle|商品名} ))
+</code></pre>
+<ul>
+<li>ASIN番号
+<ul>
+<li>商品を一意に指定する amazon の管理番号です。必須パラメータはこれだけです。</li>
+</ul>
+</li>
+<li>left , right , center
+<ul>
+<li>書影を左寄せ or 右寄せ or センタリング指定します。
+指定しない場合、デフォルトは設定値どおりとなります。</li>
+</ul>
+</li>
+<li>image
+<ul>
+<li>書影__のみを__表示します。</li>
+</ul>
+</li>
+<li>text
+<ul>
+<li>商品名テキスト__のみを__表示します。</li>
+</ul>
+</li>
+<li>large , small , middle
+<ul>
+<li>書影のサイズを指定します。デフォルトは middle です。
+large , small はサイズが極端なので、あまり実用的ではありません。</li>
+</ul>
+</li>
+<li>タイトル(商品名)
+<ul>
+<li>アンカー内のテキストや、imgタグのalt/title属性に使われる語句です。
+省略すると、amazon.co.jp より得られた商品名を用います。</li>
+</ul>
+</li>
+</ul>
+<p>初回のプレビューの際に書籍情報を取得するために
+amazon.co.jp へ http で接続しにゆきます。
+一度情報を取得したら、bookinfo.ASIN番号 という添付ファイルに
+書籍情報をキャッシュしますので、以後、通信は発生しません。
+再度、取得しなおす場合は、この添付ファイルを削除してください。</p>
+<h4 id="%E3%81%9D%E3%81%AE%E4%BB%96%E8%A8%AD%E5%AE%9A">その他設定</h4>
+<ul>
+<li>Your Amazon associate-ID
+<ul>
+<li>貴方のアソシエイトID</li>
+</ul>
+</li>
+<li>ProxyServer (default:wifky.sourceforge.jp/cgi-bin/amazon_proxy.cgi)
+<ul>
+<li>amazon.com へアクセスする際のプロクシーサーバです。無指定で Ok です。</li>
+</ul>
+</li>
+<li>default align(empty/left/center/right) | プラグインコマンド
+<ul>
+<li><code>((amazon …))</code> で left/center/right を指定しなかった時のデフォルト値です。空にしておくと、文章にインラインで表示されます(右寄せ、左寄せされません)</li>
+</ul>
+</li>
+</ul>
+<h3 id="%E6%9B%B4%E6%96%B0%E5%B1%A5%E6%AD%B4">更新履歴</h3>
+<ul>
+<li><a href="%5Bplugin%5D%20amazon%20%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF.files/amazon-0.1.zip">0.1</a> (2006.09.20)
+<ul>
+<li>初版</li>
+</ul>
+</li>
+<li><a href="%5Bplugin%5D%20amazon%20%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF.files/amazon-0.2.zip">0.2</a> (2006.09.23)
+<ul>
+<li>アソシエイトIDがなくとも利用できるようにした。</li>
+<li>引数でタイトルを指定できるようにした。</li>
+<li>アンカー内のテキストに商品タイトルを含ませるようにした。</li>
+<li>left や large といったオプションを指定できるようにした。</li>
+</ul>
+</li>
+<li><a href="%5Bplugin%5D%20amazon%20%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF.files/amazon-0.3.zip">0.3</a> (2006.09.24)
+<ul>
+<li>テキストだけを出力するオプション(text)を追加</li>
+</ul>
+</li>
+<li><a href="%5Bplugin%5D%20amazon%20%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF.files/amazon-0.4.zip">0.4</a> (2006.11.12)
+<ul>
+<li>複数の書影を持つ時、最後のものが使われていたのを、
+最初のものを使うように変更した。</li>
+</ul>
+</li>
+<li><a href="%5Bplugin%5D%20amazon%20%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF.files/amazon-0.5.zip">0.5</a> (2008.07.06)
+<ul>
+<li>amazon のURLの形式変更に伴い、動作しなくなっていた件に対応しました。</li>
+</ul>
+</li>
+<li><a href="%5Bplugin%5D%20amazon%20%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF.files/amazon-0.6.zip">0.6</a> (2009.01.09)
+<ul>
+<li>wifky 1.5 の UTF-8対応</li>
+<li>Socket モジュールではなく、IO::Socketモジュールを使用するようにした。</li>
+</ul>
+</li>
+<li><a href="%5Bplugin%5D%20amazon%20%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF.files/amazon-0.6.1.zip">0.6.1</a> (2009.01.15)
+<ul>
+<li>初回表示時にデバッグモードにしていると、Warning が出てしまう症状を修正</li>
+</ul>
+</li>
+<li><a href="%5Bplugin%5D%20amazon%20%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF.files/amazon-0.6.2.zip">0.6.2</a> (2009.03.09)
+<ul>
+<li>詳細URLがおかしくなっていた問題を修正。
+http で分割応答に対応できていないのに、
+http/1.1 としてリクエストしていたのが原因。
+リクエストを http/1.0 にすることで解消</li>
+</ul>
+</li>
+<li><a href="%5Bplugin%5D%20amazon%20%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF.files/amazon-0.7.zip">0.7.0</a> (2009.06.24)
+<ul>
+<li>amazon のAPIの認証化への対応。
+独自に立てた認証プロクシー(forgot.uh-oh.jp)を経由するようにした。</li>
+</ul>
+</li>
+<li><a href="%5Bplugin%5D%20amazon%20%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF.files/amazon-0.7_1.zip">0.7_1</a> (2010.05.02)
+<ul>
+<li>画像がない書籍を指定した時に Warning が出ていたのを修正nn</li>
+</ul>
+</li>
+<li><a href="%5Bplugin%5D%20amazon%20%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF.files/amazon-0.8_0.zip">0.8_0</a> (2010.07.03)
+<ul>
+<li>デフォルトでは、書影をインラインで表示させるようにした。</li>
+</ul>
+</li>
+<li><a href="%5Bplugin%5D%20amazon%20%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF.files/amazon-0.9_0.zip">0.9_0</a> (2012.10.08)
+<ul>
+<li>デフォルトの amazon プロクシーを forgot.uh-oh.jp より wifky.sourceforge.jp へ変更</li>
+</ul>
+</li>
+</ul>
+<div class="footnotes" role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn:1">
+<p>開発者が契約していたホスティングサービス解約のためです。ドメインがサービス会社所有のものであるため、新しく契約するサービスにそのまま持ってゆくことができませんでした。すみません。ということで、契約関係なしに、半永久的に無償で借りられる、sourceforge.jp の方へ移転しました&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

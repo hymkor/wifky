@@ -1,0 +1,572 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="css-perlma">CSS_perlma</h2>
+<!-- source: 343535f5075627c6d616 -->
+<!-- timestamp: 2007-03-27 04:10:00 -->
+<p>/*</p>
+<h3 id="%E6%A6%82%E8%A6%81">概要</h3>
+<p>当テーマは、TADA Tadashi 氏の「ruby-lang.css: tDiary theme for ruby-lang.org.」をベースに、Yamamoto Dan 氏が  <a href="http://jp.rubyist.net/PerlMa/wiki.cgi">ぱるま</a>向けに改訂されたバージョンを、葉山が wifky 向けに改造したものです。著作権は、TADA氏、Yamamoto氏、両氏にありますが、苦情・問合せは葉山までお願いいたします。</p>
+<h3 id="%E4%BB%A5%E4%B8%8B%E5%8E%9F%E6%96%87">以下原文</h3>
+<p>.css: Hiki theme for Rubyist Magazine.</p>
+<p>ただただしさんの「ruby-lang.css: tDiary theme for ruby-lang.org.」をベースに作成しました。
+オリジナルテーマ作者のただただしさんに感謝します。</p>
+<p>You can redistribute it and/or modify it under the same term as Ruby.</p>
+<p>Copyright 2004 (C) by TADA Tadashi &lt;sho@spc.gr.jp&gt;
+Copyright 2004 (C) by Yamamoto Dan &lt;dan@dgames.jp&gt;</p>
+<h3 id="css-%E6%9C%AC%E4%BD%93">CSS 本体</h3>
+<ul>
+<li>/
+.centering,big{
+font-size:200%;
+}</li>
+</ul>
+<p>body {
+margin-top: 0px;
+margin-left: 0.4em;
+color: #000;
+background-color: #fff;
+}</p>
+<p>div.adminmenu {
+text-align: right;
+margin-top: 0.3em;
+padding-right: 0.5em;
+font-size: 10px;
+}</p>
+<p>div.adminmenu br { display: none; }</p>
+<p>span.adminmenu {
+color: #ffffff;
+border-style: solid;
+border-width: 0px 1px 1px 0px;
+padding: 1px;
+}</p>
+<p>.adminmenu a { 		color : #666666 ; text-decoration:none; }
+.adminmenu a:visited{ 	color : #666666 ; }
+.adminmenu a:hover { 	color : #000088 ; text-decoration:none; }</p>
+<p>h1 {
+/*	margin-top: 128px; <em>/
+margin-bottom: 0.4em;
+margin-right: 0em;
+margin-left: 0.4em;
+/</em>	font-size: 100%;*/
+text-align: right;
+color: #888;
+}</p>
+<p>div.day a {
+color: #0000ee;
+background-color: transparent;
+}</p>
+<p>div.day a:visited {
+color: #000095;
+background-color: transparent;
+}</p>
+<p>div.day a:hover {
+color: #ff6835;
+background-color: transparent;
+}</p>
+<p>div.day h3 a {		text-decoration:none; }
+div.day h4 a {		text-decoration:none; }</p>
+<p>div.referer, div.refererlist, div.day div.form {
+font-size: small;
+margin-left: 3em;
+border-style: solid;
+border-color: #a11;
+border-width: 1px;
+margin-bottom: 0.5em;
+padding: 0.5em;
+}</p>
+<p>div.day div.field {
+display: inline;
+margin-right: 1em;
+}</p>
+<p>img.icon {
+float: right;
+margin-left: 0.5em;
+border: none;
+}</p>
+<p>img.amazon {
+float: right;
+margin-left: 0.5em;
+border: none;
+}</p>
+<p>img.right {
+float: right;
+margin-left: 0.5em;
+border: none;
+}</p>
+<p>img.ext {
+border: none;
+}</p>
+<p>div.comment {
+font-size: x-small;
+}
+span.commentator {
+font-weight:bold;
+}</p>
+<p>/* main <em>/
+div.main {
+/</em>	background-image: url(perlish_logo.png); background-repeat: no-repeat; <em>/
+background-position: 0px 44px;
+margin-top: 0px;
+margin-left: 150px;
+margin-right: 0.6em;
+padding: 0.0em;
+padding-top: 0em;
+padding-left: 0em;
+/</em> max-width: 40em; */
+min-width: 480px;
+}</p>
+<p>div.day hr {
+width: 96%;
+color: #888;
+background-color: transparent;
+}</p>
+<p>div.day hr.sep {
+display: none;
+margin: 0px;
+}</p>
+<p>div.day h2 {
+margin-top: 0.8em;
+margin-bottom: 0.8em;
+font-size: 110%;
+padding-left: 0.6em;
+padding-top: 0.2em;
+padding-bottom: 0.2em;
+color: #ffffff;
+background-color: #000000;
+}</p>
+<p>div.day p img {
+margin: 0.2em;
+margin-right: 0.8em;
+margin-bottom: 0.8em;
+float : left;
+}</p>
+<p>div.day p em img {
+margin: 0.2em;
+margin-right: 0.8em;
+margin-bottom: 0.8em;
+float : none;
+}</p>
+<p>div.day p strong img {
+margin: 0px;
+padding: 0px;
+float : none;
+clear : both;
+}</p>
+<p>div.day dt img {
+margin: 0.6em;
+float : left;
+}</p>
+<p>div.day dd img {
+margin: 0.2em;
+margin-right: 0.8em;
+margin-left: 0.6em;
+margin-bottom: 0.6em;
+float : right;
+}</p>
+<p>div.day dl {
+clear : none;
+}</p>
+<p>div.day div.day,h2,h3,h4,h5,h6 hr {
+clear : both;
+}</p>
+<p>div.day h2 a:link, div.main h2 a:visited {
+color: #ffffff;
+background-color: transparent;
+text-decoration: none;
+}</p>
+<p>div.day h2 span.title {
+}</p>
+<p>div.day div.day {
+margin-right: 0em;
+font-size: 90%;
+}</p>
+<p>div.day div.section {
+margin-left: 1em;
+}</p>
+<p>div.day span.readmore {
+font-size: 80%;
+}</p>
+<p>div.day div.lm {
+margin-top: 0em;
+margin-bottom: 1em;
+margin-right: 1em;
+text-align: right;
+font-size: 75%;
+}</p>
+<p>span.lm {
+border-style: dashed;
+border-color: #336688;
+border-width: 1px 0px 0px 0px;
+}</p>
+<p>div.day h3 {
+font-size: 110%;
+border-color: #336688;
+border-width: 0px 0px 1px 0px;
+border-style: solid;
+}</p>
+<p>div.day h4 {
+margin-left: 0.6em;
+border-color: #336688;
+border-width: 0px 0px 1px 0px;
+border-style: dashed;
+font-size: 100%;
+}</p>
+<p>div.day h5,h6 {
+margin: 0.0em;
+padding: 0.4em 1em;
+font-size: 100%;
+}</p>
+<p>div.day p {
+margin-top: 0px;
+margin-bottom: 0.5em;
+margin-left: 1em;
+line-height: 1.5;
+}</p>
+<p>/*
+div.day div.body div.section p {
+text-indent: 1em;
+}</p>
+<ul>
+<li>/
+div.day li {
+line-height: 1.5;
+}</li>
+</ul>
+<p>div.day ul, div.main dl {
+margin-top: 0.2em;
+margin-left: 3em;
+padding-left: 0em;
+}</p>
+<p>div.day dt {
+margin-top: 0.5em;
+font-weight: bold;
+}</p>
+<p>div.day dd {
+margin-left: 2em;
+line-height: 140%;
+}</p>
+<p>div.day pre {
+border-style: solid;
+border-width: 1px;
+border-color: #888;
+margin-left: 2em;
+padding: 4px;
+clear : both;
+}</p>
+<p>div.day blockquote {
+/*	font-style: italic;*/
+border-style: solid;
+border-width: 1px;
+color: #333333;
+border-color: #888888;
+background-color: #f0f0f0;
+padding: 8px;
+padding-top: 8px;
+padding-bottom: 0px;
+clear : both;
+}</p>
+<p>div.day table {
+margin: 1em;
+border-collapse: collapse;
+}</p>
+<p>div.day td {
+padding: 2px;
+padding-left: 0.6em;
+padding-right: 0.6em;
+border: thin solid #888;
+}</p>
+<p>div.form {
+clear: right;
+}</p>
+<p>span.corres {
+font-size: 80%;
+font-weight: lighter;
+}</p>
+<p>div.day span.footnote a {
+/*	vertical-align: super;*/
+font-size: x-small;
+text-decoration: none;
+}</p>
+<p>div.day p.footnote {
+font-size: 80%;
+}</p>
+<p>div.day p.footnote a {
+text-decoration: none;
+}</p>
+<p>/* sidebar <em>/
+div.sidebar {
+background-color: #336688;
+/</em>	background-image: url(perlish_sidebar.png); background-repeat: no-repeat; <em>/
+position: absolute;
+top: 0em;
+left: 0px;
+width: 150px;
+/</em>	padding-top: 164px; */
+padding-bottom: 5em;
+color: #fee;
+word-break: break-all;
+}</p>
+<p>div.sidebar h4 {
+font-size: small;
+padding-right: 8px;
+margin-bottom: 0.2em;
+margin-top: 1em;
+margin-left: 6px;
+}</p>
+<p>div.sidebar h5 {
+font-size: small;
+padding-right: 8px;
+margin-bottom: 0.2em;
+margin-top: 1em;
+margin-left: 6px;
+}</p>
+<p>div.sidebar div.menu {
+font-size: small;
+font-weight: bold;
+padding-left: 4px;
+}</p>
+<p>div.sidebar ul {
+margin-top: 0em;
+margin-left: 0em;
+padding-left: 10px;
+padding-right: 8px;
+}</p>
+<p>div.sidebar li{
+font-size: x-small;
+list-style-type: none;
+margin: 6px 0px;
+line-height: 100%;
+}</p>
+<p>div.sidebar dt,div.sidebar dd{
+line-height: 100%;
+font-size: x-small;
+}</p>
+<p>div.sidebar hr {
+color: #fff;
+background-color: transparent;
+width: 80%;
+margin-bottom: 1em;
+}</p>
+<p>div.sidebar p {
+margin: 0px;
+padding: 0px;
+font-size: x-small;
+}</p>
+<p>div.sidebar form {
+margin-top: 0em;
+margin-left: 0.5em;
+margin-right: 4px;
+padding-right: 8px;
+font-size: x-small;
+line-height: 110%;
+}</p>
+<p>div.sidebar a {		color: #ffffff; background-color: transparent; text-decoration: none; }
+div.sidebar a:visited {	color: #ffffff; background-color: transparent; text-decoration: none; }
+div.sidebar a:hover {	color: #ffffff; background-color: transparent; text-decoration: none; }</p>
+<p>div.sidebar img {
+margin-left: 8px;
+border-style: none;
+}</p>
+<p>div.sidebar img.rubynokai {
+margin-left: 8px;
+border-style: none;
+}</p>
+<p>div.sidebar img.rubima_logo {
+position: absolute;
+top: 49px;
+left: 0px;
+margin-left: 0px;
+border-style: none;
+}</p>
+<p>/* rightbar */</p>
+<p>div.footer {
+font-size: 90%;
+text-decoration: none;
+text-align: right;
+margin-right: 1em;
+margin-bottom: 1em;
+padding-top: 36px;
+clear: both;
+}</p>
+<p>/*
+for printer</p>
+<ul>
+<li>
+<p>/
+@media print {
+div.adminmenu { display: none; }
+/*
+div.main {
+margin-left: 1em;
+margin-right: 1em;
+}</p>
+</li>
+<li>
+<p>/
+div.main {
+margin-left: 0.6em;
+max-width: 100%;
+min-width: 100%;
+}
+div.main h2 {
+color: #000;
+background-color: #fff;</p>
+<pre><code>  font-size: 150%;
+  text-align: left;
+  padding: 0.2em;
+  margin: 0.5em 0;
+  border-left: 15px solid #336688;
+  border-bottom: 2px solid #336688;
+</code></pre>
+<p>}
+div.sidebar { display: none; }
+}</p>
+</li>
+</ul>
+<p>/* for attach_html */
+.html_linenumber {
+color : #aaa;
+}
+.html_webtemplate {
+color : #00a;
+}
+.html_erb {
+color : #339933;
+}
+.html_tag {
+color : #a50;
+}
+.html_tag_block {
+color : #a00;
+}
+.html_comment {
+color : #0a0;
+}</p>
+<p>/* hide sanchor <em>/
+div.day span.sanchor {
+/</em>	display: none;*/
+}</p>
+<p>/* for Perlish */
+.section h1 a:hover { color : #ff6835; }
+.section h2 a { color : #FFF;  }
+.section h2 a:hover { color : #FFF; }
+.section h3 a { color : #000; text-decoration:none; }
+.section h3 a:link { color : #000; text-decoration:none; }
+.section h3 a:visited { color : #000; text-decoration:none; }
+.section h3 a:hover { color : #000; }
+.section h4 a { color : #000; text-decoration:none; }
+.section h4 a:link { color : #000; text-decoration:none; }
+.section h4 a:visited { color : #000; text-decoration:none; }
+.section h4 a:hover { color : #000; }</p>
+<p>.section h3 a.wikipage { color : #00F;  }
+.section h3 a.wikipage:visited { color : #50A; }
+.section h3 a.wikipage:hover { color : #F80;  text-decoration:none; }</p>
+<p>div.day h2 {
+color: #ffffff;
+background-color: #336688;
+}</p>
+<p>div.sidebar a:hover {
+color: #ff6835;
+}</p>
+<p>th {
+white-space: nowrap;
+border: thin solid #888;
+}</p>
+<p>h2 #p0 {
+font-size: 150%;
+}</p>
+<p>h3 sup.fn a:link { color: #00f; }
+h3 sup.fn a:visited { color: #50f; }
+h4 sup.fn a:link { color: #00f; }
+h4 sup.fn a:visited { color: #50f; }</p>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

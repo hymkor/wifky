@@ -1,0 +1,5 @@
+Tools の
+
+* forbid any one but administrator creating a new page. 
+
+にチェックを入れてください。

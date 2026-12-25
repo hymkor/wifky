@@ -1,0 +1,782 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="css-mixi">CSS_mixi</h2>
+<!-- source: 343535f5d6968796 -->
+<!-- timestamp: 2006-06-04 16:08:00 -->
+<p>/*</p>
+<h3 id="%E6%A6%82%E8%A6%81">概要</h3>
+<p>本テーマは、KOSAKA Takashi 氏が、tDiary 向けに公開している、テーマ「Mixi」を、
+TADA Tadashi 氏の共通スタイルシートとマージさせ、
+葉山が wifky 向けに修正したものです。
+著作権は KOSAKA氏、TADA氏、両氏にありますが、
+苦情・問合せは葉山までお願いいたします。。</p>
+<p>なお、利用の際は、当ページ添付の画像ファイルを、いっしょに 利用サイトの CSS ページへ添付する必要があります。また、その CSS ページ名は CSS_mixi にしておく必要があります。</p>
+<p>画像9点を、それぞれ CGI 出力させる都合、サーバにそれなりに負荷がかかる点、認識した上でご利用ください。</p>
+<h3 id="mixi-%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E">Mixi のテーマ</h3>
+<table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Mixi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Revision</td>
+<td>$Revision: 1.1 $</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>kosaka</td>
+</tr>
+<tr>
+<td>Access</td>
+<td><a href="mailto:kosaka@tnat.net">kosaka@tnat.net</a></td>
+</tr>
+<tr>
+<td>License</td>
+<td>GPL</td>
+</tr>
+<tr>
+<td>Comment</td>
+<td>mixi</td>
+</tr>
+</tbody>
+</table>
+<p>Copyright 2005 (C) by KOSAKA Takashi &lt;kosaka@tnat.net&gt;
+validated by W3C.</p>
+<h3 id="shared-style-sheet-for-tdiary">shared style sheet for tDiary.</h3>
+<p>Copyright (C) 2001-2005, TADA Tadashi &lt;sho@spc.gr.jp&gt;
+You can redistribute it and/or modify it under GPL2.</p>
+<h3 id="css%E6%9C%AC%E4%BD%93">CSS本体</h3>
+<p>8&lt; */</p>
+<p>/*
+nyear</p>
+<ul>
+<li>/
+h2 span.nyear {
+font-size: small;
+}</li>
+</ul>
+<p>/*
+calendar2 plugin</p>
+<ul>
+<li>/
+table.calendar {
+font-size: 90%;
+line-height: 1.1em;
+}
+table.calendar td {
+margin: 0px;
+text-align: right;
+padding: 0px;
+}
+table.calendar td.calendar-prev-month, table.calendar td.calendar-current-month, table.calendar td.calendar-next-month {
+text-align: center;
+}</li>
+</ul>
+<p>/*
+footnote plugin</p>
+<ul>
+<li>/
+div.body span.footnote {
+vertical-align: super;
+font-size: 70%;
+}
+div.footnote {
+font-size: small;
+}
+p.footnote {
+margin: 0.5em;
+padding: 0em;
+}</li>
+</ul>
+<p>/*
+quoted source</p>
+<ul>
+<li>/
+p.source{
+margin-right: 1.5em;
+text-align: right;
+font-size:90%;
+font-style: italic;
+}</li>
+</ul>
+<p>/*
+amazon plugin</p>
+<ul>
+<li>/
+img.left {
+float: left;
+margin: 0.5em;
+}</li>
+</ul>
+<p>img.right {
+float: right;
+margin: 0.5em;
+}</p>
+<p>div.section, div.comment {
+clear: both;
+}</p>
+<p>/*
+image plugin</p>
+<ul>
+<li>/
+img.photo {
+float: right;
+margin: 0.5em;
+}</li>
+</ul>
+<p>/*
+calendar3 plugin</p>
+<ul>
+<li>/
+.calendar-popup {
+display: none;
+text-align: left;
+position: absolute;
+padding: 0 1ex 0 1ex;
+background-color: #fff;
+color: #000;
+border-style: solid;
+border-width: 1px;
+}</li>
+</ul>
+<p>.calendar-sunday {
+color: #f00;
+}</p>
+<p>.calendar-saturday {
+color: #00f;
+}</p>
+<p>.calendar-weekday {
+color: #000;
+}</p>
+<p>.calendar-normal {
+}</p>
+<p>.calendar-day {
+}</p>
+<p>.calendar-todo {
+border-style: solid;
+border-color: #f00;
+border-width: 1px;
+}</p>
+<p>/*
+highlight plugin</p>
+<ul>
+<li>/
+.highlight {
+color: #000;
+background: #ffff66;
+}</li>
+</ul>
+<p>/*
+calendar2 plugin</p>
+<ul>
+<li>/
+td.calendar-day img {
+width: 25px;
+height: 25px;
+border: 0;
+}</li>
+</ul>
+<p>/*
+sidebar lists</p>
+<ul>
+<li>/
+/* disable for wifky
+div.sidebar h3 {
+font-size: medium;
+margin-top: 0.5em;
+margin-bottom: 0.1em;
+}</li>
+</ul>
+<p>div.sidebar ul {
+margin-top: 0.1em;
+margin-bottom: 0.5em;
+margin-left: 1.5em;
+padding-left: 0em;
+}
+div.sidebar ol {
+margin-top: 0.1em;
+margin-bottom: 0.5em;
+margin-left: 2em;
+padding-left: 0em;
+}
+div.sidebar ul ul, div.sidebar ol ul {
+margin-left: 1em;
+}</p>
+<p>ul.recent-list-item {
+list-style-type: none;
+}</p>
+<ul>
+<li>/</li>
+</ul>
+<p>/*
+category_to_tag plugin</p>
+<ul>
+<li>/
+div.day div.tags {
+font-size: 80%;
+text-align: right;
+}</li>
+</ul>
+<p>/*
+recent_list plugin (obsolute)</p>
+<ul>
+<li>/
+p.recentitem {
+font-size: 90%;
+margin-top: 0px;
+margin-bottom: 0px;
+}</li>
+</ul>
+<p>div.recentsubtitles {
+font-size: 90%;
+margin-top: 0px;
+margin-bottom: 1em;
+margin-left: 1em;
+}</p>
+<p>/*
+Title: Mixi
+Revision: $Revision: 1.1 $
+Author: kosaka
+Access: <a href="mailto:kosaka@tnat.net">kosaka@tnat.net</a>
+License: GPL
+Comment: mixi</p>
+<p>Copyright 2005 (C) by KOSAKA Takashi &lt;kosaka@tnat.net&gt;
+validated by W3C.</p>
+<ul>
+<li>/</li>
+</ul>
+<p>body {
+font-family:Verdana,Geneva,Arial,Sans-serif;
+background:#fff;
+color:#333;
+margin-bottom:0;
+width:780px;
+}</p>
+<p>hr.sep {
+display:none;
+}</p>
+<p>/* ----- Link ----- */
+a:link,a:visited {
+color:#258FB8;
+text-decoration: none;
+}</p>
+<p>a:hover {
+color:#960;
+background-color:#FFF4E0;
+}</p>
+<p>/* ----- Side Bar ----- */
+div.main {
+margin-left: 160px;
+}</p>
+<p>div.sidebar {
+position: absolute;
+top : 80px;
+left: 10px;
+width:151px;
+}</p>
+<p>input.bt {
+color:#605048;
+background-color:#FFF4E0;
+border:solid 1px;
+border-color: #ddd #333 #333 #ddd;
+}</p>
+<p>div.sidebar form{
+border:solid #F8A448;
+border-width:0 1px 1px 1px;
+margin:0;
+padding:2px 3px 2px 10px;
+font-size:80%;
+}</p>
+<p>div.sidebar ul{
+margin-top:2px;
+}
+div.sidebar p{
+color:#f8a448;
+border:solid #F8A448;
+border-width:0 1px 1px 1px;
+margin:0;
+padding:2px 3px 2px 20px;
+background:#fff url(wifky.pl?p=CSS_mixi;f=pt_or.gif) no-repeat left;
+font-size:80%;
+}</p>
+<p>div.linkshare {
+border:solid #F8A448;
+border-width:0 1px 1px 1px;
+margin:0;
+text-align:center;
+padding-top:5px;
+}</p>
+<p>/* ----- H1,H2,H3 ----- */
+h1 {
+color:#5D5045;
+font-size:130%;
+background:#fff url(wifky.pl?p=CSS_mixi;f=dotline720.gif) repeat-x bottom;
+margin-bottom:0;
+padding-bottom:5px;
+}</p>
+<p>h2 {
+background:#fff url(wifky.pl?p=CSS_mixi;f=title.gif) repeat-x top;
+border-left  :solid #F8A448 8px;
+border-right :solid #F8A448 8px;
+font-size:80%;
+padding:10px 0 4px 7px;
+margin:0;
+}</p>
+<p>h3 {
+border:solid #F8A448;
+border-width: 1px 0 1px 0;
+color:#605048;
+font-size:100%;
+margin:0 0 0.5em 0;
+background-color:#FFF4E0;
+padding:2px 0 2px 7px;
+font-weight:normal;
+}</p>
+<p>h4 {
+background:#fff url(wifky.pl?p=CSS_mixi;f=h4.gif) no-repeat left;
+color:#fff;
+font-size:80%;
+margin-bottom:0;
+margin-top:10px;
+padding-left:5px;
+}</p>
+<p>/* ----- weather ----- */</p>
+<p>div.weather , div.body-enter{
+font-size:80%;
+text-align:right;
+background:#fff url(wifky.pl?p=CSS_mixi;f=calendar.gif);
+border:solid #F8A448;
+border-width: 0 0 0 1px;
+padding:1px 5px 1px 0;
+margin:0 0 0 80px;
+}</p>
+<p>span.nyear {
+font-size:80%;
+font-weight:normal;
+}</p>
+<p>/* ----- AdminMenu ----- */</p>
+<p>div.adminmenu {
+border:solid #6D9CB1;
+border-width: 2px 8px 2px 8px;
+font-size:80%;
+padding:0 5px 0 15px;
+margin:10px 0 0 0;
+background:#fff url(wifky.pl?p=CSS_mixi;f=menu.gif) repeat-x;
+text-align:right;
+}</p>
+<p>div.adminmenu p{
+margin:2px 0 2px 0;
+}</p>
+<p>span.adminmenu {
+border:solid #5F9FB4;
+border-width: 0px 0px 0px 1px;
+padding:0 0 0 5px;
+}</p>
+<p>span.adminmenu a:link,span.adminmenu a:visited{
+color:#3D3D3D;
+}</p>
+<p>span.date a:link,span.date a:visited{
+color:#605048;
+}</p>
+<p>span.title {
+color:#605048;
+}</p>
+<p>div.day span.sanchor{
+font-size:80%;
+color:#605048;
+}</p>
+<p>/* ----- Diary Text ----- */
+div.day {
+margin:0.5em 0 1em 0;
+}</p>
+<p>div.body {
+border-top   :solid #F8A448 1px;
+border-left  :solid #F8A448 8px;
+border-right :solid #F8A448 8px;
+border-bottom:solid #F8A448 8px;
+font-size:100%;
+background-color:#FFD8B0;
+margin-bottom:4px;
+padding-left:10px;
+}</p>
+<p>div.section {
+margin:0 0 0 80px;
+background-color:#FFF;
+border-left:solid #F8A448 1px;
+border-bottom:solid #FFF 1px;
+}</p>
+<p>div.section p {
+line-height: 1.7em;
+margin:0 1.5em 0 1.5em;
+padding-bottom:1em;
+font-size:100%;
+}</p>
+<p>div.section ul{
+margin-top:0;
+margin-left:4em;
+line-height:1.5em;
+font-size:100%;
+}</p>
+<p>/* ----- Comment ----- */
+div.caption {
+background:#fff url(wifky.pl?p=CSS_mixi;f=menu2.gif) repeat-x top;
+font-size:80%;
+border-left :solid #DFB479 8px;
+border-right:solid #DFB479 8px;
+margin:0;
+padding:10px 0 3px 10px;
+}</p>
+<p>div.commentshort {
+background-color:#F2DDB7;
+border-left :solid #DFB479 8px;
+border-right:solid #DFB479 8px;
+margin:0;
+}</p>
+<p>div.commentshort p {
+margin: 0 0 0 90px;
+padding:3px 1em 3px 8px;
+border:solid #DFB479;
+border-width:1px 0 0 1px;
+line-height: 1.3em;
+background-color:#fff;
+font-size:80%;
+}</p>
+<p>div.commentbody {
+border-left :solid #DFB479 8px;
+border-right:solid #DFB479 8px;
+background-color:#F2DDB7;
+line-height: 1.5em;
+font-size:80%;
+padding-left:1em;
+margin:0;
+}</p>
+<p>div.commentator {
+margin: 0 0 0 75px;
+padding:0 0 0 1em;
+border-left :solid #DFB479 1px;
+border-bottom:solid #DFB479 1px;
+font-size:80%;
+line-height:1.5em;
+background-color:#FFF4E0;
+}</p>
+<p>form.comment {
+font-size:80%;
+margin:0;
+}</p>
+<p>div.commentbody p{
+margin: 0 0 0 75px;
+padding:0.5em 1em 1em 1em;
+border-left  :solid #DFB479 1px;
+border-bottom:solid #DFB479 1px;
+line-height: 1.5em;
+background-color:#fff;
+}</p>
+<p>/* ----- TrackBack ----- */</p>
+<p>div.trackbackbody{
+padding:0;
+}</p>
+<p>div.trackback{
+margin: 0;
+padding:0.5em 0 0 1em;
+border-left :solid #DFB479 1px;
+border-bottom:solid #DFB479 0px;
+font-size:80%;
+line-height:1.5em;
+background-color:#fff;
+}</p>
+<p>div.trackbackbody p{
+margin:0;
+padding:0 1em 1em 1em;
+line-height: 1.5em;
+background-color:#fff;
+}</p>
+<p>/* ----- Form ----- */</p>
+<p>div.form {
+border-left :solid #DFB479 8px;
+border-right:solid #DFB479 8px;
+background:#fff url(wifky.pl?p=CSS_mixi;f=calendar.gif);
+margin:0;
+}</p>
+<p>div.form form{
+padding:1em;
+}</p>
+<p>div.form div.caption{
+background:#fff url(wifky.pl?p=CSS_mixi;f=menu3.gif);
+border-top:solid #DFB479 0px;
+border-left :solid #DFB479 0px;
+border-right:solid #DFB479 0px;
+padding:3px 0 3px 10px;
+}</p>
+<p>div.refererlist div.caption{
+background:#fff url(wifky.pl?p=CSS_mixi;f=menu3.gif);
+border-top :solid #DFB479 0px;
+padding:3px 0 3px 10px;
+}</p>
+<p>/* ----- Referer ----- */
+div.referer {
+border-top:solid #DFB479 1px;
+border-left :solid #DFB479 8px;
+border-right:solid #DFB479 8px;
+border-bottom:solid #DFB479 8px;
+background:#fff url(wifky.pl?p=CSS_mixi;f=calendar.gif);
+font-size:80%;
+text-align:right;
+padding:3px 10px 3px 5px;
+margin:0;
+}</p>
+<p>div.refererlist {
+font-size:80%;
+padding-bottom:1em;
+margin:0;
+}</p>
+<p>div.refererlist ul{
+border-left :solid #DFB479 8px;
+border-right:solid #DFB479 8px;
+border-bottom:solid #DFB479 8px;
+background-color:#fff;
+margin:0;
+padding:0.5em 0 1em 0;
+}</p>
+<p>div.refererlist li{
+margin-left:3em;
+}</p>
+<p>/* ----- PRE,BLOCKQUOTE ----- */
+div.section pre,div.section blockquote {
+line-height:1.7em;
+padding:5px;
+margin:1em 2.5em 1em 2.5em;
+background-color:#FFF4E0;
+font-size:80%;
+}</p>
+<p>div.section blockquote p {
+margin:0.5em;
+}</p>
+<p>/* ----- IMG ----- */
+img {
+border-width:0;
+}</p>
+<p>img.right {
+margin:0 0 5px 5px;
+float:right;
+}</p>
+<p>img.bk1{
+margin-right:10px;
+}</p>
+<p>img.amazon {
+margin:15px 10px 5px 5px;
+float:right;
+}</p>
+<p>img.category {
+vertical-align: text-bottom;
+}</p>
+<p>div.section img {
+margin-left:5px;
+}</p>
+<p>div.sidebar p img {
+margin:2px 0 2px 0;
+line-height:1em;
+}</p>
+<p>/* ----- blogmap ----- */
+span.blogmap {
+font-weight:normal;
+font-size:80%;
+margin-left:0.4em;
+}</p>
+<p>/* ----- Footnote ----- */
+div.footnote {
+border-top:solid #F8A448 1px;
+font-size:80%;
+margin:0;
+padding:1em 0 1em 100px;
+}</p>
+<p>p.footnote {
+margin:0;
+}</p>
+<p>span.footnote {
+font-size: 80%;
+margin : 0 2px 0 1px;
+vertical-align: super;
+}</p>
+<p>/* ----- Footer ----- */
+div.footer {
+text-align:right;
+margin-top:0;
+background:#fff url(wifky.pl?p=CSS_mixi;f=title2.gif);
+padding:5px;
+font-size:80%;
+}</p>
+<p>/* ----- Wiki Style ----- */
+em {
+font-style:normal;
+font-weight:bold;
+}</p>
+<p>/* ----- Bk1 ----- */
+span.bk1 {
+line-height:1.4em;
+text-indent:0;
+font-size:80%;
+}</p>
+<p>div.calendar{
+margin:0 0 1em 0;
+text-align:right;
+font-size:80%;
+}</p>
+<p>.highlight {
+color:#000;
+background-color:#D6DEFE;
+font-size:80%;
+}</p>
+<p>img.link {
+margin-bottom:1.1em;
+}</p>
+<p>div.sidebar img {
+margin-bottom:0.5em;
+}</p>
+<p>div.day table {
+border:0;
+margin:0.5em 0 0.5em 2em;
+font-size:80%;
+}</p>
+<p>tr,td {
+border:1px;
+padding:3px 20px 3px 5px;
+}</p>
+<p>span.bbsdate span.bbsname{
+font-size:80%;
+}</p>
+<p>/* ----- Calendar2 ----- */
+div.calendar2 {
+border:solid #FEC977 5px;
+padding:3px 0 3px 0;
+margin-top:6px;
+text-align:center;
+}</p>
+<p>table.calendar {
+text-align:left;
+font-size:80%;
+}</p>
+<p>table.calendar tr{
+margin:0;
+}</p>
+<p>table.calendar td.calendar-day {
+margin:0;
+text-align:center;
+border: solid #F8A448;
+border-width:0 1px 1px 0;
+}</p>
+<p>table.calendar td.calendar-sunday,table.calendar td.calendar-weekday,table.calendar td.calendar-saturday{
+background-color:#FFF4E0;
+border: solid #F8A448;
+border-width:0 1px 1px 0;
+}</p>
+<p>table.calendar td.calendar-prev-month,table.calendar td.calendar-current-month,table.calendar td.calendar-next-month{
+background:#fff url(wifky.pl?p=CSS_mixi;f=calendar.gif);
+font-weight:bold;
+color:#605048;
+font-weight:normal;
+}</p>
+<p>span.commentdate {
+font-size:80%;
+margin-right:8px;
+}</p>
+<p>span.inputtime {
+color:#296dc6;
+font-weight:normal;
+font-size:80%;
+margin-bottom:0;
+margin-left:1em;
+}</p>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

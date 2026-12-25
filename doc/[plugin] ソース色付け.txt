@@ -1,0 +1,21 @@
+Google Code Prettify を使ってソースの色付けをするプラグインです。
+利用には
+
+* http://code.google.com/p/google-code-prettify/{
+   google-code-prettify - Google Code}
+
+より、JavaScript と CSS をダウンロードし、それらを含む「src」ディレクトリを
+wifky.pl と同列に配置の上、当プラグインをインストールしてください。
+
+!!! ダウンロード
+
+* <<{prettify-0.1.zip}
+
+!!! 関係リンク
+
+* http://www.moongift.jp/2009/01/google_code_prettify/{MOONGIFT: &#187; ソースコードの色づけを行う「Google Code Prettify」:オープンソースを毎日紹介}
+
+
+
+
+

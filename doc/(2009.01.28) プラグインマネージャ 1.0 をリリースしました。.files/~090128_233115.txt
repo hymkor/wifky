@@ -1,0 +1,20 @@
+* http://sourceforge.jp/projects/wifky/releases/37322{pluginmgr (1.0)}
+
+プラグインを保持するディレクトリ(plugins)がシンボリックリンクでも、
+問題なく機能するようにしました。
+これにより、シンボリックリンクが使える環境で、
+複数 wifky サイトのプラグインを一元管理することができるようになります。
+
+たとえば、index1.cgi と index2.cgi という wifky を立ち上げている場合
+
+8<
+$ cd index2.dat
+$ rm -rf plugins
+$ ln -s ../index1.dat/plugins .
+>8
+
+とすれば、index1.cgi と index2.cgi のプラグインは共有化されます。
+
+* index1.cgi でプラグインを追加/削除すると、index2.cgi でも追加/削除される。
+* 有効・無効の設定については独立管理となる
+  ((br))(有効・無効を記憶する設定ファイルは独立しているから)

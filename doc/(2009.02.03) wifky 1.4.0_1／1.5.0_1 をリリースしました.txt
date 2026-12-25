@@ -1,0 +1,25 @@
+!!! 修正内容
+
+wifky の初期バージョンより存在していた、『Internet Explorer で日本語ファイル名のファイルをダウンロードしようとすると、デフォルトで設定されているファイル名が化ける』という問題を修正しました。
+
+!!! ダウンロード
+
+:安定版
+::http://sourceforge.jp/projects/wifky/releases/37450{wifky (1.4.0_1)}
+:開発版
+::http://sourceforge.jp/projects/wifky/releases/37449{wifky_dev (1.5.0_1)}
+
+!!! 例外
+
+以下の条件では相変わらず化けているようです。
+
+* Internet Explorer での「画像を名前を付けて保存(S)」による保存
+** リンクを辿っての保存の場合は大丈夫
+* UTF-8 運用の w3m
+** EUC-JP の時は大丈夫
+* Firefox/Opera/Internet Explorer/w3m 「以外の」ブラウザ
+** これら以外は動作未確認
+** Chrome は、大丈夫かもしれない
+** Safari 3 は、おそらくだめ
+
+以上、よろしくお願い致します。

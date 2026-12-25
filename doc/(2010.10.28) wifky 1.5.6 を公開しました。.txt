@@ -1,0 +1,20 @@
+!!! ダウンロード
+
+* http://sourceforge.jp/projects/wifky/releases/49545
+
+!!! 変更点
+
+今回は細かい箇所の修正のみです。
+
+* '''メニューバーの FrontPage 下に CSS を追加'''
+* 目次ページのボタンに div.indexaction のスタイルをつけた
+* 目次自体に ul.pageindex のスタイルを付けた
+* '''目次メニューで凍結・解凍できるようにした。'''
+* 目次メニューのボタンを水平にした。
+* function $(id){return document.getElementById(id)} を組み込み
+* 削除していた print_footer を復活 (deprecated だったが、にっきプラグインで呼び-出していた(a=today) )
+
+
+
+
+

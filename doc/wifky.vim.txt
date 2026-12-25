@@ -1,0 +1,18 @@
+vim で wifky のテキストを編集する時に、
+シンタックスハイライトさせるための方法をご説明します
+
+<<((#)). 以下を ~/.vim/syntax/>>{wifky.vim} として保存してください>>
+
+((ref_text wifky.vim))
+
+<<((#)). ~/.vimrc に以下の文を追加してください>>
+
+8<
+syntax enable
+filetype on
+au! BufRead,BufNewFile w3mtmp* setfiletype wifky
+>8
+
+w3mtmp* のところは、ファイル名のパターンです。
+w3m 経由で vim を起動させた場合、常に wifky モードと認識するように設定しています。
+他のパターンがある場合は w3mtmp* の箇所を変更してください。

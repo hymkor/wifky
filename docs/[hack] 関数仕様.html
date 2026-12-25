@@ -1,0 +1,589 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="hack-%E9%96%A2%E6%95%B0%E4%BB%95%E6%A7%98">[hack] 関数仕様</h2>
+<!-- source: b5861636b6d5024b8dfb4fbb5cdcdc -->
+<!-- timestamp: 2008-04-30 01:41:00 -->
+<p>(執筆中)</p>
+<h3 id="%E5%87%BA%E5%8A%9B">出力</h3>
+<h4 id="putss1s2%E2%80%A6"><code>\&amp;::puts($s1,$s2…)</code></h4>
+<table>
+<thead>
+<tr>
+<th>$s1,$s2…</th>
+<th>(in) 出力文字列</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>戻り値</td>
+<td>なし</td>
+</tr>
+</tbody>
+</table>
+<p>文字列へブラウザへ出力する。
+print と等価だが、内容はバッファリングされ、<code>\&amp;::flush</code> 呼び出しで、確定。
+die 文呼び出しで、ロールバックされる。</p>
+<h4 id="putencfmts1s2%E2%80%A6"><code>\&amp;::putenc($fmt,$s1,$s2…)</code></h4>
+<table>
+<thead>
+<tr>
+<th>$fmt</th>
+<th>(in) フォーマット文字列(サニタイズされない)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$s1,$s2…</td>
+<td>(in) パラメータ(サニタイズされる)</td>
+</tr>
+<tr>
+<td>戻り値</td>
+<td>なし</td>
+</tr>
+</tbody>
+</table>
+<p><code>\&amp;puts</code> の printf 版。ただし、s1,s2 はサニタイズされる。</p>
+<h4 id="flush"><code>\&amp;::flush()</code></h4>
+<table>
+<thead>
+<tr>
+<th>戻り値</th>
+<th>なし</th>
+</tr>
+</thead>
+</table>
+<p><code>\&amp;::puts</code> で出力された内容を実際に出力する。</p>
+<h3 id="%E5%85%A5%E5%8A%9B">入力</h3>
+<h4 id="read-form-form-"><code>\&amp;::read_form( \%form )</code></h4>
+<table>
+<thead>
+<tr>
+<th>%form</th>
+<th>(out) フォーム情報を格納する先</th>
+</tr>
+</thead>
+</table>
+<p>フォーム情報をハッシュ形式で読み取る関数。
+GET/POST を問わない。
+また、ファイルアップロードもサポートする。</p>
+<h4 id="read-multimedia-query-string-cutter--form-"><code>\&amp;::read_multimedia( $query_string, $cutter , \%form )</code></h4>
+<table>
+<thead>
+<tr>
+<th>$query_string</th>
+<th>(in) アップされたデータ全体</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$cutter</td>
+<td>(in) 各要素を分割する文字列</td>
+</tr>
+<tr>
+<td>%form</td>
+<td>(out) 分割後のフォーム情報の代入先ハッシュ。</td>
+</tr>
+</tbody>
+</table>
+<p>ファイルアップロードされた時に、&amp;read_form から読み出される下請関数。</p>
+<h3 id="%E5%A4%89%E6%8F%9B%E7%B3%BB%E9%96%A2%E6%95%B0">変換系関数</h3>
+<h4 id="encsrc"><code>\&amp;::enc($src)</code></h4>
+<table>
+<thead>
+<tr>
+<th>$src</th>
+<th>(in) サニタイズ前文字列</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>戻り値</td>
+<td>サニタイズ後文字列</td>
+</tr>
+</tbody>
+</table>
+<p>&lt;→&amp;lt; , &gt;→&amp;gt; などの変換を行う。</p>
+<h4 id="dencsrc"><code>\&amp;::denc($src)</code></h4>
+<table>
+<thead>
+<tr>
+<th>$src</th>
+<th>(in) サニタイズ後文字列</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>戻り値</td>
+<td>サニタイズ前の文字列</td>
+</tr>
+</tbody>
+</table>
+<p><code>\&amp;::enc</code> の逆変換を行う。</p>
+<h4 id="yensrc"><code>\&amp;::yen($src)</code></h4>
+<table>
+<thead>
+<tr>
+<th>$src</th>
+<th>(in) ^ エスケープ前文字列</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>戻り値</td>
+<td>^ エスケープ後文字列</td>
+</tr>
+</tbody>
+</table>
+<p>下記の変換を行う</p>
+<ul>
+<li>^ → ^y</li>
+<li>TAB文字 → ^t</li>
+<li>改行文字(LF) → ^n</li>
+<li>復帰文字(CR) → ^r</li>
+</ul>
+<h4 id="deyensrc"><code>\&amp;:deyen($src)</code></h4>
+<table>
+<thead>
+<tr>
+<th>$src</th>
+<th>(in) ^ エスケープ前文字列</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>戻り値</td>
+<td>^ エスケープ後文字列</td>
+</tr>
+</tbody>
+</table>
+<p>下記の変換を行う</p>
+<ul>
+<li>^y → ^</li>
+<li>^t → TAB文字</li>
+<li>^n → 改行文字(LF)</li>
+<li>^r → 復帰文字(CR)</li>
+</ul>
+<h4 id="title2fname-page-attachment-"><code>\&amp;::title2fname( $page [,$attachment] )</code></h4>
+<table>
+<thead>
+<tr>
+<th>$page</th>
+<th>ページ名</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$attachment</td>
+<td>添付ファイル名</td>
+</tr>
+<tr>
+<td>戻り値</td>
+<td>物理ファイル名</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>引数が一つの時はページ本文のファイル名を返す。</li>
+<li>引数二つの時は、添付ファイルの保存ファイル名を返す。</li>
+</ul>
+<h4 id="fname2title-filename-"><code>\&amp;::fname2title( $filename )</code></h4>
+<table>
+<thead>
+<tr>
+<th>$filename</th>
+<th>ファイル名</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>戻り値</td>
+<td>ページ名</td>
+</tr>
+</tbody>
+</table>
+<p>ファイル名からページ名を得る。
+添付ファイルの場合は、ファイル名を __ で分割して、左パート ⇒ ページ名 、右パート ⇒ 添付ファイル名、と個別に出す。</p>
+<h4 id="percentsrc"><code>\&amp;::percent($src)</code></h4>
+<table>
+<thead>
+<tr>
+<th>$src</th>
+<th>元文字列</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>戻り値</td>
+<td>％エンコード化文字列</td>
+</tr>
+</tbody>
+</table>
+<p>文字列を、URL で使える形式(%nn)にコンバートする。</p>
+<h4 id="title2urltitle"><code>\&amp;::title2url($title)</code></h4>
+<table>
+<thead>
+<tr>
+<th>$title</th>
+<th>ページ名</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>戻り値</td>
+<td>URL文字列</td>
+</tr>
+</tbody>
+</table>
+<p>ページ名から「<code>wifky.pl?p=…</code>」型式の URL を生成する</p>
+<h3 id="%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E7%B3%BB%E9%96%A2%E6%95%B0">ファイルアクセス系関数</h3>
+<h4 id="read-object-title-attachment-"><code>\&amp;::read_object( $title [,$attachment] )</code></h4>
+<table>
+<thead>
+<tr>
+<th>$title</th>
+<th>ページ名</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$attachment</td>
+<td>添付ファイル名</td>
+</tr>
+<tr>
+<td>戻り値</td>
+<td>そのページ(あるいは添付ファイル)の内容。</td>
+</tr>
+</tbody>
+</table>
+<p>ページの本文(添付ファイル名がある場合は、添付ファイルの内容)を
+一枚板の文字列として読み込む。</p>
+<h4 id="write-object-title-attachment--value"><code>\&amp;::write_object( $title [,$attachment] , $value)</code></h4>
+<table>
+<thead>
+<tr>
+<th>$title</th>
+<th>ページ名</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$attachment</td>
+<td>添付ファイル名</td>
+</tr>
+<tr>
+<td>$value or $$value</td>
+<td>出力内容(''の時、対象を削除する)</td>
+</tr>
+<tr>
+<td>戻り値</td>
+<td>1 =&gt; ファイル作成 , 0=&gt; ファイル削除</td>
+</tr>
+</tbody>
+</table>
+<p>最後の引数の内容を、ページの本文(添付ファイル名がある場合は、添付ファイル)
+として、ファイルに出力する。
+出力内容が &quot;&quot;(空) であり、かつ添付ファイルがない場合は、ファイルを削除する。</p>
+<h4 id="mtimefilename"><code>\&amp;::mtime($filename)</code></h4>
+<table>
+<thead>
+<tr>
+<th>$filename</th>
+<th>ファイル名</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>戻り値</td>
+<td>最終更新日時('YYYY/MM/DD hh:mm:ss'形式)</td>
+</tr>
+</tbody>
+</table>
+<p>そのファイルの最終変更日時を返す。
+中でキャッシングしているため、何回呼んでもディスクアクセスは生じない。</p>
+<h4 id="title2mtimetitleattachment"><code>\&amp;::title2mtime($title[,$attachment])</code></h4>
+<table>
+<thead>
+<tr>
+<th>$title</th>
+<th>ページ名</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$attachment</td>
+<td>添付ファイル名</td>
+</tr>
+<tr>
+<td>戻り値</td>
+<td>最終更新日時('YYYY/MM/DD hh:mm:ss'形式)</td>
+</tr>
+</tbody>
+</table>
+<p>引数がページ名であるだけで、&amp;mtime と同じ。
+第二引数があると、添付ファイルの最終更新日時を返す。</p>
+<h3 id="%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E6%93%8D%E4%BD%9C">ディレクトリ操作</h3>
+<h4 id="rdirectory"><code>@r=\&amp;::directory()</code></h4>
+<table>
+<thead>
+<tr>
+<th>@r</th>
+<th>ファイル名のリストを取得する。</th>
+</tr>
+</thead>
+</table>
+<p>ファイル名のリスト取得する。</p>
+<h4 id="rlist-page"><code>@r=\&amp;::list_page()</code></h4>
+<table>
+<thead>
+<tr>
+<th>@r</th>
+<th>ページ名のリスト</th>
+</tr>
+</thead>
+</table>
+<p>ページのリストを取得する。</p>
+<h4 id="robject-existstitle"><code>$r=\&amp;::object_exists($title)</code></h4>
+<table>
+<thead>
+<tr>
+<th>$title</th>
+<th>ページ名</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$r</td>
+<td>存在していれば真、しなければ、偽を返す</td>
+</tr>
+</tbody>
+</table>
+<p>ページの有無を返す。</p>
+<h4 id="rlist-attachmenttitle"><code>@r=\&amp;::list_attachment($title)</code></h4>
+<table>
+<thead>
+<tr>
+<th>$title</th>
+<th>ページ名</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>@r</td>
+<td>添付ファイル名のリスト</td>
+</tr>
+</tbody>
+</table>
+<p>指定ページに属する添付ファイルの名前のリストを返す。</p>
+<h4 id="cacheoff"><code>\&amp;::cacheoff()</code></h4>
+<p>キャッシュをクリアする。
+ファイルの新規作成・削除などを行った後に呼び出すべき。</p>
+<h3 id="%E9%9D%9E%E6%B1%8E%E7%94%A8%E9%96%A2%E6%95%B0">非汎用関数</h3>
+<h4 id="change-directory"><code>\&amp;::change_directory()</code></h4>
+<p>ワークディレクトリをカレントディレクトリを移動させる。
+ワークディレクトリが無い場合、新規作成する。</p>
+<h4 id="init-globals"><code>\&amp;::init_globals()</code></h4>
+<p>グローバル変数を初期化する。</p>
+<h4 id="errmsgmsg"><code>\&amp;::errmsg($msg)</code></h4>
+<table>
+<thead>
+<tr>
+<th>$msg</th>
+<th>整形前エラーメッセージ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>戻り値</td>
+<td>整形後エラーメッセージ</td>
+</tr>
+</tbody>
+</table>
+<p>エラー時のメッセージを html で整形化する。</p>
+<h4 id="print-page-keyvalue--"><code>\&amp;::print_page( {key=\&gt;value}  )</code></h4>
+<p><em>(注意) 当関数は、wifky のバージョンによって、仕様が大きく変わる</em></p>
+<table>
+<thead>
+<tr>
+<th>key</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>title</td>
+<td>表示するページの名前(htmlとは排他)</td>
+</tr>
+<tr>
+<td>html</td>
+<td>表示するテキスト(titleと排他)</td>
+</tr>
+<tr>
+<td>main</td>
+<td>定義されている ⇒ 本文部分である(サイドバーではない)</td>
+</tr>
+<tr>
+<td>index</td>
+<td>定義されている ⇒ 見出しに #pNN などの ID を付ける</td>
+</tr>
+<tr>
+<td>戻り値</td>
+<td>0:表示内容なし , 1:表示した</td>
+</tr>
+</tbody>
+</table>
+<p>ページ出力関数。ここでは文法解析は行わず、
+以下の syntax_engine 呼び出しのための情報を用意する役割がメイン。</p>
+<h4 id="syntax-engine-html--s-"><code>\&amp;::syntax_engine( \$html , \%s )</code></h4>
+<p><em>(注意) 1.3.2 では廃止</em></p>
+<table>
+<thead>
+<tr>
+<th>$html</th>
+<th>ソース文字列</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$s-&gt;{title}</td>
+<td>ページタイトル</td>
+</tr>
+<tr>
+<td>$s-&gt;{attachment}-&gt;{添付ファイル名※1}-&gt;{name}</td>
+<td>添付ファイル名※2</td>
+</tr>
+<tr>
+<td>$s-&gt;{attachment}-&gt;{添付ファイル名※1}-&gt;{url}</td>
+<td>添付ファイルへアクセスするための URL</td>
+</tr>
+<tr>
+<td>$s-&gt;{attachment}-&gt;{添付ファイル名※1}→{tag}</td>
+<td>添付ファイルを表現する html タグ(&lt;img&gt; or &lt;a&gt;)</td>
+</tr>
+<tr>
+<td>$s-&gt;{index}</td>
+<td>定義されている ⇒ 見出しに #pNN などの ID を付ける</td>
+</tr>
+<tr>
+<td>$s-&gt;{main}</td>
+<td>定義されている ⇒ 本文部分である(サイドバーではない)</td>
+</tr>
+<tr>
+<td>戻り値</td>
+<td>なし</td>
+</tr>
+</tbody>
+</table>
+<p>※1 サニタイズ後のファイル名<br />
+※2 未サニタイズのファイル名</p>
+<p>ページ出力の下請関数。文法を解釈して整形した結果を &amp;puts を使って出力する。</p>
+<h4 id="preprocesstextsession"><code>\&amp;::preprocess($text,$session)</code></h4>
+<table>
+<thead>
+<tr>
+<th>$text</th>
+<th>ソース文字列</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$session</td>
+<td>&amp;syntax_engine の %\s と同じ</td>
+</tr>
+<tr>
+<td>戻り値</td>
+<td>変換結果文字列。</td>
+</tr>
+</tbody>
+</table>
+<p>ソース内のインライン要素の変換を行った結果を戻り値で返す。</p>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

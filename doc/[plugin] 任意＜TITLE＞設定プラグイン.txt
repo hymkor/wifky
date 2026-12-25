@@ -1,0 +1,9 @@
+ページ名以外を、<title>タグに設定するプラグインです。
+
+* <<{setitle.pl}
+
+8<
+((setitle ANOTHERNAME))
+>8
+
+のように使います。

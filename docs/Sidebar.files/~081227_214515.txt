@@ -1,0 +1,68 @@
+((html 0))
+
+((calender))
+
+!!! 検索
+
+((search))
+
+!!! 目次
+
+* [SourceForge|http://sourceforge.jp/]
+** [プロジェクトページ|http://sourceforge.jp/projects/wifky/]
+** [ダウンロード|http://sourceforge.jp/projects/wifky/files/]
+** [メーリングリスト|http://lists.sourceforge.jp/mailman/listinfo/wifky-users]
+
+* wifky関連プロジェクト
+** [wutse cgi@sf|https://sourceforge.jp/projects/wutsecgi/]
+** [script on wikipage|http://www.geocities.jp/scriptonwikipage/]
+
+* [[FrontPage]]
+
+* [[◇文法【１】]]
+* [[◇文法【２】]]
+* [[ヘッダ・フッタ・CSS]]
+
+* [[インストールについて]]
+* [[セキュリティーガイド]]
+* [[管理者メニュー解説]]
+* [[バックアップのススメ]]
+* [[稼働環境]]
+
+* プラグイン
+** [[プラグインリスト]]
+
+* [[FAQ]]
+* [[他の wiki との違い]]
+
+* [[掲示板]]
+* [サンドボックス|./farm.cgi]
+
+* [[Hack the Wifky !]]
+  ((br))(ソース解説)
+
+* [[タスク]]
+
+!!! テスト環境
+
+* [1.0.3_2|./testbed/wifky1032.cgi]
+* [1.2.0_0|./testbed/wifky1200.cgi]
+* [1.2.0_1|./testbed/wifky1201.cgi]
+
+!!! リンク
+
+* [[ユーザリンク集]]
+* [[関係リンク集]]
+* [[派生処理系]]
+* [mixi community|http://mixi.jp/view_community.pl?id=414584]
+
+!!! メンテ
+
+* [[Header]]
+* [[Sidebar]]
+* [[Footer]]
+* [[NG words]]
+
+((ls CSS*))
+
+[[Designed for @nifty]].

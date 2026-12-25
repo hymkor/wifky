@@ -1,0 +1,3 @@
+((nikky_comment -f 0 コメント))
+
+((on_nikky prevday)) | ((on_nikky nextday))

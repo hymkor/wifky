@@ -1,0 +1,1 @@
+[Release wifky 1.6.0_1 &#183; hymkor/wifky](https://github.com/hymkor/wifky/releases/tag/1.6.0_1)

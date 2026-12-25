@@ -1,0 +1,191 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="20090109-wifky-140-0%E3%80%90%E6%96%B0%E5%AE%89%E5%AE%9A%E7%89%88%E3%80%91%EF%BC%8F150-0%E3%80%90%E6%96%B0%E9%96%8B%E7%99%BA%E7%89%88%E3%80%91%E3%82%92%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F">(2009.01.09) wifky 1.4.0_0【新安定版】／1.5.0_0【新開発版】をリリースしました</h2>
+<!-- source: 8223030393e20313e203939202779666b6970213e243e203f5031aadfb7b0b2c4cae8c7c1abdf213e253e203f5031aadfb7b3bba8cfa8c7c1abd4a2f5aae5aae1acb5a9b4a7b4aed4a7b4afb -->
+<!-- timestamp: 2009-01-10 14:26:00 -->
+<p>wifky の新安定版 1.4.0_0、新開発版 1.5.0_0 をリリースいたしました。</p>
+<p>また、wifky 1.5 での UTF-8 サポートに伴い、
+通信関連のプラグインもバージョンアップしました。</p>
+<h3 id="wifky-140-0">wifky 1.4.0_0</h3>
+<ul>
+<li><del>wifky (1.4.0_0)
+ダウンロード</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></li>
+</ul>
+<p>wifky 1.3.3_2 よりの修正点は以下のとおりです。こちらは不具合修正のみです。</p>
+<ul>
+<li>修正：<code>&lt;blockquote&gt;～&lt;/blockquote&gt;&lt;center&gt;～&lt;/center&gt;</code>
+を使うと、デバッグログに警告が出ていた</li>
+<li>修正：includeプラグインを使うと、引用ページの凍結文字列が
+\a(NNNN) のままになってしまう場合があった</li>
+</ul>
+<p>このバージョンが純EUC-JP、最後のバージョンとなります。</p>
+<h3 id="wifky-150-0">wifky 1.5.0_0</h3>
+<ul>
+<li><del>wifky_dev (1.5.0_0)
+ダウンロード</del><sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup></li>
+</ul>
+<p>wifky 1.4.0_0 よりの修正点は以下のとおりです。</p>
+<h4 id="%E3%83%87%E3%83%95%E3%82%A9%E3%83%AB%E3%83%88%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E3%81%8C-utf-8-%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F">デフォルト文字コードが UTF-8 になった</h4>
+<ul>
+<li><strong>既存 EUC-JP コンテンツがある場合は、EUC-JP のままとなります。</strong></li>
+<li>UTF-8 コンテンツの入るワークディレクトリは「<code>wifky.d</code>」
+「<code>index.d</code>」など、スクリプトの拡張子を 「<code>.d</code>」に変えた名前になります。</li>
+<li>今までスクリプト本体の<code>$::charset</code>を直接変更して、
+UTF-8 化されていたユーザはワークディレクトリの拡張子を
+「<code>.dat</code>」から「<code>.d</code>」にするだけで OK です。</li>
+<li>EUC-JP コンテンツを UTF-8 にコンバートする機能は今のところありません。
+<ul>
+<li><a href="%5Btool%5D%20%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84UTF8%E5%A4%89%E6%8F%9B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88.html">変換スクリプト</a>を別途用意しました。
+使用には注意が必要なので、注意書きを十分に読んだ上で、
+コンバートするかどうかを検討してください
+(EUC-JP でも機能的な制約は無いので、コンバートしない方が無難です)</li>
+</ul>
+</li>
+</ul>
+<h4 id="%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E5%90%8D%E5%89%8D%E3%82%92%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E6%93%8D%E4%BD%9C%E3%81%A7%E5%A4%89%E6%9B%B4%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F">添付ファイルの名前をブラウザ操作で変更できるようになった</h4>
+<p>管理者でページを編集しようとすると、ページ名のリネームフォームの下で、
+添付ファイル名のリネームフォームが現れます。</p>
+<h4 id="%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96%E3%83%A2%E3%83%BC%E3%83%89%E3%81%A7%E4%BF%9D%E5%AD%98%E3%81%97%E3%81%9F%E9%81%8E%E5%8E%BB%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E5%86%85%E5%AE%B9%E3%82%92%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E6%93%8D%E4%BD%9C%E3%81%AE%E3%81%BF%E3%81%A7%E6%88%BB%E3%81%9B%E3%82%8Brollback%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F">アーカイブモードで保存した過去のページ内容をブラウザ操作のみで戻せる(Rollback)できるようになった</h4>
+<p>これも管理者のページ編集画面から行えます。
+プレビュー機能もありますので、内容を確認の上でロールバックできます。
+(ただし、「リネーム」と同様、プレビューを一度もやっていない編集の初回画面でしか行えません)</p>
+<h4 id="w3m-%E3%81%AE-local-cgi-%E5%AF%BE%E5%BF%9C">w3m の local-cgi 対応</h4>
+<p>1.2 まではクッキーを使ってなったため、local-cgi を普通に使えていましたが、
+1.3 からクッキーを使った管理者モードが利用できなくなっていました。
+当バージョンより、local-cgi のクッキーにも対応しました。</p>
+<h4 id="%E5%A4%9A%E6%AE%B5%E8%90%BD%E5%AF%BE%E5%BF%9C%E3%81%AE-blockquote">多段落対応の blockquote</h4>
+<p>今まで「&quot;&quot;」で始まる一段落のみ blockquote 化できていましたが、
+<code>6&lt;</code> と <code>&gt;9</code> で囲めば、間に空行が入っても
+blockquote 化できるようになりました。</p>
+<ul>
+<li>6 と 9 は、引用符の‘ ’に形が似ているということで選びました。</li>
+<li>ちなみに、<code>8&lt;</code> はハサミに似せているということで…</li>
+</ul>
+<h3 id="rss%E5%BC%95%E7%94%A8%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3-03">RSS引用プラグイン 0.3</h3>
+<ul>
+<li><a href="%5Bplugin%5D%20RSS%20Reader%20%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3.html">[plugin] RSS Reader プラグイン</a></li>
+</ul>
+<h4 id="%E5%A4%89%E6%9B%B4%E7%82%B9">変更点</h4>
+<ul>
+<li>wifky 1.5 の UTF-8対応
+<ul>
+<li>wifky本体が UTF-8/EUC-JP 、引用先が UTF-8/EUC-JP 両方対応します</li>
+</ul>
+</li>
+<li>データの保持先をテキストファイルから、Storableモジュールへ変更した。
+<ul>
+<li>拡張子 .nst のファイルです</li>
+</ul>
+</li>
+</ul>
+<h3 id="amazon-%E6%9B%B8%E5%BD%B1%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3-06">Amazon 書影プラグイン 0.6</h3>
+<ul>
+<li><a href="%5Bplugin%5D%20amazon%20%E6%9B%B8%E5%BD%B1%EF%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF.html">[plugin] amazon 書影/リンク</a></li>
+</ul>
+<h4 id="%E5%A4%89%E6%9B%B4%E7%82%B9-1">変更点</h4>
+<ul>
+<li>wifky 1.5 の UTF-8対応</li>
+<li>Socket モジュールではなく、IO::Socketモジュールを使用するようにした。</li>
+</ul>
+<div class="footnotes" role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn:1">
+<p>Link removed for security reasons: <del>h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/36938</del>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>Link removed for security reasons: <del>h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/36939</del>&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

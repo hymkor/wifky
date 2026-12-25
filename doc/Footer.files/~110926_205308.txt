@@ -1,0 +1,3 @@
+((nikky_comment 0 コメント))
+
+((prevday 前)) ((nextday 翌))

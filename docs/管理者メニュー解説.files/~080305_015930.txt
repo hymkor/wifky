@@ -1,0 +1,57 @@
+各ページごとの管理者向け機能を利用するための Edit(Admin) と、
+サイト全体の設定を変更する Tools の二つがあります。
+
+!!! Edit(Admin)
+
+メニューバーの Edit(Admin) を選択すると、現在表示中のページについて、次を実施する画面へ遷移します。
+
+* 凍結したままの、ページを編集
+* ページの凍結・解凍
+* ページのリネーム
+
+が可能です。
+
+!!! Tools
+
+メニューバーの Tools を選択すると、各種設定用の画面へ遷移します。
+
+!! Change Administrator's Sign
+
+管理者のサイン(パスワード)を変更します。
+今までのサインと、新しいサイン(2箇所)を記入してください。
+
+!! Preferences
+
+! enable link to file://...
+
+チェックすると、file://… 形式のリンクを有効にします。
+インターネットでは(セキュリティーを考慮して)普通 off にしますが、
+イントラネットでは on にすることで、
+Windows のファイルサーバ上のファイルが参照可能になり、
+運用の幅が広がります。
+
+! forbid any one but administrator creating a new page.
+
+チェックを付けると、管理者のサイン無しには新ページを作れなくなります。
+
+wifky を wiki ではなく、個人用のページ構築ツールとして用いる場合は、
+On にした上で、既存ページを全て凍結させれば、荒らしは不可能になります。
+
+ただし、それでもコメントだけは付けることができます。
+コメントすら許さない場合は ((ll))comment((rr)) を付けないでください。
+
+! imitate tDiary's style (put header in mainframe..)
+
+スタイルシートのクラスの利用の仕方
+
+! target value for external link.
+
+外部リンクに対し、target 属性をつけたい場合、ここに書いてください。
+
+! pagename or url for CSS Section Marks
+
+CSS を記述しているページ名を書いてください。
+
+! section mark,subsection mark,subsubsection mark
+
+大見出し・中見出し・小見出しの前にプレフィックス文字を置くことができます。

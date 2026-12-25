@@ -1,0 +1,9 @@
+!!! 変更点
+
+* 文字コード指定で、```<meta http-equiv="Content-Type" content="text/html; charset=..">``` のかわりに HTML 5 で推奨されている ```<meta charset="..">``` を使用するようにしました。
+* DOCTYPE指定の ```<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">``` が Firefox で warning となっていたため、HTML 5 で推奨されている ```<!DOCTYPE html>``` を使用するようにしました。
+* Perl 5.26 以降で、正規表現中の 未エスケープの左波括弧 ```{``` が非推奨 (deprecated) となり、```Unescaped left brace in regex is passed through in regex``` という警告が出るようになった問題に対応しました。
+
+!!! ダウンロード
+
+* https://github.com/hymkor/wifky/releases/tag/1.5.13_4

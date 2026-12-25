@@ -1,0 +1,172 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="%E6%8E%B2%E7%A4%BA%E6%9D%BF-part-i">掲示板 Part-I</h2>
+<!-- source: 7b7ccb8a8c4c0205162747d294 -->
+<!-- timestamp: 2005-09-13 00:00:00 -->
+<!-- comment(euc):begin -->
+<p><strong>作者</strong> 掲示板機能を付けてみました。 (2005/07/09 19:36:18)</p>
+<p><strong>作者</strong> というか、コメント機能ですね (2005/07/09 19:39:16)</p>
+<p><strong>作者</strong> コメントは、凍結したページにも ((comment)) があれば、つけられます (2005/07/09 19:40:02)</p>
+<p><strong>作者</strong> コメントの内容は、comment.0 という添付ファイルに保管されます。 (2005/07/09 19:40:57)</p>
+<p><strong>作者</strong> あ、コメントは「sage」になっちゃうな… (2005/07/09 23:25:51)</p>
+<p><strong>とおりすがり</strong> 1分で@niftyに設置できて感動しています!! (2005/07/10 16:27:41)</p>
+<p><strong>作者</strong> ご報告ありがとうございます。思ったよりも好評で…ちびちび改良してきたカイがあります。m(_ _)m (2005/07/10 20:12:56)</p>
+<p><strong>ね</strong> 動作実績に加えて良いのか分かりませんけど、infoseekでも動作してます、0.50が。 (2005/07/21 17:24:16)</p>
+<p><strong>amano</strong> えっと Copyright 表記と Perl version のところにも class をつけていただくか、main に含めるか、どっちかをお願いしたいのですが・・・ (2005/07/22 10:34:02)</p>
+<p><strong>amano</strong> あと「最後に」ページには &quot;GNU GPL&quot; って書いてあって、「FAQ」には &quot;修正BSD&quot; って書いてあるんですが、どちらが正しいのでしょうか。 (2005/07/22 10:39:21)</p>
+<p><strong>amano</strong> 0.51 で copyright クラスになっているのを確認しました。ありがとうございます。 (2005/07/24 22:52:09)</p>
+<p><strong>amano</strong> この Wiki の[[文法]]ページを自分のwikiにも張りたいので、凍結ページに対しても「ソースを表示」機能など実装予定キューに入れていただけるとありがたいです。まあ、要求度はそんなに高くないです。そもそも文法で覚える事少ないですし:-) (2005/07/24 23:59:58)</p>
+<p><strong>作者</strong> すみません、いろいろとご要望書いていただいていたの、気がついていませんでした。 (2005/08/01 02:13:28)</p>
+<p><strong>作者</strong> Copyright の件については、修正BSDが「正」です。GPL はナシということで。 (2005/08/01 02:16:42)</p>
+<p><strong>作者</strong> 凍結ページのソースの表示の仕方ですが、とりいそぎ、現仕様でやる方法を FAQ のページに記述いたしました。 (2005/08/01 02:26:07)</p>
+<p><strong>作者</strong> 掲示板を更新しても、更新履歴が上がらなかった為、見逃していました。0.53 にて上がるようにしたので、これで大丈夫のはず… (2005/08/01 03:03:05)</p>
+<p><strong>ぎ</strong> sitenameプラグインもエンコードしてください。あと脚注プラグインはポップアップ(title属性を追加)してほしいです。 (2005/08/01 16:54:13)</p>
+<p><strong>作者→hayamadas</strong> しまった、これはセキュリティーホールですね。ありがとうございます。ポップアップも検討します。 (2005/08/01 18:24:27)</p>
+<p><strong>hayamadas</strong> ところで、みなさん一文字名なのは何故でしょうｗ。これは 50人の利用者が現れるということでしょうか！？ (2005/08/01 18:36:37)</p>
+<p><strong>hayamadas</strong> でけました。どないでしょう。 (2005/08/01 19:22:22)</p>
+<p><strong>amano</strong> いろいろ対応ありがとうございます！後でうちの設置バージョンもいれかえます～ (2005/08/01 22:19:33)</p>
+<p><strong>amano</strong> 入れ替えました。1ファイルだと、超簡単ですね。うちは perl パスも書き換え無しでいけるので、ローカルに落として来て scp するだけ。すばらしいです。 (2005/08/01 23:11:09)</p>
+<p><strong>amano</strong> 唯一 scp の時にファイル名は wifky.cgi に変更していますが。 (2005/08/01 23:11:50)</p>
+<p><strong>hayamadas</strong> あー、scp だと、CRLF→LF変換を同時に出来ないですね…。盲点でした。 (2005/08/02 09:10:42)</p>
+<p><strong>ぎ</strong> 対応ありがとうございます。が、脚注が二重にencされてしまっているようです。 (2005/08/02 09:12:32)</p>
+<p><strong>hayamadas</strong> ありゃ!? あ、そうか！    (やっぱり、一部タグの許可は問題が多いな) (2005/08/02 18:19:25)</p>
+<p><strong>ぎ</strong> 0.55はOKでした。ありがとうございました。 (2005/08/03 11:32:44)</p>
+<p><strong>辰田</strong> 初めまして。使わせて頂きました。SAKURAサーバだと、拡張子をcgiにして中身を少しいじればインストールできるみたいです。ver0.54です。 (2005/08/03 21:13:34)</p>
+<p><strong>amano</strong> 私も sakura のレンタルサーバですが、拡張子以外は変えていません。サーバによって事情が違うのかな。 (2005/08/03 23:40:34)</p>
+<p><strong>hayamadas</strong> どの辺、いじる必要があったか、教えていただければ幸いです＞辰田様 (2005/08/04 23:49:49)</p>
+<p><strong>amano</strong> あ、ちなみに Safari 2.0 でもばりばり使っております。 (2005/08/05 10:13:36)</p>
+<p><strong>辰田</strong> <a href="http://silverflower.sakura.ne.jp/text/wifky.html">http://silverflower.sakura.ne.jp/text/wifky.html</a>　こちらに書いてみました。ただ、私の場合は「拡張子を変えるなら中身も変更した方が良いだろう」と勝手に考えただけなので、変更しなくても動くかどうかは確認してないです。 (2005/08/05 21:26:52)</p>
+<p><strong>amano</strong> 前者の書き換えはともかく、後者は変更しちゃうとこのページ（配布サイト）へのリンクが変わってしまうよう（実在しないURL）に思います。 (2005/08/05 23:33:27)</p>
+<p><strong>hayamadas</strong> 辰田様、ありがとうございます。でも、おそらく、中の .pl は変更しなくても大丈夫だと思います。 (2005/08/06 01:30:47)</p>
+<p><strong>hayamadas</strong> というのも自分自身のスクリプト名は $0 から取得しているからです。。 (2005/08/06 07:17:39)</p>
+<p><strong>辰田</strong> なるほど、ソースをしっかりと確認してませんでした。早速修正しておきます。バージョンアップされたみたいですし。 (2005/08/06 10:43:22)</p>
+<p><strong>hayamadas</strong> 順序が逆になっちゃいましたが、わざわざガイドのページを作ってくださいまして、ありがとうございます。 (2005/08/06 13:09:25)</p>
+<p><strong>hayamadas</strong> 拡張子の件については、こちらも「インストール」のページに記述を加えておきます。 (2005/08/06 13:10:48)</p>
+<p><strong>amano</strong> 私も自分の FSWiki で使っている css をもってきて試してみました。＞被リンク集の mugiwara Dev. memo を参照のこと (2005/08/06 20:51:21)</p>
+<p><strong>hayamadas</strong> おぉ、いい感じですねぇ！ やっぱり、多様性があるといいですね。 (2005/08/07 00:02:45)</p>
+<p><strong>amano</strong> sakura  のレンサバですが、.htaccess で &quot;AddHandler cgi-script .pl&quot; しておけば、拡張子の変更もいらなくなりました:-) (2005/08/12 13:10:38)</p>
+<p><strong>amano</strong> tips: CSS で textarea に対して width と height を指定すると、デフォルトより大きな編集エリアを確保できます。 (2005/08/13 00:02:54)</p>
+<p><strong>hayamadas</strong> うわ、ほんとだ！ これは新たなカスタマイズのポイントですね。 (2005/08/13 12:11:08)</p>
+<p><strong>xenon</strong> チクリを一つ。Administrator's menuの&quot;Edit ～ as Administrator&quot;と&quot;Rename ～&quot;が、うまくページ名を処理できない場合があるそうです。↓URL (2005/08/18 23:38:44)</p>
+<p><strong>xenon</strong> <a href="http://qwerty777.s57.xrea.com/winunix/sb/log/eid131.html">http://qwerty777.s57.xrea.com/winunix/sb/log/eid131.html</a> (2005/08/18 23:39:05)</p>
+<p><strong>hayamadas</strong> 記事、確認しました！ これより調査いたします。ご連絡、感謝です。 (2005/08/18 23:49:21)</p>
+<p>****  (2005/08/22 08:57:53)</p>
+<p><strong>TEM</strong> メニューのMaxの表示が「ヘッダが出ない」 (2005/08/22 08:58:43)</p>
+<p><strong>TEM</strong> のと「タイトルが強制的に出る」になっておりまする。あとこのコメント、うっかり改行押すと投稿しちゃいますね。上2件は私です。 (2005/08/22 08:59:52)</p>
+<p><strong>hayamadas</strong> むむーん、これはある意味、印刷用画面の仕様のつもりでいたんですが…賛否両論もあると思うので、ちょっと検討させてくださいませ m(__)m (2005/08/23 00:28:22)</p>
+<p><strong>ぎ</strong> もうすぐ1.0になるそうなので、細かいつっこみを3つほど。 (2005/08/23 13:19:25)</p>
+<p><strong>ぎ</strong> その1。print_pure_headerのlink refはrelの間違い? (2005/08/23 13:19:51)</p>
+<p><strong>ぎ</strong> その2。plugin_commentの各コメントを囲む</li>が多い。 (2005/08/23 13:20:40)</p>
+<p><strong>ぎ</strong> その3。syntax_engineのless deepのところで</li>が足りない。 (2005/08/23 13:21:06)</p>
+<p><strong>TEM</strong> Maxの件、こちらの使い方が悪かったみたいです。自サイトの方も使い方にあわせて修正しました。 (2005/08/24 00:00:23)</p>
+<p><strong>hayamadas</strong> 3点確認いたしました。ありがとうございます &gt; ぎ様 (2005/08/24 09:11:34)</p>
+<p><strong>ぎ</strong> 対応ありがとうございました。 (2005/08/24 13:16:02)</p>
+<p><strong>ぎ</strong> 2段階以上深くなる場合は「<li>を追加」すればと単純に思ったのですが、表示してみるとMozillaでは1行に点が2つ出てちょっとまぬけでした(IEだと点のみの行ができました)。1段階飛ばすことに意味があるとは思えないので、親切に対処するなら「2段階以上深くなっても1段階しか深くしない」かなと思いますが面倒臭そうですね。(^^; (2005/08/24 13:32:10)</p>
+<p><strong>amano</strong> 対応お疲れさまです！ (2005/08/24 23:55:34)</p>
+<p><strong>hayamadas</strong> 2段階以上一度に深くなるのは、文章構造としておかしいような気もするので、わざとマヌケにしてオおかしいことを強調し、書き手に直すのを促すような形にしてもいいかなと思うんですが、どうでしょう？ (2005/08/25 00:27:56)</p>
+<p><strong>hayamadas</strong> 日本語がおかしくなってしまってました。すみません。 (2005/08/25 05:25:04)</p>
+<p><strong>hayamadas</strong> 結局、見かけより html の整合性を優先しました。「みっともない」時は「書き手の人に項目のネストを直していただく」というアプローチです。が、違和感を感じる方が多いようであれば、戻すことも検討いたします。 (2005/08/25 05:29:04)</p>
+<p><strong>ぎ</strong> 0.64の修正に賛成します。親切に整形することが必要な場面もあるかもしれませんが、wifky is 「軽量指向」ですから。 (2005/08/25 09:20:23)</p>
+<p><strong>xenon</strong> 内蔵プラグインrecentの引数が無効になっています。((recent 表示件数))としても、(たぶん)全件出ます。 (2005/09/08 00:34:13)</p>
+<p><strong>hayamadas</strong> 確認しました！ プラグインの方式を改めた際にエンバグしてしまったようです。ご連絡ありがとうございます。 (2005/09/08 01:46:06)</p>
+<p><strong>びいこ</strong> 質問なんですが、http://f53.aaa.livedoor.jp/~biiko/wifky/wifky.pl?p=Q これの動作ha (2005/09/10 07:52:14)</p>
+<p><strong>びいこ</strong> ぎょあ、途中で送信しちゃいました。↑の動作はこれであってるんでしょうか? (2005/09/10 07:53:45)</p>
+<p><strong>hayamadas</strong> すみません。想定動作です。空行を入れると、リストが終了となり、次にネストが0段階からいきなり3段階と深くなっているような形になってしまっているためです。 (2005/09/10 10:57:12)</p>
+<p><strong>hayamadas</strong> 2段階以上深くなった時は、途中の<LI> を省略すれば見かけ上直るんですが、そうすると、閉じの</LI>との対応がおかしくなってしまうため、少々みっともないですが、このような仕様に落ちついています。 (2005/09/10 10:59:11)</p>
+<p><strong>Scops</strong> こっそり使わせて頂いています。ふと思ったのですが、過去のコメントを表示しつつ新規のコメントは受け付けないようには出来るのでしょうか? (2005/09/13 10:33:25)</p>
+<p><strong>hayamadas</strong> ちょうど、それについてどうしようかなと思っていたところでした。この掲示板自体もでかくなってきたので、そろそろ、ページを変えるなりして仕切り直しをしようと思うんですが、旧の方の凍結させる機能がないのです。 (2005/09/13 20:14:34)</p>
+<p><strong>hayamadas</strong> つまり、今のところ「できない」ので、方式を検討中といったところです。すみません。 (2005/09/13 20:16:03)</p>
+<p><strong>hayamadas</strong> コメントプラグインにオプションを追加して、凍結できるようにすることにしました。こんな感じに (2005/09/13 20:56:00)</p>
+<p><strong>1000</strong> このスレッドは１０００を超えました(嘘)。 もう書けないので、新しいスレッドを立ててくださいです。。。 (2005/09/13 20:58:05)</p>
+<!-- comment:end -->
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

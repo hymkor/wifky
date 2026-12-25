@@ -1,0 +1,30 @@
+RSS Feed を出力するプラグインです。
+「にっきプラグイン」の RSS 出力機能のサブセットとなっています。
+「にっき」は要らんけど、RSS は出したいという人向けです。
+
+<<ダウンロード>>
+
+<<{makerss-0.1.zip}
+
+<<にっきプラグインと違う点>>
+
+* １ページ＝１記事固定 (セクションごとに記事を分けない)
+* 全ページ対象 (「(yyyy.mm.dd)*」形式のページ限定としない)
+* 更新ページ順 (ページ名の降順ではない)
+* 除外ページを明示的に指定できる
+* RSS出力のための URL が「…?a=rssfeed」(にっきプラグインは「…?a=rss」)
+
+<<設定項目>>
+
+:Description
+:: Feed に出力するサイトに関する記述です。
+:Articles number outputed to feed at once
+:: 一度に出力する記事数です。
+:Author
+:: フィードに出力する著者名
+:unfeed pages (split by LF)
+:: 除外するページ名(wifky 1.2以降だと、改行で区切って複数記述できる)
+:RSS Feed ProxyURL
+:: <meta>タグで示す RSS Feed の URL です。
+   FeedBurner などの RSS を加工するサービスの URL を指定できます。
+   無指定だと普通に「…?a=rssfeed」を出力します。

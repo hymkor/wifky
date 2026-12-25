@@ -1,0 +1,9 @@
+((calender))
+
+!!! 最近のニュース
+
+((recentdiary 8))
+
+!!! 最近の更新
+
+((recentdays 7))

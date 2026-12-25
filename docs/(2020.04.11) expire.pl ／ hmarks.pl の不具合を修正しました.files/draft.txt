@@ -1,0 +1,5 @@
+* [expire.pl 0.3_1|https://osdn.net/projects/wifky/releases/72736]
+
+Perl 5.22 でエラーが発生する問題を修正しました。
+
+* [hmarks.pl 1.14_3|https://osdn.net/projects/wifky/releases/72735]

@@ -1,0 +1,8 @@
+!!! ダウンロード
+
+* ==https://osdn.net/projects/wifky/releases/72736==
+* https://github.com/hymkor/wifky/releases/tag/expire-0.3_1{Release expire-0.3_1 ((v #183)) hymkor/wifky }
+
+!!! 変更点
+
+* Perl 5.22 で実行時エラーが発生してしまう問題を修正しました。

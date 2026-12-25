@@ -1,0 +1,270 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="plugin-%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3">[plugin] プラグインマネージャ</h2>
+<!-- source: b507c6577696e6d5025a7d5a9e5a0b5a4a5a3f5aed5adc1acb5a8b5a3e -->
+<!-- timestamp: 2012-01-10 00:40:00 -->
+<p>プラグインファイルをウェブから、
+アップロード・有効化/無効化/削除するプラグインです。</p>
+<h3 id="%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89">ダウンロード</h3>
+<ul>
+<li><del>pluginmgr-1.3_0.zip</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></li>
+<li><del>pluginmgr-1.2.zip</del><sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup></li>
+<li><del>pluginmgr-1.1.zip</del><sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup></li>
+<li><del>pluginmgr-1.0.zip</del><sup id="fnref:4"><a href="#fn:4" class="footnote-ref" role="doc-noteref">4</a></sup></li>
+<li><del>pluginmgr-0.9.zip</del><sup id="fnref:5"><a href="#fn:5" class="footnote-ref" role="doc-noteref">5</a></sup></li>
+<li><a href="%5Bplugin%5D%20%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3.files/pluginmgr-0.8.zip">pluginmgr-0.8.zip</a> (wifky 1.0～1.3 共用版)</li>
+<li><a href="%5Bplugin%5D%20%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3.files/pluginmgr-0.6.zip">pluginmgr-0.6.zip</a> (wifky 1.3限定)</li>
+<li><a href="%5Bplugin%5D%20%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3.files/pluginmgr-0.5.2.zip">pluginmgr-0.5.2.zip</a>(wifky 1.0～1.2向け)</li>
+<li><a href="%5Bplugin%5D%20%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3.files/pluginmgr-0.5.1.zip">pluginmgr-0.5.1.zip</a></li>
+<li><del>pluginmgr-0.5.zip</del></li>
+<li><a href="%5Bplugin%5D%20%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3.files/pluginmgr-0.4.zip">pluginmgr-0.4.zip</a></li>
+<li><del>pluginmgr-0.3.zip</del></li>
+<li><del>pluginmgr-0.2.zip</del></li>
+<li><a href="%5Bplugin%5D%20%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3.files/pluginmgr-0.1.zip">pluginmgr-0.1.zip</a></li>
+</ul>
+<h3 id="%E8%B5%B7%E5%8B%95%E6%96%B9%E6%B3%95">起動方法</h3>
+<p>プラグインマネージャのプラグイン自身(pluginmgr.pl)は、
+従来どおり、FTP 経由でワークディレクトリに置いてください。</p>
+<p>wifky 1.0～1.2 では、プラグインマネージャへのリンクはどこにも現れませんので、
+「?a=pluginmgr」という引数を URL につけることで起動させてください。
+(<code>((a_pluginmgr))</code> で明示的にリンクを作ることもできますが、
+あまりお勧めしません)</p>
+<p>wifky 1.3 では、管理者モードの時に、
+メニューバーに <strong>Plugin</strong> というリンクが表示されますので、
+そこから辿ることができます。</p>
+<p>リンクを選択すると、プラグインマネージャ画面が表示されます。</p>
+<ul>
+<li>「プラグインの有効化/無効化 (Enable/Disable Plugin)」</li>
+<li>「新プラグインのアップロード(New plugin)」</li>
+<li>「プラグインの削除(Erase unused Plugins)」</li>
+</ul>
+<p>という、三つのセクションが表示されているはずです。</p>
+<h3 id="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96%E7%84%A1%E5%8A%B9%E5%8C%96-enabledisable-plugin">プラグインの有効化/無効化 (Enable/Disable Plugin)</h3>
+<p>管理対象のプラグインを読み込む/読み込まないを個別に指定することができます。</p>
+<p>有効化するプラグインにチェックを入れ、
+Sign:欄がある場合はパスワードを記入した上で、Submit ボタンを押下してください。</p>
+<p>なお、この設定はプラグインマネージャ経由でアップロードした
+プラグインのみが対象です。
+管理外プラグインは表示はされますが、無効化できません。</p>
+<h3 id="%E6%96%B0%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E3%82%A2%E3%83%83%E3%83%97%E3%83%AD%E3%83%BC%E3%83%89new-plugin">新プラグインのアップロード(New plugin)</h3>
+<p>プラグインファイルをブラウザ経由で、
+ウェブサーバにアップロードすることができます。</p>
+<p>アップロードされたプラグインは、
+ワークディレクトリの下に新規で作られる「plugins」ディレクトリに置かれます。</p>
+<p>チェックボックス enable? のチェックで、
+アップロード直後の状態(有効 or 無効)を設定できます。</p>
+<h3 id="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E5%89%8A%E9%99%A4erase-unused-plugins">プラグインの削除(Erase unused Plugins)</h3>
+<p>指定のプラグインを削除する機能です。
+削除できるのは、プラグインマネージャでアップロードされて、
+かつ、現在無効化されているプラグインのみです。</p>
+<h3 id="%E3%82%BB%E3%83%BC%E3%83%95%E3%83%A2%E3%83%BC%E3%83%89">セーフモード</h3>
+<p>プラグインマネージャ管理下のプラグインがエラーを起こした時は、
+あわてず「?a=pluginmgr」を URL に付けて、
+プラグインマネージャを起動させてください。</p>
+<p>a=pluginmgr や a=signin が URL に含まれる時、
+プラグインマネージャは、管理下のプラグインを一切ロードしません。
+これにより、問題あるプラグインを簡単に無効化することができます。</p>
+<h3 id="%E6%B3%A8%E6%84%8F%EF%BC%88%E9%87%8D%E8%A6%81%EF%BC%89">注意（重要）</h3>
+<p>プラグインマネージャは、次のプラグインを管理することは出来ません。</p>
+<ul>
+<li>プラグインマネージャ自身(無限ループでサーバを暴走させる可能性があります)</li>
+<li>拡張子 .plg のプラグイン(実行の順序が変わるので、正常動作が期待できません)</li>
+</ul>
+<p>これらについては、従来どおり、FTP でワークディレクトリ内に置いてください。</p>
+<p>また、wifky 1.3.2 で拡張されたレイアウト変更プラグインは、プラグインマネージャで管理すると、プラグインマネージャ自身の管理画面のレイアウトまで変えることができません(他の画面は大丈夫です)。これは、管理画面表示時にはレイアウト変更プラグインが読み込まれないためです。これを回避するには、レイアウト変更プラグインを FTP では配置する必要があります。</p>
+<h3 id="%E5%A4%89%E6%9B%B4%E5%B1%A5%E6%AD%B4">変更履歴</h3>
+<ul>
+<li>0.1 (2006/09/01)
+<ul>
+<li>初版</li>
+</ul>
+</li>
+<li>0.2 (2006/09/02)
+<ul>
+<li><del>管理下プラグインのロード順がソートされていなかったのを修正</del>
+<br />したつもりが、逆に全然ロードできてないというバグを追加していた。</li>
+</ul>
+</li>
+<li>0.3 (2006/09/10)
+<ul>
+<li>プラグインを実際にロードしない不具合を修正。</li>
+<li>管理外プラグインも「表示だけ」できるようにした。(無効化/削除はできない)</li>
+<li>(内部)プラグインの管理情報を配列からハッシュにして、ちょっと分かりやすく。</li>
+</ul>
+</li>
+<li>0.4 (2006/09/20)
+<ul>
+<li>wifky 1.0 系列にも対応</li>
+</ul>
+</li>
+<li>0.5 (2006/09/23)
+<ul>
+<li>アップロードと同時に有効/無効を設定できるチェックボックスを追加</li>
+</ul>
+</li>
+<li>0.5.1 (2006/09/24)
+<ul>
+<li>package 宣言をしていないプラグインを呼び出すとエラーになってしまう不具合を   修正(pluginmgr.pl 自身が package 宣言をしてしまっていたため、名前空間が変わってしまっていたので、宣言を削除)</li>
+</ul>
+</li>
+<li>0.5.2 (2006/10/09)
+<ul>
+<li>wifky 1.0 で ((a_pluginmgr)) がエラーになってしまう件を修正。
+(wifky 1.1 で新設された関数を使っていたためであるので、
+wifky 1.1 では問題なし)</li>
+</ul>
+</li>
+<li>0.6 (2007/11/23)
+<ul>
+<li>wifky 1.3 向け対応
+<ul>
+<li>サイン入力の省略</li>
+<li>削除時の問合せの JavaScript 化</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>0.8 (2008/04/19)
+<ul>
+<li>wifky 1.3.2 のレイアウト変更に限定対応</li>
+<li>本体 1.0～1.3 に対し、1ファイルで対応するようにした
+(1.2ユーザは 1.5.2を、1.3ユーザは 1.6 をという、使い分けは無用になった)</li>
+</ul>
+</li>
+<li>0.9 (2008/12/13)
+<ul>
+<li>taint mode 対応</li>
+</ul>
+</li>
+<li>1.0 (2009/01/28)
+<ul>
+<li>plugins ディレクトリがシンボリックリンクでも機能するようにした。</li>
+</ul>
+</li>
+<li>1.1 (2009/02/21)
+<ul>
+<li>wifky 1.5.1 のプルダウンメニュー対応</li>
+</ul>
+</li>
+<li>1.2 (2011/02/14)
+<ul>
+<li>アップロードしているプラグインをダウンロードできるようにした。</li>
+</ul>
+</li>
+<li>1.3_0 (2012/01/10)
+<ul>
+<li>プラグインの1行目の #～# で囲まれた文字列をプラグインリストで表示するようにした。</li>
+</ul>
+</li>
+</ul>
+<div class="footnotes" role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn:1">
+<p>Link removed for security reasons: <del>h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/54490</del>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>Link removed for security reasons: <del>h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/50947</del>&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p>Link removed for security reasons: <del>h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/37760</del>&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:4">
+<p>Link removed for security reasons: <del>h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/37322</del>&#160;<a href="#fnref:4" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:5">
+<p>Link removed for security reasons: <del>h<!-- -->ttp://sourceforge.jp/projects/wifky/releases/36523</del>&#160;<a href="#fnref:5" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

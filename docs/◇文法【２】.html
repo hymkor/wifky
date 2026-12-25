@@ -1,0 +1,323 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91">◇文法【２】</h2>
+<!-- source: 1aefac8bbc1a1aad3a2b1abd -->
+<!-- timestamp: 2026-11-11 05:37:44 -->
+<h3 id="1-%E6%A4%9C%E7%B4%A2%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0">1. 検索フォーム</h3>
+<pre><code>    ((search))
+</code></pre>
+<p>こんな感じの検索フォームを表示します。</p>
+<!-- ((search)) -->
+<h3 id="2-%E8%84%9A%E6%B3%A8">2. 脚注</h3>
+<pre><code>    こんな感じにマーク((fn テキストはここに出ます))が付きます。
+</code></pre>
+<p>こんな感じにマーク<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>が付きます。</p>
+<h3 id="3-%E3%83%9A%E3%83%BC%E3%82%B8%E4%B8%80%E8%A6%A7">3. ページ一覧</h3>
+<pre><code>    ((ls {-オプション} パターン名))
+</code></pre>
+<p>パターンには * や ? が使えます。
+また、オプションには次のようなものがあります。</p>
+<ul>
+<li>-数字
+<ul>
+<li>表示する件数を制限します。</li>
+</ul>
+</li>
+<li>-t
+<ul>
+<li>更新日時でソートします。指定しない場合な名前でソートします。</li>
+</ul>
+</li>
+<li>-r
+<ul>
+<li>ソートの順を逆にします。</li>
+</ul>
+</li>
+<li>-l
+<ul>
+<li>更新日時も表示します。</li>
+</ul>
+</li>
+<li>+<em>タグ</em>
+<ul>
+<li>そのタグを持つページのみを表示します(v1.5～)</li>
+</ul>
+</li>
+</ul>
+<h4 id="%E4%BE%8B%EF%BC%9A%E6%97%A5%E4%BB%98%E3%81%8B%E3%82%89%E5%A7%8B%E3%81%BE%E3%82%8B%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%A0%E3%81%91%E3%82%92%E5%87%BA%E3%81%99">例：日付から始まるページだけを出す</h4>
+<pre><code>    ((ls (2006*))
+</code></pre>
+<!-- ls((2006*):begin -->
+<!-- ls:end -->
+<h4 id="%E4%BE%8B%EF%BC%9A%E8%BE%9E%E6%9B%B8%E9%A0%86%E3%81%AB%EF%BC%95%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%A0%E3%81%91%E5%87%BA%E3%81%99">例：辞書順に５ページだけ出す</h4>
+<pre><code>    ((ls -5))
+</code></pre>
+<!-- ls(-5):begin -->
+<ul>
+<li><a href="%282005.09.25%29%20wifky%200.01%20%E5%85%AC%E9%96%8B.html">(2005.09.25) wifky 0.01 公開</a></li>
+<li><a href="%282005.09.25%29%20wifky%200.01%20%E5%85%AC%E9%96%8B.html">(2005.09.25) wifky 0.01 公開</a></li>
+<li><a href="%282005.09.25%29%20wifky%200.01%20%E5%85%AC%E9%96%8B.html">(2005.09.25) wifky 0.01 公開</a></li>
+<li><a href="%282008.12.27%29%20%E7%AC%AC%E4%BA%8C%E3%82%B5%E3%82%A4%E3%83%89%E3%83%90%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2008.12.27) 第二サイドバープラグインを公開しました</a></li>
+<li><a href="%282008.12.27%29%20%E7%AC%AC%E4%BA%8C%E3%82%B5%E3%82%A4%E3%83%89%E3%83%90%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2008.12.27) 第二サイドバープラグインを公開しました</a></li>
+</ul>
+<!-- ls:end -->
+<h4 id="%E4%BE%8B%EF%BC%9A%E3%81%95%E3%82%89%E3%81%AB%E6%9B%B4%E6%96%B0%E6%97%A5%E6%99%82%E3%82%82%E5%87%BA%E3%81%99">例：さらに更新日時も出す</h4>
+<pre><code>    ((ls -l -5))
+</code></pre>
+<!-- ls(-l -5):begin -->
+<ul>
+<li><a href="%282005.09.25%29%20wifky%200.01%20%E5%85%AC%E9%96%8B.html">(2005.09.25) wifky 0.01 公開</a></li>
+<li><a href="%282005.09.25%29%20wifky%200.01%20%E5%85%AC%E9%96%8B.html">(2005.09.25) wifky 0.01 公開</a></li>
+<li><a href="%282005.09.25%29%20wifky%200.01%20%E5%85%AC%E9%96%8B.html">(2005.09.25) wifky 0.01 公開</a></li>
+<li><a href="%282008.12.27%29%20%E7%AC%AC%E4%BA%8C%E3%82%B5%E3%82%A4%E3%83%89%E3%83%90%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2008.12.27) 第二サイドバープラグインを公開しました</a></li>
+<li><a href="%282008.12.27%29%20%E7%AC%AC%E4%BA%8C%E3%82%B5%E3%82%A4%E3%83%89%E3%83%90%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2008.12.27) 第二サイドバープラグインを公開しました</a></li>
+</ul>
+<!-- ls:end -->
+<h4 id="%E4%BE%8B%EF%BC%9A%E6%96%B0%E3%81%97%E3%81%84%E3%82%82%E3%81%AE%E3%81%8B%E3%82%89%EF%BC%95%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%A0%E3%81%91%E5%87%BA%E3%81%99">例：新しいものから５ページだけ出す</h4>
+<pre><code>    ((ls -l -t -r -5))
+</code></pre>
+<!-- ls(-l -t -r -5):begin -->
+<ul>
+<li><a href="%282005.09.25%29%20wifky%200.01%20%E5%85%AC%E9%96%8B.html">(2005.09.25) wifky 0.01 公開</a></li>
+<li><a href="%282005.09.25%29%20wifky%200.01%20%E5%85%AC%E9%96%8B.html">(2005.09.25) wifky 0.01 公開</a></li>
+<li><a href="%282005.09.25%29%20wifky%200.01%20%E5%85%AC%E9%96%8B.html">(2005.09.25) wifky 0.01 公開</a></li>
+<li><a href="%282008.12.27%29%20%E7%AC%AC%E4%BA%8C%E3%82%B5%E3%82%A4%E3%83%89%E3%83%90%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2008.12.27) 第二サイドバープラグインを公開しました</a></li>
+<li><a href="%282008.12.27%29%20%E7%AC%AC%E4%BA%8C%E3%82%B5%E3%82%A4%E3%83%89%E3%83%90%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2008.12.27) 第二サイドバープラグインを公開しました</a></li>
+</ul>
+<!-- ls:end -->
+<p>-t -r -l 全てを指定すると、IndexPage と（ヘッダを除いて）同じ内容になります。</p>
+<h3 id="4-%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%9F%E3%83%9A%E3%83%BC%E3%82%B8">4. 最近更新したページ</h3>
+<pre><code>    ((recent 表示件数))
+</code></pre>
+<p>表示件数を省略すると、全ページ表示します。</p>
+<pre><code>    ((ls -l -t -表示件数))
+</code></pre>
+<p>と同じです。</p>
+<h3 id="5-%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88">5. コメント</h3>
+<pre><code>    ((comment [-オプション] [拡張子] [キャプション文字列]))
+
+    ((comment))
+    ((comment 1)) … 複数設ける場合、拡張子を指定する
+    ((comment -f)) … 表示のみ。コメント追加はなし。
+    ((comment 1 コメント)) … 拡張子の後にキャプション文字列も指定可能
+    ((comment -r)) … 新しいものから順に表示(1.5.11_0 以降)
+</code></pre>
+<p>コメントと入力欄を表示します。</p>
+<ul>
+<li>コメントは凍結したページにも付けられます。</li>
+<li>コメントの本文は、comment.0 というファイルに保管されます。</li>
+<li>引数を付けた場合は、comment.引数 というファイルに保管されます。</li>
+</ul>
+<!-- comment(0):begin -->
+<p><strong>Damian</strong> I colnstantly emailed this weblog post pag to all my contacts,<br />
+becaue iif liuke to read it next my friencs will too.</p>
+<p>xnxx</p>
+<p>Check out my web page: website (<a href="https://full.xvideosfap.cc/">full.xvideosfap.cc</a>) (2026/11/11 05:37:44)</p>
+<!-- comment:end -->
+<!-- comment(1):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+<h5 id="%E6%B3%A8%E6%84%8F">注意</h5>
+<ul>
+<li>コメントは同じID(=引数)で、複数行設けても、一度しか表示されません。</li>
+</ul>
+<h3 id="6-%E5%BC%B7%E5%88%B6%E6%94%B9%E8%A1%8C">6. 強制改行</h3>
+<pre><code>    ((br))
+</code></pre>
+<p>&lt;br /&gt;になります。</p>
+<pre><code>    ((clear))
+</code></pre>
+<p>&lt;br clear=&quot;all&quot; /&gt;になります。</p>
+<h3 id="7-%E3%82%B5%E3%82%A4%E3%83%88%E5%90%8D--%E3%83%9A%E3%83%BC%E3%82%B8%E5%90%8D">7. サイト名 , ページ名</h3>
+<pre><code>    ((sitename)) ((pagename))
+</code></pre>
+<p>おのおの「A single file wiki - wifky!」「◇文法【２】.txt」となります。</p>
+<h3 id="8-%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC">8. メニューバー</h3>
+<p>メニューバーを表示します。主にヘッダで使います。</p>
+<pre><code> ((menubar [追加メニュー項目…] ))
+</code></pre>
+<h5 id="%E4%BE%8B">例</h5>
+<pre><code>((menubar))
+
+((menubar [Top|http://www.yahoo.co.jp]))
+</code></pre>
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<ul>
+<li>ヘッダ省略時は画面の一番上に自動で表示されます。</li>
+<li>ヘッダがあるのに、ヘッダ内に記述がない場合、
+ヘッダの直後に表示されます。</li>
+<li>追加メニュー項目は FrontPage リンクの前に書かれます。
+本文と同じような<tt>[…|http://…]</tt>
+形式で記述ください。</li>
+<li>((adminmenu)) も ((menubar)) と同様に機能しますが、
+将来的に廃止予定です。</li>
+</ul>
+<h3 id="9-%E7%89%B9%E6%AE%8A%E6%96%87%E5%AD%97">9. 特殊文字</h3>
+<table>
+<thead>
+<tr>
+<th>ソース</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><tt> ((lt))</tt></td>
+<td>&lt;</td>
+</tr>
+<tr>
+<td><tt> ((gt))</tt></td>
+<td>&gt;</td>
+</tr>
+<tr>
+<td><tt> ((amp))</tt></td>
+<td>&amp;</td>
+</tr>
+<tr>
+<td><tt> ((lp))</tt></td>
+<td>(</td>
+</tr>
+<tr>
+<td><tt> ((rp))</tt></td>
+<td>)</td>
+</tr>
+<tr>
+<td><tt> ((lb))</tt></td>
+<td>[</td>
+</tr>
+<tr>
+<td><tt> ((rb))</tt></td>
+<td>]</td>
+</tr>
+<tr>
+<td><tt> ((v quot))</tt></td>
+<td>&quot;</td>
+</tr>
+<tr>
+<td><tt> ((null))</tt></td>
+<td>(空文字)</td>
+</tr>
+<tr>
+<td><tt> ((ll))</tt></td>
+<td>((</td>
+</tr>
+<tr>
+<td><tt> ((rr))</tt></td>
+<td>))</td>
+</tr>
+<tr>
+<td><code>((bq))</code></td>
+<td>`</td>
+</tr>
+</tbody>
+</table>
+<pre><code>((null
+   null は引数を一切捨てるので、
+   このように複数行にわたる
+   コメントがわりにも使えます。
+))
+</code></pre>
+<h3 id="10%E3%82%A2%E3%82%A6%E3%83%88%E3%83%A9%E3%82%A4%E3%83%B3%E8%A1%A8%E7%A4%BA-wifky-11%E4%BB%A5%E9%99%8D%E3%81%AE%E3%81%BF">10.アウトライン表示 (wifky 1.1以降のみ)</h3>
+<pre><code>    ((outline))
+</code></pre>
+<!-- ((outline)) -->
+<div class="footnotes" role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn:1">
+<p>テキストはここに出ます&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>

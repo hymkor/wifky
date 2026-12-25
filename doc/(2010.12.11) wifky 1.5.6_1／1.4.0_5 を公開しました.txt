@@ -1,0 +1,6 @@
+Windows×ActivePerl下で動作させた場合、凍結ページにコメントを打つとエラーになるという不具合がありましたので、修正しました。
+
+* 開発版(1.5.6_1)
+** http://sourceforge.jp/projects/wifky/releases/50124{wifky_dev (1.5.6_1)}
+* 安定版(1.4.0_5)
+** http://sourceforge.jp/projects/wifky/releases/50125{wifky (1.4.0_5)}

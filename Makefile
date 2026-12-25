@@ -23,15 +23,19 @@ DATDIR?=../wifky.sakura.ne.jp/index.dat
 endif
 MDDIR=$(CURDIR)/doc
 HTMLDIR=$(CURDIR)/docs
+NEWDIR=$(CURDIR)/newdoc
 
 doc:
-	wifky2fs -utc -eucjp -frontpage-to-readme $(DATDIR) $(MDDIR)
+	wifky2fs -nglist "$(CURDIR)/nglist.txt" -menubar "[FrontPage](README.md) [Index](IndexPage.md) [Recent](RecentPage.md)" -utc -eucjp $(DATDIR) $(MDDIR)
+	joinarticles $(MDDIR)/(2*.md $(MDDIR)/FrontPage.md > $(MDDIR)/README.md
 	indexpage -utc $(MDDIR) > $(MDDIR)/IndexPage.md
 	indexpage -utc -r $(MDDIR) > $(MDDIR)/RecentPage.md
 
 docs:
-	for %%I in ($(MDDIR)\*.md) do minipage -readme-to-index -sidebar $(MDDIR)\Sidebar.md $(MDDIR)\Header.md "%%~I" > "$(HTMLDIR)\%%~nI.html"
+	for %%I in ($(MDDIR)\*.md) do minipage -css "./default.css" -readme-to-index -sidebar $(NEWDIR)\Sidebar.md $(MDDIR)\Header.md $(NEWDIR)/caution.md "%%~I" > "$(HTMLDIR)\%%~nI.html"
 	cd "$(HTMLDIR)" && $(MV) "README.html" "index.html"
+
+files:
 	for /D %%I in ($(MDDIR)\*.files) do robocopy "%%~I" "$(HTMLDIR)\%%~nI.files" /E
 
 .PHONY: dist doc docs

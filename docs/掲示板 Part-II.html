@@ -1,0 +1,143 @@
+<!DOCTYPE html><html><head>
+<link rel="stylesheet" href="./default.css" />
+</head><body>
+<div class="main markdown-body">
+<!-- source: 845616465627 -->
+<!-- timestamp: 2008-12-27 21:58:00 -->
+<p><a href="index.html">FrontPage</a> <a href="IndexPage.html">Index</a> <a href="RecentPage.html">Recent</a></p>
+<h1 id="a-single-file-wiki-wifky2pngheaderfilesa-single-file-wiki-wifky2png"><img src="Header.files/A_single_file_wiki_wifky2.png" alt="A_single_file_wiki_wifky2.png" /></h1>
+<p>（本サイトは wifky コンテンツを markdown 経由で HTML 化したため、本来の wifky の表現どおりになっていない場合があります）</p>
+<h2 id="%E6%8E%B2%E7%A4%BA%E6%9D%BF-part-ii">掲示板 Part-II</h2>
+<!-- source: 7b7ccb8a8c4c0205162747d29494 -->
+<!-- timestamp: 2005-11-27 00:00:00 -->
+<p>掲示板を仕切り直しました。前スレは <a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-I.html">こちら！</a></p>
+<!-- comment(euc):begin -->
+<p><strong>hayamadas</strong> 掲示板の凍結機能は、まだ test バージョンのみの実装です。リリースまで少々お待ちくださいませ (2005/09/13 21:02:46)</p>
+<p><strong>ぎ</strong> 0.72で追加されたputencの改行を\nから\r\nに変更してください m(__)m (2005/09/15 10:39:39)</p>
+<p><strong>hayamadas</strong> すみません、とりいそぎ、直しました。 (2005/09/15 14:53:38)</p>
+<p><strong>ぎ</strong> ありがとうございました。 (2005/09/15 19:05:35)</p>
+<p><strong>sava</strong> 本文中に &amp;p= &amp;q= &amp;a= なんかの文字列があると正しく書き込めないようです。リンク内でもダメなので「文法」ページのコピペができないです。 (2005/09/16 16:13:31)</p>
+<p><strong>ぎ</strong> 凍結ページの添付ファイルがパスワードを入れられないために消せなくなっています。putencの副作用なのですが、直し方が難しいですねぇ。(&gt;_&lt;) (2005/09/16 19:53:30)</p>
+<p><strong>hayamadas</strong> すみません。ともに 0.72 くらいでエンバグしてしまったもののようです。とりいそぎ、(あまり格好よい形ではありませんが)修正いたしました。ご報告ありがとうございます。 (2005/09/17 01:26:59)</p>
+<p><strong>amano</strong> ソース読んでみようと思って、エディタで開いてから気づきましたが、私は perl 知らないんだった。。。 (2005/09/23 22:59:19)</p>
+<p><strong>hayamadas</strong> 大丈夫です。Perl 知ってる人でも「読めたもんじゃないよ、このソース」ですから(ぉぃ) (2005/09/24 11:09:51)</p>
+<p><strong>ぎ</strong> 見出しに画像を使うと表示されません。preprocessの引き数不足でーす。  (2005/09/27 21:50:32)</p>
+<p><strong>hayamadas</strong> 画像を見出しにするような邪悪な真似はしてはいけませ～ん…というのは冗談で、さっそく修正いたしました(0.75.1)。詳しいご報告どうもありがとうございます！ (2005/09/28 00:15:24)</p>
+<p><strong>ぎ</strong> (￣□￣; 確かに邪悪かも... (2005/09/28 17:54:03)</p>
+<p><strong>sena</strong> サンドボックスに改造してみた箇所を書いてみました (2005/10/06 15:10:12)</p>
+<p><strong>hayamadas</strong> DTDの修正と<blink>廃止はよいのですが、CSSの外部ファイル化は、利用できないプロバイダ・ブラウザがありますので、残念ながらマージはできかねます。 (2005/10/07 23:34:22)</p>
+<p><strong>hayamadas</strong> ただ、CSS のインラインの書き方が XHTML として誤っているのは、一応認識しております。外出しするのは避けたいので、いっそうのこと HTML 4.0x にまで戻した方がまだよろしいような気もしてきています。まぁ、DTD のところと、<br /> → <br> と直すくらいなんですけどね。 (2005/10/07 23:43:10)</p>
+<p><strong>通りすがり</strong> 最近のゴテゴテしたWikiと比べて、シンプルでとても心が魅かれました。文法がもう少し他のWikiっぽければ良かったのですが。 (2005/10/09 01:41:30)</p>
+<p><strong>hayamadas</strong> できるだけ FSWiki に近くはしたのですが、互換性やら、コダワリもあり、なかなか完全にとはいかない次第です。 (2005/10/09 11:03:32)</p>
+<p><strong>hayamadas</strong> そういえば、最新の文法をマニュアルページに反映しておくのを忘れてました。さっそく書かねば (2005/10/09 11:05:03)</p>
+<p><strong>sena</strong> そーですね。＞CSS。あ、でもマージは意図していないです。 (2005/10/14 22:09:08)</p>
+<p><strong>ぎ</strong> 0.76.5は苦しい印象を持ったのですが、この際、syntax_engineではブロック要素、preprocessではインライン要素と分けてしまえばすっきりしないでしょうか？ (2005/10/18 09:42:33)</p>
+<p><strong>ぎ</strong> プラグインを明確に分けるかどうかが難しいところですが... (2005/10/18 09:44:19)</p>
+<p><strong>iyahaya(hayamadas)</strong> そうですねぇ。「&quot;&quot;」によるブロックやら素タグの blockquote とか center 等を preprocess で扱うようにしたのが、そもそもの間違いかもしれません。 (2005/10/19 22:23:53)</p>
+<p><strong>iyahaya</strong> 使っている人が少ないうちに直しておくのが吉かも…(あ、自分のにっきページが自爆だｗ) (2005/10/19 22:25:51)</p>
+<p><strong>ミスったシービー</strong> FAQのページ（全てのページを凍結する）などで「__」をそのまま示すことを意図されてると思われる箇所が、文法的に解釈されてアンダーラインになって見えます。 (2005/10/21 04:09:26)</p>
+<p><strong>ミスったシービー</strong> これに対し<pre>タグを使いますとコラム状？独立した段落になってしまいます。<pre>タグを使わず、インラインで「__」を表示させる方法はありますでしょうか？ (2005/10/21 04:13:59)</p>
+<p><strong>ミスったシービー</strong> ・・・書き忘れましたが、上記のようなことが起こるのは「__」が2回以上現れる場合にです。（1回だけだと、正常に表示されます） (2005/10/21 04:37:08)</p>
+<p><strong>iyahaya</strong> あのページはアンダーライン変換をサポートする前に書いていたんですが、修正が漏れておりました。ご指摘ありがとうございます。 (2005/10/22 12:18:43)</p>
+<p><strong>iyahaya</strong> アンダースコア二つを変換させない方法としては、((v #95))と実体参照プラグインでコード指定するか、あるいは <em>((null))</em> みたいに間にヌルプラグインを挟み込むなどの方法があります。でも、ちと美しくないですね(汗) (2005/10/22 12:22:13)</p>
+<p><strong>ミスったシービー</strong> ご回答ありがとうございます。プラグイン用のPerlスクリプト外部ファイルが要るかと思っていたのですが、_((null))_だと手軽にできますね。 (2005/10/22 14:24:59)</p>
+<p><strong>ミスったシービー</strong> あと「後悔先立たず・・・」でも_意図と違うであろうアンダーラインがあります（小出しになってしまいすいません。私の気づいた範囲ではこれで全部です）。蛇足ながら・・・ (2005/10/22 14:55:44)</p>
+<p><strong>nii.n</strong> すみません，教えて君です。localhostにインストールする場合，wifky.pl１行目のパス指定は具体的にどう書くのでしょうか。Windows2000Pro機の&quot;d:\Perl&quot;にActivePerlを導入済みで，現状ブラウザで&quot;http://localhost/wifky/&quot;を覗くとディレクトリ配下のファイル一覧にwifky.plがリストされる状態です。webサーバはApache/Tomcatです。 (2005/10/25 13:46:14)</p>
+<p><strong>あっさん</strong> http://localhost/wifky/wifky.plでアクセスするとどうなりますか。 (2005/10/25 20:12:47)</p>
+<p><strong>nii.n</strong> 説明不足で失礼しました。OperaやSlepnir(Gecko)ではソースがそのままテキスト表示され，SlepnirのIEコンポだと[開く][保存]のDialogが出てきます。ActivePerlが働いていないのでしょうか。コマンドプロンプトで&quot;C:\Tomcat4.1\webapps\wifky&gt;wifky.pl&quot;のように叩くと，コマンドプロンプト上に&quot;Content-type: text/html; charset=EUC-JP <?xml version="1.0" encoding="EUC-JP"?> &lt;!DOCTYPE……&quot;のようにXHTMLが展開されます。 (2005/10/25 22:05:18)</p>
+<p><strong>ミスったシービー</strong> たぶん #!d:/Perl でいいのでは。うちでは「c:\usr\local\bin」にperl.exeがあるのですが、 #!/usr/local/bin/perl もしくは #!c:/usr/local/bin/perl で動作しております。 (2005/10/26 00:52:45)</p>
+<p><strong>ミスったシービー</strong> いまcドライブ以外に perl.exe を入れて試してみたところ、うまくいきませんね。すいません。 (2005/10/26 01:13:07)</p>
+<p><strong>ミスったシービー</strong> さらにちょっと間違えてました。仮に c:\Perl にperl.exeがあるのなら、「#!/Perl」ではなく、「#!/Perl/perl」ですね。perl.exe のある場所ですが、Perlを導入したフォルダのなかの bin のなかにあるかもしれませんので、その場合は「#!/Perl/bin/perl」などに適宜修正してください。 (2005/10/26 01:19:37)</p>
+<p><strong>iyahaya</strong> ミスったシービーさん、ありがとうございます。localhost では ANHTTP でしかテストしたことがなかったので、状況がつかみきれてないんですが、勉強がてら Apache を導入してみます(どきどき)。 (2005/10/26 07:32:40)</p>
+<p><strong>iyahaya</strong> ところで、ちょっと外しているかもしれませんが、もしかして、拡張子を cgi とかに変えたら動作したりしないでしょうか？ デフォルトで pl 拡張子が CGI と認識しない設定のプロバイダもあるということなので、Apache のデフォルト設定がそうなのかもしれませんし(確認済みでしたら、すみません) (2005/10/26 07:38:51)</p>
+<p><strong>TEM</strong> 箇条書きの * と + を混在させると先頭のしか反映されませんね。 (2005/10/26 11:47:41)</p>
+<p><strong>nii.n</strong> 皆さまご指導ありがとうございます。perl.exeの拡張子を除いたフルパスを書くと理解しました。リトライは夜半以降になりますが，追ってリポート致します。あの，本件のためにわざわざApacheを試してくださるには及びませんので，お時間を取らないようお願いします。＞管理者さま。 (2005/10/26 11:57:48)</p>
+<p><strong>iyahaya</strong> To TEM様: ずばり、それは仕様です。またの名を手抜きとも言います。 (2005/10/26 17:01:06)</p>
+<p><strong>nii.n</strong> @ITの記事（ttp://www.atmarkit.co.jp/fjava/javatips/083container012.html）に拠りますと，TomcatはデフォルトでCGIを動かさないようです。申し訳ないことにぼくはこの辺りからして不案内なので，片眉剃って修行して参ります。まことに面目ない。 (2005/10/26 23:50:39)</p>
+<p><strong>nii.n</strong> 2005/10/25にWindows機のlocalhostに導入する場合のwifky.plの修正法を質問した者です。どうやらFrontPageが出るようになりました。ウチではD:\Perl\bin\にperl.exeがあって，１行目の指定を&quot;#!D:/Perl/bin&quot;として稼動しております。お騒がせいたしました。 (2005/11/16 23:00:11)</p>
+<p><strong>iyahaya</strong> ご報告どうもありがとうございます。起動できて何よりです。 (2005/11/18 01:11:11)</p>
+<!-- comment:end -->
+</div><!-- "main" -->
+<div class="sidebar markdown-body">
+<h3 id="%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84">コンテンツ</h3>
+<ul>
+<li><a href="https://github.com/hymkor/wifky">GitHubレポジトリ</a>
+<ul>
+<li><a href="https://github.com/hymkor/wifky/releases">リリースファイル</a></li>
+<li><a href="https://github.com/hymkor/wifky/discussions/2">OSDNよりの移行漏れなど</a></li>
+</ul>
+</li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%91%E3%80%91.html">◇文法【１】</a></li>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+<li><a href="%E3%83%98%E3%83%83%E3%83%80%E3%83%BB%E3%83%95%E3%83%83%E3%82%BF%E3%83%BBCSS.html">ヘッダ・フッタ・CSS</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89.html">セキュリティーガイド</a></li>
+<li><a href="%E7%AE%A1%E7%90%86%E8%80%85%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A7%A3%E8%AA%AC.html">管理者メニュー解説</a></li>
+<li><a href="%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%B9%E3%83%88.html">プラグインリスト</a></li>
+</ul>
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9">最近のニュース</h3>
+<!-- recentdiary:begin -->
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+</ul>
+<!-- recentdiary:end -->
+<h3 id="%E6%9C%80%E8%BF%91%E3%81%AE%E6%9B%B4%E6%96%B0">最近の更新</h3>
+<!-- recentdays:begin -->
+<ul>
+<li>2026/11/10
+<ul>
+<li><a href="%E2%97%87%E6%96%87%E6%B3%95%E3%80%90%EF%BC%92%E3%80%91.html">◇文法【２】</a></li>
+</ul>
+</li>
+<li>2025/08/06
+<ul>
+<li><a href="%E6%8E%B2%E7%A4%BA%E6%9D%BF%20Part-VIII.html">掲示板 Part-VIII</a></li>
+</ul>
+</li>
+<li>2025/04/08
+<ul>
+<li><a href="%282025.04.08%29%20wifky%201.6.0_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.04.08) wifky 1.6.0_1 を公開しました</a></li>
+</ul>
+</li>
+<li>2025/03/19
+<ul>
+<li><a href="%282012.09.29%29%20wifky%201.5.11_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.09.29) wifky 1.5.11_1 を公開しました</a></li>
+<li><a href="%282012.10.08%29%20wifky%201.5.11_2%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2012.10.08) wifky 1.5.11_2 を公開しました</a></li>
+<li><a href="%282025.03.19%29%20wifky.nyaos.org%20%E3%82%92%20Fancy-URL%20%E5%8C%96%E3%81%97%E3%80%81https%20%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky.nyaos.org を Fancy-URL 化し、https 対応しました</a></li>
+<li><a href="%282025.03.19%29%20sourceforge%EF%BC%8FOSDN%20%E2%86%92%20GitHub%20%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E7%9D%80%E6%89%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) sourceforge／OSDN → GitHub への移行に着手しました</a></li>
+<li><a href="%282025.03.19%29%20wifky%201.5.13_4%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2025.03.19) wifky 1.5.13_4 を公開しました</a></li>
+<li><a href="%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.html">インストールについて</a></li>
+<li><a href="%5BQ%5D%20Forbidden%EF%BC%9A%20The%20server%20refuse%20to%20browse%20the%20page%20%E3%81%A8%E3%81%AA%E3%82%8B.html">[Q] Forbidden： The server refuse to browse the page となる</a></li>
+<li><a href="Footer.html">Footer</a></li>
+<li><a href="Sidebar.html">Sidebar</a></li>
+</ul>
+</li>
+<li>2025/03/18
+<ul>
+<li><a href="%282013.01.14%29%20wifky%201.5.11_6%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.01.14) wifky 1.5.11_6 を公開しました</a></li>
+<li><a href="%282013.05.07%29%20wifky%201.5.13_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2013.05.07) wifky 1.5.13_1 を公開しました</a></li>
+<li><a href="%282023.01.27%29%20wifky.pl%201.5.13_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2023.01.27) wifky.pl 1.5.13_3 を公開しました</a></li>
+</ul>
+</li>
+<li>2023/02/23
+<ul>
+<li><a href="FrontPage.html">FrontPage</a></li>
+</ul>
+</li>
+<li>2020/04/11
+<ul>
+<li><a href="%282020.04.11%29%20hmarks.pl%201.14_3%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F.html">(2020.04.11) hmarks.pl 1.14_3 を公開しました</a></li>
+<li><a href="%282020.04.11%29%20expire.pl%200.3_1%20%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82.html">(2020.04.11) expire.pl 0.3_1 を公開しました。</a></li>
+</ul>
+</li>
+</ul>
+<!-- recentdays:end -->
+</div><!-- "sidebar" -->
+</body></html>
