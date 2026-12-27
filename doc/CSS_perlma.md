@@ -555,3 +555,10 @@ h3 sup.fn a:link { color: #00f; }
 h3 sup.fn a:visited { color: #50f; }
 h4 sup.fn a:link { color: #00f; }
 h4 sup.fn a:visited { color: #50f; }
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

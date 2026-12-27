@@ -111,3 +111,10 @@ ${foo} を配列名と 認識しちゃうみたい
 以上、更新履歴終わり
 バグリポート ありがとうございました ≫Daichan様
 )) -->
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

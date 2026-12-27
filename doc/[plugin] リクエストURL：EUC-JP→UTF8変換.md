@@ -25,3 +25,10 @@ URL引数扱いしてしまうものがあります。
 
 当プラグインでは、おまけ機能として、ページ名に「#」が含まれていたら、
 「#」以上をカットして、本来の URL へ転送する機能を盛り込んでいます。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

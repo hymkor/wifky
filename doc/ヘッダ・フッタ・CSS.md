@@ -20,3 +20,10 @@
 Tools の「pagename or url for CSS」で別のページを指定することも出来ます。
 
 本文部分は body というクラスの div タグで囲まれています。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

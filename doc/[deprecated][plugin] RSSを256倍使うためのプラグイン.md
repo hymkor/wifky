@@ -21,3 +21,10 @@ RSSリーダー上でも再現するプラグインです。
 ### ダウンロード
 
 * [rss256.pl](%5Bdeprecated%5D%5Bplugin%5D%20RSSを256倍使うためのプラグイン.files/rss256.pl)
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

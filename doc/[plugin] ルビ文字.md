@@ -39,3 +39,10 @@ IE , Firefox 以外のブラウザでは、ルビ文字列とならず、
 ### ダウンロード
 
 [cssruby-20060603.zip](%5Bplugin%5D%20ルビ文字.files/cssruby-20060603.zip)
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

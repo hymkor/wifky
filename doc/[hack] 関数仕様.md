@@ -247,3 +247,10 @@ GET/POST を問わない。
 | 戻り値  |  変換結果文字列。 
 
 ソース内のインライン要素の変換を行った結果を戻り値で返す。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

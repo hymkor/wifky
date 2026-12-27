@@ -132,3 +132,10 @@ wifkyFarm 利用中のディレクトリ構成は、デフォルトでは次の�
         * そのために、基本 URL の末尾に / を付けるようにした。
     * 親wifkyのページに対し `` [[ラベル|ページ名|]] `` と
    サブサイトを 0 文字にすることでリンクできるようにした。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

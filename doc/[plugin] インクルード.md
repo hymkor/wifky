@@ -41,3 +41,10 @@
     * 0.75 における print_page 関数の仕様変更に対応。
 * 2005.09.03 1.0
     * 初版リリース
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

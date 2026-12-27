@@ -31,3 +31,10 @@ hogehoge-0.9.zip の方のリンクになってしまいますので、御注意
 
 * 0.1 (2012.02.13)
     * 初版
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

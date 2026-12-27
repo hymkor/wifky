@@ -13,6 +13,11 @@
 * [掲示板&#x0020;Part-IX](掲示板%20Part-IX.md)
 
 <!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
 **はやま** 量もそこそこ溜ってきましたので、ページを改めました。 (2010/04/24 12:40:23)
 
 **いのっち** \\サーバ名\abcフォルダ\xyz.pdf・・・のようにファイルサーバへのリンクはできますでしょうか？ (2010/05/19 09:50:05)
@@ -155,3 +160,6 @@ ttp://wifky.sourceforge.jp/cgi-bin/index.cgi?p=%5Bplugin%5D+%B8%AB%BD%D0%A4%B7%A
 **ささき** ありがとうございます。 (2012/09/07 08:53:36)
 
 <!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

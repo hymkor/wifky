@@ -94,3 +94,10 @@
 * 1.1 (2005/09/04)
 * 1.2 (2008/04/30)
     * ソースを最近の書き方に改める。機能に変更はなし。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

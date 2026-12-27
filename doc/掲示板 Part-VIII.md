@@ -11,6 +11,11 @@
 * [掲示板&#x0020;Part-VII](掲示板%20Part-VII.md)
 
 <!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
 **iyahaya** 長くなってまいりましたので、改頁しました。 (2007/11/10 20:11:31)
 
 **worry** 大学の講義で紹介されて利用させていただいています。  
@@ -366,3 +371,6 @@ ubuntuのapache2上では問題ないのでサーバー側の問題のようで�
 **iyahaya** SPAM もあるので、掲示板はいったん閉じます。不具合などありましたら、https://github.com/hymkor/wifky の issue の方へよろしく (2025/08/06 11:54:39)
 
 <!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

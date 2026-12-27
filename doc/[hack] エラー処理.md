@@ -15,3 +15,10 @@
 ```
 
 のように、ユーザに見せたい部分だけを !～! で囲む。そうすると、行番号・ファイル名などの表示は抑制される。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

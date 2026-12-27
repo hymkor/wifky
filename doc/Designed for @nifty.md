@@ -43,3 +43,10 @@ wifky は、nifty の @homepage で動作することを念頭において開発
 * [
 &#x0020;&#x0020;&#x0020;スクリプティング言語資料室(仮)&#x0020;内の&#x0020;Perl&#x0020;5.005.03付属のドキュメントの邦訳](http://www.kt.rim.or.jp/%7ekbk/perl5.005/index.html)
 で確認すると、ほぼ確実と思われます。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

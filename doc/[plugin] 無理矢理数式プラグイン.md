@@ -21,3 +21,10 @@ HTML のタグだけで、無理矢理、数式を表現しようという無茶
 ![teximg.gif](%5Bplugin%5D%20無理矢理数式プラグイン.files/teximg.gif)<br clear />
 
 みたいになります。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

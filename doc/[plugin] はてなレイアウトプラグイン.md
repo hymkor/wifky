@@ -44,3 +44,10 @@ dl,ol,ul{ text-align:left }
 * 今回はレイアウト変更機能を使っただけなので、
   wifky.pl 側の関数の横取りなどを使えば、もうちょっと改良できるはず…。
   ぼちぼち改善してまいります。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

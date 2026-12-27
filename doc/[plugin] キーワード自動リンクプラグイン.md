@@ -43,3 +43,10 @@
     * 既存の`` ```～``` `` 等による凍結箇所を文字化けさせてしまう不具合を修正。
 * 2006.06.22
     * 初版
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

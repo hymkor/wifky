@@ -26,3 +26,10 @@ PATH_QUERY: /index.cgi
 より、WAF を一時的に無効にすれば回避できます。
 
 誤認識となる理由は不明ですが、文字コードを EUC-JP としていることが関係しているかもしれません（UTF8 にすると解消されるかは未検証です）
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

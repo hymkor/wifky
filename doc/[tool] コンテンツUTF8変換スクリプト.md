@@ -125,3 +125,10 @@ EUC-JP 版のディレクトリを再認識するようになります。
 ### 最後に
 
 ご利用は計画的に…
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

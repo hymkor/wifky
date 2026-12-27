@@ -17,3 +17,10 @@ wifky 1.3以降を必要とします。
    このチェックが無い場合は管理者モードになっている時だけ、有効になります。
 * target value on editing
   * 「_blank」などを設定すると別のウインドウ(タブ)で編集画面が開きます。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

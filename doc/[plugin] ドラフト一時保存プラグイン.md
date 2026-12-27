@@ -62,3 +62,10 @@
     * wifky-1.5.9 で Help ページが表示されなくなっていた問題を修正
 * 0.1_0 (2009.03.21) [draft-0.1.zip](%5Bplugin%5D%20ドラフト一時保存プラグイン.files/draft-0.1.zip)
     * 初版
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

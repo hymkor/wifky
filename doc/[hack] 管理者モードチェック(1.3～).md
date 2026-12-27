@@ -69,3 +69,10 @@ $::action_plugin{'アクションプラグインの名前'} = sub{
   引数を引き継げなくなります。
 * ドキュメント上、要本体1.3以降と述べていれば、
   1.2 対応は必須ではありません。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

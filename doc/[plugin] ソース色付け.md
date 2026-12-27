@@ -18,3 +18,10 @@ wifky.pl と同列に配置の上、当プラグインをインストールし�
 ### 関係リンク
 
 * [MOONGIFT:&#x0020;&#187;&#x0020;ソースコードの色づけを行う「Google&#x0020;Code&#x0020;Prettify」:オープンソースを毎日紹介](http://www.moongift.jp/2009/01/google_code_prettify/)
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

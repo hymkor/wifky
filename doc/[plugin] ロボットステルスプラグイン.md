@@ -30,3 +30,10 @@ http://www.openspc2.org/userAgent/
 設定画面を開いて、登録を解除してください。
 (Mozilla という単語を含むエージェントに限り、
  a=tools,a=preferences のアクセスを許します)
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

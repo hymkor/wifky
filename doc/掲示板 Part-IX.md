@@ -12,6 +12,11 @@
 * [掲示板&#x0020;Part-VIII](掲示板%20Part-VIII.md)
 
 <!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
 **かいはつしゃ** Part-VIII も結構な分量になってきたので、仕切り直しました。 (2009/01/18 15:49:44)
 
 **himajin** 開発ご苦労様です。  
@@ -137,3 +142,6 @@ $::inline_plugin {'Main'} = sub
 **pogepoge** 返信ありがとうございます。どうもサーバー側の設定で、CGIからディレクトリの削除、ファイルの削除ができないようです。残念ながらこの設定を管理者に変えてもらうことは到底無理なようです。 (2010/01/26 23:20:28)
 
 <!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

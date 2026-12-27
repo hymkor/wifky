@@ -50,3 +50,10 @@ mvindex.pl では、ナビゲーションバーなど、一部のリンクにつ
 プラグインロードのタイミングの都合、書換えられていませんでした。
 index.plg では、グローバル変数設定前に読み込まれるため、
 全てのリンクが ディレクトリ宛てに書換えられます。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

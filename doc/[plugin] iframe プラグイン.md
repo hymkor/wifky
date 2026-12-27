@@ -46,3 +46,10 @@ iframe はどんなページのサイドに表示される時も、
 常に正常表示されなければいけませんが、
 非凍結ページの横に表示される場合、
 エラー状態になっていました。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

@@ -101,3 +101,10 @@ Transfer-Encoding: chunked
 * 0.3 (2009/01/17)
     * EUC-JP環境で動かない不具合を修正
     * Yahoo!blog との送~~受~~信ができなかった不具合を修正
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

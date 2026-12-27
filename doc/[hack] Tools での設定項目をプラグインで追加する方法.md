@@ -83,3 +83,11 @@
 ```
 
 [^qhpp0]: 実体は「$::config{$_[0]} \&\& $::config{$_[0]} ne 'NG' ;」です
+
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

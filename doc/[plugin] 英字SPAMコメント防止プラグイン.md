@@ -20,3 +20,10 @@
    スクリプトの名前を変えただけです)
 * 2009.01.19
   * UTF-8 対応(EUC-JP/UTF-8 は自動判別)
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

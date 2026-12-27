@@ -42,3 +42,10 @@
     * 虫繕：サニタイズ漏れ
 * 2006/06/25
     * 虫繕：hidden 内の本文のWiki文法に対して加工処理が働いてしまう問題に対応(フォーム文字列を凍結させることで対応)
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

@@ -10,6 +10,13 @@
 * [掲示板&#x0020;Part-VI](掲示板%20Part-VI.md)
 
 <!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+続きは、最新の [掲示板](掲示板.md) へ
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
 **iyahaya** 複数行バージョンとなって、掲示板 Part-VII が開始です。よろしくお願いいたします。 (2006/07/29 22:23:12)
 
 **Daichan** バージョンアップ有難うございます。早速アップデートしました。  
@@ -468,4 +475,4 @@ http://wifky.sourceforge.jp/cgi-bin/index.cgi?p=%5Bplugin%5D+%C7%A4%B0%D5%CA%B8%
 <!-- comment:end -->
 
 
-続きは、最新の [掲示板](掲示板.md) へ
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

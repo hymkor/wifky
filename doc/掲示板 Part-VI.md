@@ -15,6 +15,16 @@
 * [掲示板&#x0020;Part-V](掲示板%20Part-V.md)
 
 <!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+[^qfza0]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/~~
+[^qfza1]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/forums/~~
+[^qfza2]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/tracker/~~
+
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
 **iyahaya** ということで、改頁です。ページをリネームする時にうっかり Part-IV を上書きしてしまったのは秘密です。(引越しの際のバックアップがあってよかった) (2006/06/28 23:46:36)
 
 **NoGood** すいません 3/3 no (2006/06/29 03:25:59)
@@ -284,6 +294,4 @@
 <!-- comment:end -->
 
 
-[^qfza0]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/~~
-[^qfza1]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/forums/~~
-[^qfza2]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/tracker/~~
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

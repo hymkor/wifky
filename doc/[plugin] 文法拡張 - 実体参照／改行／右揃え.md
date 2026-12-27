@@ -38,3 +38,10 @@ Syntax extender 0.1
 □ Enable to use Entity References (\&#...;)
 □ Enbale to replace \>\>...\>\> to \<div align="right"\>...\</div\>
 \>8
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

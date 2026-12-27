@@ -45,3 +45,10 @@ div.sidebar2{float:left; width:20% ; word-break: break-all;font-size:90%;margin-
     * 初版
 * 0.2 (2009.01.18)
     * `` ((outline)) `` に第二サイドバーの項目が出てしまう問題を修正
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

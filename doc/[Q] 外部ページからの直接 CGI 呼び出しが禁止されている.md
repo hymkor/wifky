@@ -38,3 +38,10 @@ CGI 向けリクエストは拒否されてしまいます。
 
 [本件についての検証](http://qwerty777.s57.xrea.com/sblog/eid219.html)に
 ご協力いただきました QWERTY 様に、この場を借りて、お礼申し上げます。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

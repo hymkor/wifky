@@ -20,3 +20,10 @@ au! BufRead,BufNewFile w3mtmp* setfiletype wifky
 w3mtmp* のところは、ファイル名のパターンです。
 w3m 経由で vim を起動させた場合、常に wifky モードと認識するように設定しています。
 他のパターンがある場合は w3mtmp* の箇所を変更してください。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

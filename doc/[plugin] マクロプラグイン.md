@@ -118,3 +118,10 @@ img という名前のマクロコマンド名は使えなくなります。
     * URL向けエンコード機能
     * パラメータ数自動判別
     * プラグインの名前を「素HTML展開プラグイン」から「マクロプラグイン」へ変更
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

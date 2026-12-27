@@ -31,3 +31,10 @@
     * 存在しないページに対するコメントの IP も記録してしまい、ページ数を増やしてしまう問題を修正
 * 0.1 (2010.04.30) [yangwords-0.1.zip](%5Bplugin%5D%20Yet%20Another%20NG%20Words.files/yangwords-0.1.zip)
     * 初版
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

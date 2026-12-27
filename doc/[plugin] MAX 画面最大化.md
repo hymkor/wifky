@@ -5,3 +5,10 @@
 0.79 までのバージョンにあった、[Max] ボタンを再現するプラグインです。[Max] を押下することにより、ヘッダ・フッタ・サイドバーが表示されなくなります。
 
 [max.pl](%5Bplugin%5D%20MAX%20画面最大化.files/max.pl)
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

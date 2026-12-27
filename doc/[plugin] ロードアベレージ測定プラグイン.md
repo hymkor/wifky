@@ -14,3 +14,10 @@
 * 「|」1本あたり、ロードアベレージ 0.1 に相当します。
 * おそらく、Linux 系サーバでしか動きません。
 * サーバ全体の負荷の目安であり、wifky がサーバにかける負荷というわけではありません。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

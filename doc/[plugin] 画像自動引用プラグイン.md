@@ -33,3 +33,10 @@
 が、別に [imgred.com](http://www.imgred.com/) を利用しているわけではありません。
 * サーバ負荷により、ダウンロードできず、タイムアウトしてしまうこともあります。
   あまり、共用サーバでは利用しない方がよいと思われます。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

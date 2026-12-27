@@ -11,3 +11,10 @@ IndexPage から、そのページの更新日時を確認してください。
 変な名前のページが出来てしまう原因は全ては分かりません。
 作者が確認したのは、Perl が core を吐いてしまう時などが
 ありました(Perl が core を吐くそのまた原因も分かっていません)。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

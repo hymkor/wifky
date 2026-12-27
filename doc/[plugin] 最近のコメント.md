@@ -27,3 +27,10 @@
     * コメント本体を `` <span class="comment_body">～</span> `` で囲むようにした。
     * ``dl`` 要素の ``class`` を ``recent_comment`` にした
     * ページ名を囲む ``dt`` 要素の ``class`` を ``commented_page`` にした。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

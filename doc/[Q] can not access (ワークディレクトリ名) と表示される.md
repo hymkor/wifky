@@ -28,3 +28,10 @@ Sourceforge.jp のように、suexec されていない CGI 実行環境の場�
 (go+w とするは、極めて危険ではあるのですが…)
 
 逆に、``chmod a+rwx .`` などとワークディレクトリの親を CGI から書き込み可能状態にして、wifky がワークディレクトリを自動作成できるようにしてしまうと、**ワークディレクトリが CGI 実行ユーザの所有物になり、プラグインなどを置けなくなってしまう**怖れがあります。ご注意ください。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

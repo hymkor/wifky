@@ -51,3 +51,10 @@ comment.0 や referer.txt ごと消してやればよいのですが、
 * 0.3 (2008.03.02)
     * wifky 1.3 の管理者モードに対応
     * コメントを個別削除した後に、改めてコメントすると、それが最後のコメントにくっついてしまう不具合を修正
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

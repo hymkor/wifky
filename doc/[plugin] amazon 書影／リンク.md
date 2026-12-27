@@ -115,3 +115,11 @@ amazon.co.jp へ http で接続しにゆきます。
     * デフォルトの amazon プロクシーを forgot.uh-oh.jp より wifky.sourceforge.jp へ変更
 
 [^3oip0]: 開発者が契約していたホスティングサービス解約のためです。ドメインがサービス会社所有のものであるため、新しく契約するサービスにそのまま持ってゆくことができませんでした。すみません。ということで、契約関係なしに、半永久的に無償で借りられる、sourceforge.jp の方へ移転しました
+
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

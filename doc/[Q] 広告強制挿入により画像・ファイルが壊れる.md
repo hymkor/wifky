@@ -80,3 +80,10 @@ __END__
 
 XREA 向け対応の情報を報告いただきました、QWERTY 様に感謝いたします。
 ありがとうございます。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

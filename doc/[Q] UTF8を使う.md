@@ -43,3 +43,10 @@ $::charset  = "UTF-8";
 ただし、1.4以前で既に UTF-8 化して運用していたコンテンツを、
 1.5 以降で引き継ぐ場合は、ワークディレクトリ名の拡張子を「``.dat``」から
 「``.d``」へ変えるだけで Ok です。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

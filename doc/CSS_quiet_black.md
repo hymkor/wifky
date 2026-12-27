@@ -723,3 +723,10 @@ form.update span.checkbox.hidediary {
 div.comment form {
         margin-top: 0em;
 }
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

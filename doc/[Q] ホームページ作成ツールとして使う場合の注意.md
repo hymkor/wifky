@@ -26,3 +26,10 @@ CSS で属性 adminmenu に display:none; という設定を加えます。
 * どうせ、スタイルシートをはがせば、見えてしまう。
   <br />(それで確認できれば、十分満足)
 * ツールというのは使ってもらえてナンボ。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

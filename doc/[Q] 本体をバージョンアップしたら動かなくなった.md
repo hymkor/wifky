@@ -10,3 +10,10 @@ wifky の新旧の非互換性のために、誤動作する可能性があり�
 
 もし、そのようなプラグインがありましたら、
 [掲示板](掲示板.md)などへ御連絡いただけますと、たすかります。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

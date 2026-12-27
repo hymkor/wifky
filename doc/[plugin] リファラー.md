@@ -33,3 +33,10 @@
     * ページ名を正常に取得できないというバグを修正
     * 表示のエスケープ漏れ対応
     * class="referer" を指定するようにした。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

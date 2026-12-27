@@ -19,3 +19,10 @@ wifky 1.1向けです。
 
 * Prefix…,Postfix… 双方が未定義の場合、機能は off になります。
 * 静的URLプラグインとの併用時に、うまく動作しなかったという報告があります(調査中)
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

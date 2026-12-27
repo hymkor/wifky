@@ -25,3 +25,10 @@ Tools → viewsource.pl で表示されるテキストエリアの中に、
 * ソース公開ページについては、メニューバーに自動的に「Source」
   という項目が追加されます。
 * `` ((viewsource メッセージ)) `` でページ内から明示的にリンクを張ることもできます。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

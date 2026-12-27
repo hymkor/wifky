@@ -9,3 +9,10 @@
 「<tt>__</tt>」や拡張子(.)を名前に含むファイルを READONLY にすると、
 管理者でも添付ファイルを削除できなったり、
 管理者パスワードを変更できなくなるので、注意ください。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

@@ -14,3 +14,10 @@
 などという URL を指定します。
 一般に \<iframe\> などで他のページから、
 wifky 出力を参照するなどして使います。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

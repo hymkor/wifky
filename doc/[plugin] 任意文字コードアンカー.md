@@ -15,3 +15,10 @@
   EUC-JP変換する時は「-e」を URL の前に書いてください。
 * 日本語ドメインは残念ながら未対応です(punycodeという別のコードであるためです)
 * 第二引数の被リンク文字列は省略可能です。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

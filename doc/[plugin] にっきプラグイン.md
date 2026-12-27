@@ -339,3 +339,11 @@ wifky 0.81 で、リンクアンカーを含む標題が RSS 上で化けるよ�
 [^ioss0]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/files/~~
 [^ioss1]: Link removed for security reasons: ~~h<!-- -->ttp://sourceforge.jp/projects/wifky/files/~~
 [^ioss2]: p=FrontPage という指定を明示的に入れてはいけません
+
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

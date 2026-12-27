@@ -61,3 +61,10 @@ wifky を SQL*Plus の如く、Oracle のフロントエンドとして使うた
 
 * ※ がついた項目は Windows 上の Oracle Server では指定しなくて Ok です。
 * サーバが Windows の場合、一度、httpd を再起動させる必要があります。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

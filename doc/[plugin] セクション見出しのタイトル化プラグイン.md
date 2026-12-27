@@ -12,3 +12,10 @@
 設置しておくと、ブックマークなどの際に便利です。
 
 作成におきまして、かの「謎JavaScript」を参考にさせていただきました。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

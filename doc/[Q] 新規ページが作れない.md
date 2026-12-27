@@ -8,3 +8,10 @@ wifky はワークディレクトリを自動で作成しますが、
 
 FTP ツールで、wifky.dat のパーミッションを確認して、
 適正なものに変えてみてください。
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

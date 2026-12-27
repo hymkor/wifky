@@ -144,3 +144,10 @@
 * どんな名前にユーザが rename してもよい。
     * $0 を元にスクリプトファイル名・ワークディレクトリ名を生成させる。
     * スクリプトファイル名を直書きするのは、署名欄のみ
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

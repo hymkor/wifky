@@ -15,3 +15,10 @@ wifky 1.4 と 1.5の違い
 ----
 
 [旧安定版(1.2)&#x0020;と新安定版(1.4)との違い](旧安定版%281.2%29%20と新安定版%281.4%29との違い.md)
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

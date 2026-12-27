@@ -35,3 +35,10 @@ sub my_print_form{
 ちなみに、型グロブは、関数名だけでなく、同じ名前の変数名も
 合わせて差し交わってしまいますので、気をつけてください。
 (もっとも、グローバル変数と同じ名前の関数はあまりないと思いますが)
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

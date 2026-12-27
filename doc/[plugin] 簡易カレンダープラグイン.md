@@ -43,3 +43,10 @@
 * 0.1_0 (2013.03.16)
     * 初版
 [tcalendar-0.2_0.zip](%5Bplugin%5D%20簡易カレンダープラグイン.files/tcalendar-0.2_0.zip)
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->

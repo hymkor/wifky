@@ -40,3 +40,10 @@
     * p=指定による個別ファイル表示の時の`` ((prev)) ``,`` ((next)) `` は常に名前順に前後のページを差すようにした。
 * (2013.03.10) 0.1
     * 初版
+<!-- timestamp: 2025-03-19 14:22:43 -->
+<!-- comment(0):begin -->
+<!-- comment not found -->
+<!-- comment:end -->
+
+
+<!-- ((on_nikky prevday)) --> | <!-- ((on_nikky nextday)) -->
