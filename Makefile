@@ -11,6 +11,9 @@ else
     MV=mv
 endif
 
+usage:
+	@echo $(MAKE) dist, doc or docs
+
 VERSION:=$(shell git describe --tags 2>$(NUL) || echo v0.0.0)
 
 dist:
@@ -32,8 +35,8 @@ doc:
 	indexpage -utc -r $(MDDIR) > $(MDDIR)/RecentPage.md
 
 docs:
-	for %%I in ($(MDDIR)\*.md) do minipage -title "A single file wiki wifky - %%~nI" -css "./default.css" -readme-to-index -sidebar $(NEWDIR)\Sidebar.md $(MDDIR)\Header.md $(NEWDIR)/caution.md "%%~I" > "$(HTMLDIR)\%%~nI.html"
-	cd "$(HTMLDIR)" && $(MV) "README.html" "index.html"
+	for %%I in ($(MDDIR)\*.md) do minipage -o "$(HTMLDIR)\%%~nI.html" -timestamp-of "%%~I" -title "A single file wiki wifky - %%~nI" -css "./default.css" -readme-to-index -sidebar $(NEWDIR)\Sidebar.md $(MDDIR)\Header.md $(NEWDIR)/caution.md "%%~I"
+	pushd "$(HTMLDIR)" && $(MV) "README.html" "index.html" && popd
 
 files:
 	for /D %%I in ($(MDDIR)\*.files) do robocopy "%%~I" "$(HTMLDIR)\%%~nI.files" /E
