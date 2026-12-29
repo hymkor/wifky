@@ -35,7 +35,7 @@ doc:
 	indexpage -utc -r $(MDDIR) > $(MDDIR)/RecentPage.md
 
 docs:
-	for %%I in ($(MDDIR)\*.md) do minipage -o "$(HTMLDIR)\%%~nI.html" -timestamp-of "%%~I" -title "A single file wiki wifky - %%~nI" -rss "rss.xml" -css "default.css" -readme-to-index -sidebar $(NEWDIR)\Sidebar.md $(MDDIR)\Header.md $(NEWDIR)/caution.md "%%~I"
+	for %%I in ($(MDDIR)\*.md) do minipage -o "$(HTMLDIR)\%%~nI.html" -mtime-from "%%~I" -title "A single file wiki wifky - %%~nI" -rss "rss.xml" -css "default.css" -readme-to-index -sidebar $(NEWDIR)\Sidebar.md $(MDDIR)\Header.md $(NEWDIR)/caution.md "%%~I"
 	pushd "$(HTMLDIR)" && $(MV) "README.html" "index.html" && popd
 	pushd "$(HTMLDIR)" && file2feed -o rss.xml https://hymkor.github.io/wifky index.html "(20*.html" && popd
 
