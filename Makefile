@@ -29,7 +29,7 @@ HTMLDIR=$(CURDIR)/docs
 NEWDIR=$(CURDIR)/newdoc
 
 doc:
-	wifky2fs -nglist "$(CURDIR)/nglist.txt" -menubar "[FrontPage](README.md) [Index](IndexPage.md) [Recent](RecentPage.md)" -utc -eucjp $(DATDIR) $(MDDIR)
+	wifky2fs -nglist "$(CURDIR)/nglist.txt" -menubar "[FrontPage](README.md) [Index](IndexPage.md) [Recent](RecentPage.md) [RSS](rss.xml)" -utc -eucjp $(DATDIR) $(MDDIR)
 	joinarticles $(MDDIR)/(2*.md $(MDDIR)/FrontPage.md > $(MDDIR)/README.md
 	indexpage -utc $(MDDIR) > $(MDDIR)/IndexPage.md
 	indexpage -utc -r $(MDDIR) > $(MDDIR)/RecentPage.md
