@@ -42,4 +42,7 @@ docs:
 files:
 	for /D %%I in ($(MDDIR)\*.files) do robocopy "%%~I" "$(HTMLDIR)\%%~nI.files" /E
 
-.PHONY: dist doc docs
+newdoc:
+	pushd doc && update-recents ../newdoc/Sidebar.md | sponge ../newdoc/Sidebar.md && popd
+
+.PHONY: dist doc docs newdoc
