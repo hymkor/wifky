@@ -1,8 +1,8 @@
 ## RecentPage
 
-- 2026/12/29 11:33:41 [RecentPage](RecentPage.md)
-- 2026/12/29 11:33:41 [IndexPage](IndexPage.md)
-- 2026/12/29 11:33:41 [README](README.md)
+- 2026/12/30 04:37:23 [RecentPage](RecentPage.md)
+- 2026/12/30 04:37:23 [IndexPage](IndexPage.md)
+- 2026/12/30 04:37:23 [README](README.md)
 - 2026/12/26 05:30:46 [(2026.12.26)&#x0020;2027年1月中を目途に&#x0020;wifky.nyaos.org&#x0020;を静的HTML化します](%282026.12.26%29%202027年1月中を目途に%20wifky.nyaos.org%20を静的HTML化します.md)
 - 2026/11/10 20:37:44 [◇文法【２】](◇文法【２】.md)
 - 2025/08/06 02:55:25 [掲示板&#x0020;Part-VIII](掲示板%20Part-VIII.md)
