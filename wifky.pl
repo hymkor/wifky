@@ -616,7 +616,7 @@ sub browser_cache_off{
 sub read_multimedia{
     my ($query_string , $cutter ) = @_;
 
-    my @blocks = split("\r\n$cutter","\r\n$query_string");
+    my @blocks = split(/\r\n\Q$cutter\E/, "\r\n$query_string");
     foreach my $block (@blocks){
         $block =~ s/\A\r?\n//;
         my ($header,$body) = split(/\r?\n\r?\n/,$block,2);
