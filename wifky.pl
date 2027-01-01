@@ -621,7 +621,7 @@ sub read_multimedia{
         $block =~ s/\A\r?\n//;
         my ($header,$body) = split(/\r?\n\r?\n/,$block,2);
         next unless defined($header) &&
-            $header =~ /^Content-Disposition:\s+form-data;\s+name=\"(\w+)\"/i;
+            $header =~ /^Content-Disposition:\s+form-data;\s+name=\"(\w+)\"/im;
 
         my $name = $1;
         if( $header =~ /filename="([^\"]+)"/ ){
