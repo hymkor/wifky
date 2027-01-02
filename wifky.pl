@@ -5,7 +5,7 @@ BEGIN{
     eval{ require 'warnings.pm'; }; warnings->import() unless $@;
 }
 
-$::version  = '1.6.0_1';
+$::version  = '1.6.0_2';
 $::PROTOCOL = '(?:s?https?|ftp)';
 $::RXURL    = '(?:s?https?|ftp)://[-\\w.!~*\'();/?:@&=+$,%#]+' ;
 $::charset  = 'UTF-8';
