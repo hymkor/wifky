@@ -15,11 +15,15 @@ usage:
 	@echo $(MAKE) dist, doc or docs
 
 VERSION:=$(shell git describe --tags 2>$(NUL) || echo v0.0.0)
+NAME=$(notdir $(CURDIR))
 
 dist:
 	$(CP) wifky.pl wifky_usrbin.pl
 	gawk "{ gsub(/#!\/usr\/bin\/perl/,\"#!/usr/local/bin/perl\") ; print }" wifky.pl > wifky_local.pl
-	zip -m wifky-$(VERSION).zip wifky_local.pl wifky_usrbin.pl
+	zip -m $(NAME)-$(VERSION).zip wifky_local.pl wifky_usrbin.pl
+
+release:
+	$(GO) run github.com/hymkor/latest-notes@latest | gh release create -d --notes-file - -t $(VERSION) $(VERSION) $(wildcard $(NAME)-$(VERSION).zip)
 
 ifndef DATDIR
 DATDIR?=../wifky.sakura.ne.jp/index.dat
@@ -45,4 +49,4 @@ files:
 newdoc:
 	pushd doc && update-recents ../newdoc/Sidebar.md | sponge ../newdoc/Sidebar.md && popd
 
-.PHONY: dist doc docs newdoc
+.PHONY: dist doc docs newdoc release files
